@@ -1,0 +1,31 @@
+{
+  "id": "20261212T222439Z-68e1a25",
+  "utc": "2026-12-12T22:31:38.976403+00:00",
+  "server": "68e1a25a0396e04510e72b9acc5cceb089d62088",
+  "P1": "9baa2a97af24938fb5c29b81197ac77ba6cbaab1",
+  "P2": "f1a2c58e76f678a61fdad2ec04f25c5e8e7cf14a",
+  "environment": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.2",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "nptdms": "1.10.0",
+    "scikit-learn": "1.6.1",
+    "openpyxl": "3.1.5"
+  },
+  "python": "3.11.11",
+  "checks": "17 P1 hashes, 12 archived prediction series, 320 distinct TDMS digests, 1280 arrays, paired keys and MAEs, training medians",
+  "limitations": "See gaps.md and rotation_gaps.md",
+  "disposition": "candidate only",
+  "sources": {
+    "data/parameters.xlsx": "4ee575295b17502f8e6f04459b0f37db17e26e18690f6f85e017422d8d8892d2",
+    "data/surface roughness.csv": "2559ba01e788e019cdc35e454d542bebbb196ff6d9266496e04bf6af11606b12",
+    "Manuscript_P1/main/Methods.tex": "5581d6d75061af80be2ac905b2e7c8038be61d07a898d186350ebfdb9de0f78a",
+    "paper/Paper_Grinding_XAI/evidence/runs.lock.json": "b0bbb2b0ed0d290cf286b2d7b9b444c88632ed4614dd6d0d54e1e72cab67a53c",
+    "paper/Paper_Grinding_XAI/evidence/figure_registry.json": "36d5da503f47a232301b639514e7acb265f79eb54260369ed6a82d332993b599",
+    "paper/Paper_Grinding_XAI/evidence/table_registry.json": "67b0bf18c5984830862b76233eea0ec79c3f6e6e96e54bc5fc341d9791817538",
+    "paper/Paper_Grinding_XAI/research/plans/01_EVIDENCE_HARVEST.md": "d10094759da5389bebca88783ae8c29ef4dfcd02bf02918d4a85adf5b931e515",
+    "paper/Paper_Grinding_XAI/research/plans/01A_ROTATION_AND_POLAR_MAPS.md": "cec32c337aed1b9d8ea6f2fca30996ed971eaf51c388dccca902250105d3a973",
+    "paper/Paper_Grinding_XAI/research/plans/01B_SERVER_RUN.md": "4355edfa4778a0a8738c2b3c39e950b391a875b3616e31b91346f73a23827227"
+  }
+}

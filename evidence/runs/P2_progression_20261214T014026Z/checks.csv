@@ -1,0 +1,235 @@
+check,count,max_absolute_error,atol,rtol,status
+V log norm,320,0.0,1e-12,0.0,pass
+turns,320,0.0,0.0,0.0,pass
+block Ra saved targets,14450,0.0,1e-12,0.0,pass
+block Ra fold,14450,0.0,0.0,0.0,pass
+block V saved targets,2312,0.0,1e-12,0.0,pass
+block V fold,2312,0.0,0.0,0.0,pass
+rpm Ra saved targets,14450,0.0,1e-12,0.0,pass
+rpm Ra fold,14450,0.0,0.0,0.0,pass
+rpm V saved targets,2312,0.0,1e-12,0.0,pass
+rpm V fold,2312,0.0,0.0,0.0,pass
+all block 1 training complement,2,4.440892098500626e-16,1e-09,1e-09,pass
+all block 1 mean control,38,0.0,1e-12,0.0,pass
+all block 2 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+all block 2 mean control,40,0.0,1e-12,0.0,pass
+all block 3 training complement,2,5.551115123125783e-17,1e-09,1e-09,pass
+all block 3 mean control,40,0.0,1e-12,0.0,pass
+all block 4 training complement,2,1.3877787807814457e-17,1e-09,1e-09,pass
+all block 4 mean control,40,0.0,1e-12,0.0,pass
+all block 5 training complement,2,5.551115123125783e-17,1e-09,1e-09,pass
+all block 5 mean control,40,0.0,1e-12,0.0,pass
+all block 6 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+all block 6 mean control,40,0.0,1e-12,0.0,pass
+all block 7 training complement,2,4.440892098500626e-16,1e-09,1e-09,pass
+all block 7 mean control,40,0.0,1e-12,0.0,pass
+all block 8 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+all block 8 mean control,40,0.0,1e-12,0.0,pass
+all block 9 training complement,2,4.440892098500626e-16,1e-09,1e-09,pass
+all block 9 mean control,40,0.0,1e-12,0.0,pass
+all block 10 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+all block 10 mean control,40,0.0,1e-12,0.0,pass
+all block 11 training complement,2,6.661338147750939e-16,1e-09,1e-09,pass
+all block 11 mean control,40,0.0,1e-12,0.0,pass
+all block 12 training complement,2,8.881784197001252e-16,1e-09,1e-09,pass
+all block 12 mean control,40,0.0,1e-12,0.0,pass
+all block 13 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+all block 13 mean control,40,0.0,1e-12,0.0,pass
+all block 14 training complement,2,6.661338147750939e-16,1e-09,1e-09,pass
+all block 14 mean control,40,0.0,1e-12,0.0,pass
+all block 15 training complement,2,6.661338147750939e-16,1e-09,1e-09,pass
+all block 15 mean control,40,0.0,1e-12,0.0,pass
+all block 16 training complement,2,8.881784197001252e-16,1e-09,1e-09,pass
+all block 16 mean control,40,0.0,1e-12,0.0,pass
+all rpm 20 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+all rpm 20 mean control,158,0.0,1e-12,0.0,pass
+all rpm 40 training complement,2,6.661338147750939e-16,1e-09,1e-09,pass
+all rpm 40 mean control,160,0.0,1e-12,0.0,pass
+all rpm 60 training complement,2,6.661338147750939e-16,1e-09,1e-09,pass
+all rpm 60 mean control,160,0.0,1e-12,0.0,pass
+all rpm 80 training complement,2,8.881784197001252e-16,1e-09,1e-09,pass
+all rpm 80 mean control,160,0.0,1e-12,0.0,pass
+core block 1 training complement,2,4.440892098500626e-16,1e-09,1e-09,pass
+core block 1 mean control,38,0.0,1e-12,0.0,pass
+core block 2 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+core block 2 mean control,40,0.0,1e-12,0.0,pass
+core block 3 training complement,2,0.0,1e-09,1e-09,pass
+core block 3 mean control,40,0.0,1e-12,0.0,pass
+core block 4 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+core block 4 mean control,40,0.0,1e-12,0.0,pass
+core block 5 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+core block 5 mean control,40,0.0,1e-12,0.0,pass
+core block 6 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+core block 6 mean control,40,0.0,1e-12,0.0,pass
+core block 10 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+core block 10 mean control,40,0.0,1e-12,0.0,pass
+core block 11 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+core block 11 mean control,40,0.0,1e-12,0.0,pass
+core block 12 training complement,2,1.3877787807814457e-17,1e-09,1e-09,pass
+core block 12 mean control,40,0.0,1e-12,0.0,pass
+core block 13 training complement,2,8.881784197001252e-16,1e-09,1e-09,pass
+core block 13 mean control,40,0.0,1e-12,0.0,pass
+core block 14 training complement,2,1.3877787807814457e-17,1e-09,1e-09,pass
+core block 14 mean control,40,0.0,1e-12,0.0,pass
+core block 15 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+core block 15 mean control,40,0.0,1e-12,0.0,pass
+core block 16 training complement,2,2.220446049250313e-16,1e-09,1e-09,pass
+core block 16 mean control,40,0.0,1e-12,0.0,pass
+core rpm 20 training complement,2,4.440892098500626e-16,1e-09,1e-09,pass
+core rpm 20 mean control,118,0.0,1e-12,0.0,pass
+core rpm 40 training complement,2,1.3877787807814457e-17,1e-09,1e-09,pass
+core rpm 40 mean control,160,0.0,1e-12,0.0,pass
+core rpm 60 training complement,2,6.661338147750939e-16,1e-09,1e-09,pass
+core rpm 60 mean control,120,0.0,1e-12,0.0,pass
+core rpm 80 training complement,2,4.163336342344337e-17,1e-09,1e-09,pass
+core rpm 80 mean control,120,0.0,1e-12,0.0,pass
+"selected cases, ties, zero slopes, test keys",37,0.0,0.0,0.0,pass
+joint_components mae,464,0.0,1e-09,1e-09,pass
+joint_components mse,464,0.0,1e-09,1e-09,pass
+joint_components mean_sq,464,0.0,1e-09,1e-09,pass
+joint_components centred_mse,464,0.0,1e-09,1e-09,pass
+joint_components signed_error,464,0.0,1e-09,1e-09,pass
+joint_components observed_mean,464,0.0,1e-09,1e-09,pass
+joint_components predicted_mean,464,0.0,1e-09,1e-09,pass
+joint_components betaRa,464,0.0,1e-09,1e-09,pass
+joint_components betaV,464,0.0,1e-09,1e-09,pass
+joint_components keys and labels,464,0.0,0.0,0.0,pass
+physical_trajectory_components mae,464,0.0,1e-09,1e-09,pass
+physical_trajectory_components mse,464,0.0,1e-09,1e-09,pass
+physical_trajectory_components mean_sq,464,0.0,1e-09,1e-09,pass
+physical_trajectory_components centred_mse,464,0.0,1e-09,1e-09,pass
+physical_trajectory_components magnitude,464,0.0,1e-09,1e-09,pass
+physical_trajectory_components pattern,464,1.4210854715202004e-14,1e-09,1e-09,pass
+physical_trajectory_components observed_rms,464,0.0,1e-09,1e-09,pass
+physical_trajectory_components predicted_rms,464,0.0,1e-09,1e-09,pass
+physical_trajectory_components betaRa,464,0.0,1e-09,1e-09,pass
+physical_trajectory_components betaV,464,0.0,1e-09,1e-09,pass
+physical_trajectory_components keys and labels,464,0.0,0.0,0.0,pass
+joint_wins gain_Ra,696,0.0,1e-09,1e-09,pass
+joint_wins gain_V,696,0.0,1e-09,1e-09,pass
+joint_wins keys and labels,696,0.0,0.0,0.0,pass
+joint_outcomes gain_Ra,1044,1.7763568394002505e-14,1e-09,1e-09,pass
+joint_outcomes gain_V,1044,6.938893903907228e-18,1e-09,1e-09,pass
+joint_outcomes keys and labels,1044,0.0,0.0,0.0,pass
+h3_scores joint,96,0.0,1e-09,1e-09,pass
+h3_scores control,96,0.0,1e-09,1e-09,pass
+h3_scores gain,96,0.0,1e-09,1e-09,pass
+h3_scores min_delete,96,0.0,1e-09,1e-09,pass
+h3_scores max_delete,96,0.0,1e-09,1e-09,pass
+h3_scores keys and labels,96,0.0,0.0,0.0,pass
+all block 1 scaled slope residual,2,4.779476111600055e-16,1e-12,0.0,pass
+all block 1 intercept gradient per pass,2,2.0354088784794536e-16,1e-12,0.0,pass
+all block 1 raw prediction form,38,4.440892098500626e-16,1e-09,1e-09,pass
+all block 2 scaled slope residual,2,8.430963431165467e-16,1e-12,0.0,pass
+all block 2 intercept gradient per pass,2,1.0211081330164484e-16,1e-12,0.0,pass
+all block 2 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 3 scaled slope residual,2,1.328415947426432e-16,1e-12,0.0,pass
+all block 3 intercept gradient per pass,2,5.476852713451859e-17,1e-12,0.0,pass
+all block 3 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 4 scaled slope residual,2,3.2931305138841e-16,1e-12,0.0,pass
+all block 4 intercept gradient per pass,2,1.3274405729213828e-16,1e-12,0.0,pass
+all block 4 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 5 scaled slope residual,2,8.232217543055119e-16,1e-12,0.0,pass
+all block 5 intercept gradient per pass,2,2.4692251216579568e-17,1e-12,0.0,pass
+all block 5 raw prediction form,40,4.163336342344337e-17,1e-09,1e-09,pass
+all block 6 scaled slope residual,2,4.235403066010333e-16,1e-12,0.0,pass
+all block 6 intercept gradient per pass,2,2.135044278125301e-16,1e-12,0.0,pass
+all block 6 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 7 scaled slope residual,2,3.805590268165918e-16,1e-12,0.0,pass
+all block 7 intercept gradient per pass,2,1.6189205308915325e-16,1e-12,0.0,pass
+all block 7 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 8 scaled slope residual,2,6.702788475532463e-16,1e-12,0.0,pass
+all block 8 intercept gradient per pass,2,1.2086207174431053e-16,1e-12,0.0,pass
+all block 8 raw prediction form,40,4.440892098500626e-16,1e-09,1e-09,pass
+all block 9 scaled slope residual,2,9.441232621450586e-16,1e-12,0.0,pass
+all block 9 intercept gradient per pass,2,1.5650802838779381e-16,1e-12,0.0,pass
+all block 9 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 10 scaled slope residual,2,6.498408963384707e-16,1e-12,0.0,pass
+all block 10 intercept gradient per pass,2,1.6783304586306715e-16,1e-12,0.0,pass
+all block 10 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 11 scaled slope residual,2,6.445825027877795e-16,1e-12,0.0,pass
+all block 11 intercept gradient per pass,2,2.979779188166181e-16,1e-12,0.0,pass
+all block 11 raw prediction form,40,4.163336342344337e-17,1e-09,1e-09,pass
+all block 12 scaled slope residual,2,1.001291586897964e-15,1e-12,0.0,pass
+all block 12 intercept gradient per pass,2,1.4091292235626986e-16,1e-12,0.0,pass
+all block 12 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 13 scaled slope residual,2,6.832995290539006e-16,1e-12,0.0,pass
+all block 13 intercept gradient per pass,2,2.53420473012264e-16,1e-12,0.0,pass
+all block 13 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 14 scaled slope residual,2,4.5434993436275e-16,1e-12,0.0,pass
+all block 14 intercept gradient per pass,2,1.8287118382203664e-16,1e-12,0.0,pass
+all block 14 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 15 scaled slope residual,2,6.454619344072704e-16,1e-12,0.0,pass
+all block 15 intercept gradient per pass,2,1.1812364538758459e-17,1e-12,0.0,pass
+all block 15 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all block 16 scaled slope residual,2,5.077054878299342e-16,1e-12,0.0,pass
+all block 16 intercept gradient per pass,2,4.1382727790793877e-16,1e-12,0.0,pass
+all block 16 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+all rpm 20 scaled slope residual,2,6.293189151893687e-16,1e-12,0.0,pass
+all rpm 20 intercept gradient per pass,2,4.163336342344337e-17,1e-12,0.0,pass
+all rpm 20 raw prediction form,158,4.440892098500626e-16,1e-09,1e-09,pass
+all rpm 40 scaled slope residual,2,4.229278103042512e-16,1e-12,0.0,pass
+all rpm 40 intercept gradient per pass,2,3.9392013593394675e-16,1e-12,0.0,pass
+all rpm 40 raw prediction form,160,2.220446049250313e-16,1e-09,1e-09,pass
+all rpm 60 scaled slope residual,2,1.0667065890775764e-15,1e-12,0.0,pass
+all rpm 60 intercept gradient per pass,2,8.001502761158293e-17,1e-12,0.0,pass
+all rpm 60 raw prediction form,160,4.440892098500626e-16,1e-09,1e-09,pass
+all rpm 80 scaled slope residual,2,5.494822279834721e-16,1e-12,0.0,pass
+all rpm 80 intercept gradient per pass,2,2.204187553073794e-16,1e-12,0.0,pass
+all rpm 80 raw prediction form,160,3.3306690738754696e-16,1e-09,1e-09,pass
+core block 1 scaled slope residual,2,6.536995697212169e-16,1e-12,0.0,pass
+core block 1 intercept gradient per pass,2,4.0962603679399004e-16,1e-12,0.0,pass
+core block 1 raw prediction form,38,4.440892098500626e-16,1e-09,1e-09,pass
+core block 2 scaled slope residual,2,5.63771492079269e-16,1e-12,0.0,pass
+core block 2 intercept gradient per pass,2,1.3935853865587738e-16,1e-12,0.0,pass
+core block 2 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+core block 3 scaled slope residual,2,6.812432105700617e-16,1e-12,0.0,pass
+core block 3 intercept gradient per pass,2,3.051951996563715e-16,1e-12,0.0,pass
+core block 3 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+core block 4 scaled slope residual,2,8.400067867842663e-16,1e-12,0.0,pass
+core block 4 intercept gradient per pass,2,2.6013593882430446e-17,1e-12,0.0,pass
+core block 4 raw prediction form,40,1.1102230246251565e-16,1e-09,1e-09,pass
+core block 5 scaled slope residual,2,4.1174349106206994e-16,1e-12,0.0,pass
+core block 5 intercept gradient per pass,2,2.276189464712664e-16,1e-12,0.0,pass
+core block 5 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+core block 6 scaled slope residual,2,3.2564835943558124e-16,1e-12,0.0,pass
+core block 6 intercept gradient per pass,2,7.409228971870814e-17,1e-12,0.0,pass
+core block 6 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+core block 10 scaled slope residual,2,3.9976178899114816e-16,1e-12,0.0,pass
+core block 10 intercept gradient per pass,2,1.2193872132389272e-16,1e-12,0.0,pass
+core block 10 raw prediction form,40,0.0,1e-09,1e-09,pass
+core block 11 scaled slope residual,2,6.458097286554223e-16,1e-12,0.0,pass
+core block 11 intercept gradient per pass,2,2.1136045029474737e-16,1e-12,0.0,pass
+core block 11 raw prediction form,40,4.440892098500626e-16,1e-09,1e-09,pass
+core block 12 scaled slope residual,2,3.0460152434410957e-16,1e-12,0.0,pass
+core block 12 intercept gradient per pass,2,3.6024182242544306e-16,1e-12,0.0,pass
+core block 12 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+core block 13 scaled slope residual,2,6.3028396636085205e-16,1e-12,0.0,pass
+core block 13 intercept gradient per pass,2,3.2516992353038056e-17,1e-12,0.0,pass
+core block 13 raw prediction form,40,2.220446049250313e-16,1e-09,1e-09,pass
+core block 14 scaled slope residual,2,1.7481288734563271e-16,1e-12,0.0,pass
+core block 14 intercept gradient per pass,2,2.9706595156811196e-16,1e-12,0.0,pass
+core block 14 raw prediction form,40,4.440892098500626e-16,1e-09,1e-09,pass
+core block 15 scaled slope residual,2,1.8620119323729778e-16,1e-12,0.0,pass
+core block 15 intercept gradient per pass,2,2.5549065420244187e-17,1e-12,0.0,pass
+core block 15 raw prediction form,40,4.440892098500626e-16,1e-09,1e-09,pass
+core block 16 scaled slope residual,2,6.694654300866864e-16,1e-12,0.0,pass
+core block 16 intercept gradient per pass,2,1.4609420135757813e-16,1e-12,0.0,pass
+core block 16 raw prediction form,40,4.440892098500626e-16,1e-09,1e-09,pass
+core rpm 20 scaled slope residual,2,4.607535039122191e-16,1e-12,0.0,pass
+core rpm 20 intercept gradient per pass,2,1.7486012637846216e-17,1e-12,0.0,pass
+core rpm 20 raw prediction form,118,2.220446049250313e-16,1e-09,1e-09,pass
+core rpm 40 scaled slope residual,2,8.163256347787902e-16,1e-12,0.0,pass
+core rpm 40 intercept gradient per pass,2,3.947804218848671e-16,1e-12,0.0,pass
+core rpm 40 raw prediction form,160,4.440892098500626e-16,1e-09,1e-09,pass
+core rpm 60 scaled slope residual,2,3.9168723212068596e-16,1e-12,0.0,pass
+core rpm 60 intercept gradient per pass,2,9.651687601012667e-17,1e-12,0.0,pass
+core rpm 60 raw prediction form,120,4.440892098500626e-16,1e-09,1e-09,pass
+core rpm 80 scaled slope residual,2,2.738196260969822e-16,1e-12,0.0,pass
+core rpm 80 intercept gradient per pass,2,3.061481832980174e-16,1e-12,0.0,pass
+core rpm 80 raw prediction form,120,3.3306690738754696e-16,1e-09,1e-09,pass
+per-run MSE identity,580,2.9103830456733704e-11,1e-09,1e-09,pass
+held predictions and memberships,2312,0.0,0.0,0.0,pass
+original replay anchor and sensitivity assertions,96,0.0,0.0,0.0,pass
+"request, queue, inventory and worker sheets",5,0.0,0.0,0.0,pass
+progression pins at both revisions,17,0.0,0.0,0.0,pass

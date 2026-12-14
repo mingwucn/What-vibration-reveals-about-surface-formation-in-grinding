@@ -1,0 +1,3 @@
+source_ids,shaft,channel,pulses_per_turn,angular_origin,time_units,increment,offset,gaps,event_id,shared_clock
+TDMS GAP AE,wheel,unknown,unknown,unknown,s,1.953125e-05,0,unknown,unknown,unknown
+TDMS GAP AE,workpiece,unknown,unknown,unknown,s,1.953125e-05,0,unknown,unknown,unknown

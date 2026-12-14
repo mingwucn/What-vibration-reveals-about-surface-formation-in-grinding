@@ -1,0 +1,52 @@
+# NC retrospective retrieval · TASK-005
+
+This inventory covers saved pass-5 forecasts, inspection decisions and two separate physical tests. All numbers quoted here come from retained records. Only inventory, source reading, byte comparisons and packaging were performed. No producer, replay, model, scoring or simulation ran.
+
+## Archive and provenance
+
+The NC dispatch is 04174096aa4cfb3fb3aa771550d265af68669037. All 33 primary pins at a53980d8afd99a67504778a9c57094a333a17b35 and ten secondary pins at ea1d18c50b32a86da9c6547fa9a09922fc590908 matched the specified blobs, lengths and SHA-256 there and again at dispatch. The 329 dispatch entries include linked inputs and protocols. Follow source IDs in coverage.csv to sources.csv. Within each run, manifest.json or TRANSFER_RECEIPT.json and the associated README, design or replay record preserve available environment, command, dependency and lineage details. A code listing documents intended behavior. It cannot certify each fit.
+
+Search covered the retained Paper_Grinding_XAI checkout, linked 85adb055 and task002 through task004 return worktrees, VibeGrinding reports/evidence/p2_xai producer directories, transfer archives, campaign sources and manifests/paper/p2. For identical Git copies the ledger lists the first checked pre-dispatch worktree per path and blob. A worktree is a retained return copy, not an independent experiment. The TASK-004 worktree is the retained source for its 38 files. No separate TASK-004 numerical export was located. Original producer directories yielded 215 byte matches. Single-run transfers contributed 164 matching members. All ordinary files in the following combined transfers matched dispatch as well.
+
+| Archive directory | Files | Archive SHA-256 |
+|---|---:|---|
+| 85adb055 | 43 | 21c2fe3d777ca320dad9778372cf303994aa93a1593a6c28cd4a5f5848a6fa52 |
+| task002 | 26 | be0d01b59422b032ae19a07e1a55a95420f34900360a8bf62b7457fad38c26cf |
+| task003 | 25 | 9aee0904a50c2ec3c74786da735d94c3fc1ae2a1ee467e4d47c95e0a2628bfd7 |
+
+The # suffix identifies archive members. Off-Git sources have content identities only. No compared return file differed. The 16 handoff and protocol entries are dispatch references. Identical artifacts remain at the recorded NC pointers. The only copied material is the EVD-025 INDEX file and additional retained validation sources. TASK-002 independent.py produced check1 (centred forecast and history nm²), check2 (spectral dB), check3 (contact errors in nm or log RMS and squared units). Its compare.py originally expected these together with h1, h2 and h3 outputs. These originals are separated by topic here. TASK-003 check_contact.py accompanies loss and contact tables. Validation tables do not replace prediction records. Access to campaign originals is restricted. INDEX, RA, PDF, BOOK and AE digest matches refer to EVD-025 availability.csv. The PDF locator masks a personal name. Recording hashes are preserved in linkage.csv and passes.csv, without opening raw signals or repeating the earlier recording audit.
+
+## Identity and information boundary
+
+EVD-005 passes and EVD-025 setup and linkage join the nominal wheel speed (m/s), workpiece rpm, depth (µm), pass key and recording hash to archive Ra in µm. Keep printed and archive assignments side by side. Printed settings for 8-18 through 8-20 and 9-01 through 9-02 disagree with assigned settings (EVD-011 disputed.csv). Printed Ra for 1-01 does not restore a paired archive target. EVD-006 clock.csv orders TDMS starts, with runs 7 8 9 10 11 12 13 14 15 16 6 5 4 2 3 1. Removing 7–9 also removes the earliest segment. Neither archive order nor hypothetical scoring maps establish specimen identity.
+
+EVD-012 observed.csv joins sequence.csv to passes.csv. The forecast uses position × rpm as a nominal exposure proxy, distinct from turns10, measured revolutions or elapsed time. The index design includes settings and planned position and exposure. earlyClock adds rank from the full archive order and elapsed minutes at position 5 divided by four. This is a retrospective rank definition. No independent live timestamp confirms availability. XYZ includes 1-01. EVD-013 bands.py describes the central 409600 samples at 51200 Hz, sixth-order bidirectional Butterworth filtering and axis RMS for 100–1000, 1000–3000, 3000–5000, 5000–7000, 5000–10000 and 7000–10000 Hz. EVD-018 takes positions 1–5 only, averaging log vector RMS and two orthogonal log ratios. Stylus is mean Ra over 2–5. Measured Ra over 6–20 is multiplied by 1000 for nm. The time and allClock variants use later timestamps. Same-pass, full-run averages, retrospective residuals and shifted signals also fall outside the strict forecast.
+
+## Forecast audit
+
+Use EVD-018 selection.csv by scope, split, fold and clock. Each row gives training and test blocks, one band loss and the shared choice. Block IDs start at one, archive_fold for EVD-013 block is zero-based. Forward uses original rank and starts after six eligible runs. It is chronological, with training-run omissions inside history. Only rpm omits entire speeds inside training. The following locators summarize selection.csv and setup.csv. No subgroup scores were derived.
+
+| Held rpm | Core blocks | All blocks | Remaining nominal rpm range |
+|---:|---|---|---|
+| 20 | 1 11 14 | 1 8 11 14 | 40–80 |
+| 40 | 2 5 12 15 | 2 5 12 15 | 20–80 |
+| 60 | 3 6 16 | 3 6 9 16 | 20–80 |
+| 80 | 4 10 13 | 4 7 10 13 | 20–60 |
+
+Ridge uses training standardization and unit penalty. Minimum equal-run inner MAE wins with ascending numeric edges breaking ties. low and high are exposed fixed bands of 1–3 and 5–10 kHz. Forest uses 128 trees per seed, bootstrap, full features and minimum leaf 5. LightGBM uses 100 rounds, rate 0.05, seven leaves, depth 3, minimum child 10 and L2 penalty 1. See benchmark.py for exact flags. Trees share the ridge choice and take unscaled inputs. No separate tuning history was found. The 81,000 saved prediction rows join by outer key, block, pass key, learner, seed and design to by_block and summary. Signed error is measured minus predicted. Gains are control minus candidate. Squared mean and centred MSE partition total MSE. Slope projects centred error on −7 through 7 and remainder is residual energy. Summary includes signs, ties, worst IDs and scored omissions. EVD-027 supplies paired components, common tests and timing contrasts. Timing for scores is index minus earlyClock and for gains is the opposite order. Deletion ranges describe sensitivity only. Outer IDs, selected features, held predictions and scores are traceable. Per-inner fitted moments and individual validation predictions are missing.
+
+With earlyClock, core block ridge MAE falls from 8.378 to 6.359 nm. EVD-017 attributes 39.937 of 39.959 nm² reduction to the run mean. EVD-020 shows the retained-ring comparator still beats the augmented learners on primary centred error. Heat controls use later time. Both tree learners worsen on core forward MAE. Vibration added to stylus worsens all three core block MAEs. With all-cohort fitting on the same 13 block tests, ridge moves from 37.504 to 65.714 nm. All 13 band choices change. The cohort comparison confounds training membership and selection. EVD-026 fixed maps preserve the core block MAE advantage but can reverse the small centred benefit. Inspection schedules are separate decisions. At p90 and late3 the core forward ridge first-exceedance strategies and uniform checks miss all three highs.
+
+Equal-run weighting persists for rpm tests. EVD-017 speed_deletions.csv holds later-time forest k5 comparisons by speed and scored-speed omission. Dropping 40 rpm reverses the low-band centred gain to −0.877 nm² there. No separate pooled boundary/interior or equal-speed forecast was located. EVD-013 donor pair fits exclude donors as well as recipients under block holdout and use later time. They are distinct from score deletions and from a controlled pass-5 learning curve. EVD-006 settings-only and EVD-012 progression controls have different support.
+
+## Physical tests
+
+EVD-019 spectra.csv preserves shapes over 1–3 kHz from early measurements including 1-01. Mean-normalize each power curve before 10 log10. Structural and flat predictions are fixed. The empirical reference averages training dB at each frequency. EVD-021 subtracts each curve family's own training mean, so the empirical predictor becomes zero. Frequency bins are averaged within runs. All seven scenarios and both group definitions are indexed. Structural error exceeds both controls on every reference contrast. EVD-028 separates magnitude and pattern and preserves the historical incomplete status. Core flat raw MAE 2.3334982903152497 dB rounds directly to 2.333, versus the 2.334 quote. This discrepancy concerns display precision alone.
+
+EVD-012 held.csv preserves joint and control trajectories, excluding 1-01. Training means and nonnegative slopes are in fits.csv. Progression includes later elapsed minutes. EVD-023 training_losses and choices compare nine identical FE cases, 27 same-stock-mode pairs and 81 independent pairs. Normalize each training absolute error by mean absolute deviation and average outcomes. First minimum in archive order wins. Ties and zero slopes constrain identification. EVD-022 and EVD-029 separate level and centred errors, magnitude, alignment and calibration strata. Cosine is undefined for zero amplitude. The joint case loses on both primary MAEs against progression. Both all-run rpm MAEs improve but centred vibration MSE rises. Alternate candidate losses and operators cannot stand in for missing pass trajectories.
+
+## Separate proposals requiring author authorization
+
+- To isolate training influence and band choice, use the same held passes and clocks with controlled training omissions, fixing bands in one arm and reselecting within training in another. Save inner identities, scaling, losses and paired held predictions. This would test the source of the cohort reversal.
+- To assess speed transfer, use frozen held errors and nominal assignments with prespecified interior and boundary sets, both run and speed weighting and per-speed support. Report paired gains and sensitivities.
+- For missing alternative contact trajectories, first seek original vectors. If separately requested, compare saved operators with frozen training calibrations against progression on identical held keys and preserve case-level predictions and errors. No proposed analysis was performed.

@@ -1,0 +1,51 @@
+source_id,run,event,quantity,value,units,status,drawing_revision
+BOOK,1,design,wheel speed,25,m/s,nominal,unknown
+BOOK,1,design,ring speed,20,r/min,nominal,unknown
+BOOK,1,design,depth,20,μm,nominal,unknown
+BOOK,2,design,wheel speed,25,m/s,nominal,unknown
+BOOK,2,design,ring speed,40,r/min,nominal,unknown
+BOOK,2,design,depth,30,μm,nominal,unknown
+BOOK,3,design,wheel speed,25,m/s,nominal,unknown
+BOOK,3,design,ring speed,60,r/min,nominal,unknown
+BOOK,3,design,depth,40,μm,nominal,unknown
+BOOK,4,design,wheel speed,25,m/s,nominal,unknown
+BOOK,4,design,ring speed,80,r/min,nominal,unknown
+BOOK,4,design,depth,50,μm,nominal,unknown
+BOOK,5,design,wheel speed,30,m/s,nominal,unknown
+BOOK,5,design,ring speed,40,r/min,nominal,unknown
+BOOK,5,design,depth,40,μm,nominal,unknown
+BOOK,6,design,wheel speed,30,m/s,nominal,unknown
+BOOK,6,design,ring speed,60,r/min,nominal,unknown
+BOOK,6,design,depth,50,μm,nominal,unknown
+BOOK,7,design,wheel speed,30,m/s,nominal,unknown
+BOOK,7,design,ring speed,80,r/min,nominal,unknown
+BOOK,7,design,depth,20,μm,nominal,unknown
+BOOK,8,design,wheel speed,30,m/s,nominal,unknown
+BOOK,8,design,ring speed,20,r/min,nominal,unknown
+BOOK,8,design,depth,30,μm,nominal,unknown
+BOOK,9,design,wheel speed,35,m/s,nominal,unknown
+BOOK,9,design,ring speed,60,r/min,nominal,unknown
+BOOK,9,design,depth,50,μm,nominal,unknown
+BOOK,10,design,wheel speed,35,m/s,nominal,unknown
+BOOK,10,design,ring speed,80,r/min,nominal,unknown
+BOOK,10,design,depth,20,μm,nominal,unknown
+BOOK,11,design,wheel speed,35,m/s,nominal,unknown
+BOOK,11,design,ring speed,20,r/min,nominal,unknown
+BOOK,11,design,depth,30,μm,nominal,unknown
+BOOK,12,design,wheel speed,35,m/s,nominal,unknown
+BOOK,12,design,ring speed,40,r/min,nominal,unknown
+BOOK,12,design,depth,40,μm,nominal,unknown
+BOOK,13,design,wheel speed,40,m/s,nominal,unknown
+BOOK,13,design,ring speed,80,r/min,nominal,unknown
+BOOK,13,design,depth,30,μm,nominal,unknown
+BOOK,14,design,wheel speed,40,m/s,nominal,unknown
+BOOK,14,design,ring speed,20,r/min,nominal,unknown
+BOOK,14,design,depth,40,μm,nominal,unknown
+BOOK,15,design,wheel speed,40,m/s,nominal,unknown
+BOOK,15,design,ring speed,40,r/min,nominal,unknown
+BOOK,15,design,depth,50,μm,nominal,unknown
+BOOK,16,design,wheel speed,40,m/s,nominal,unknown
+BOOK,16,design,ring speed,60,r/min,nominal,unknown
+BOOK,16,design,depth,20,μm,nominal,unknown
+PDF,campaign,Table 5-1,wheel diameter,400,mm,nominal,unknown
+PDF,campaign,Table 5-1,ring outer diameter,214,mm,nominal,unknown

@@ -1,0 +1,168 @@
+\section{Results}\label{results}
+
+\subsection{Primary condition-held-out performance}\label{predictive-accuracy}
+The fixed RF using fused AE and vibration dB-z descriptors achieves a mean condition MAE of \(\RFPrimaryMeanFive~\upmu\mathrm{m}\), a median of \(\RFPrimaryMedian~\upmu\mathrm{m}\), a sample SD of \(\RFPrimarySD~\upmu\mathrm{m}\) and a maximum of \(\RFPrimaryMaximum~\upmu\mathrm{m}\) (Table~\ref{tab:primary-rf}). These summaries describe different aspects of the prediction task. The low median indicates considerably smaller errors for a typical held-out condition than the mean alone suggests, while the maximum reveals a difficult regime that is not represented by that typical performance. The largest error occurs when Condition~7 is withheld.
+
+The target-only controls provide a reference for the value of the measured signals. Predicting the training-target mean yields a mean condition MAE of \(\LOGOMeanBaselineMAE~\upmu\mathrm{m}\); predicting the training-target median yields \(\LOGOMedianBaselineMAE~\upmu\mathrm{m}\) (Table~\ref{tab:logo-constant-baselines}). Each constant is estimated from the 15 non-test conditions. The spectral RF therefore improves the mean over both controls, rather than merely reproducing the central response level of the campaign. The median control is itself competitive on many low-roughness conditions, which explains why its median condition error is much smaller than its mean and maximum. This is another indication that difficult conditions must be examined explicitly.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Primary RF analyses using all 15 non-test conditions for the final outer fit. Values are condition-MAE summaries in \(\upmu\)m. SD is the sample standard deviation of the 16 condition errors. Inner-grouped selection is performed separately within each preselected representation.}\label{tab:primary-rf}
+\input{main/generated/primary_rf_table}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Training-target-only controls and the fixed fused dB-z RF on the same 16 complete-condition holdouts. All values are condition-MAE summaries in \(\upmu\)m; no withheld target is used to choose a baseline prediction.}\label{tab:logo-constant-baselines}
+\input{main/generated/logo_constant_baselines_table}
+\end{table}
+
+Inner grouped RF selection changes the dB-z mean to \(\RFNestedDBZMean~\upmu\mathrm{m}\), compared with \(\RFNestedMelMean~\upmu\mathrm{m}\) for implemented log-mel and \(\RFNestedDBMean~\upmu\mathrm{m}\) for ordinary dB. Ordinary dB has the smallest observed mean among these three nested analyses, whereas dB-z has the smallest maximum. The nested dB-z maximum is \(\RFNestedDBZMaximum~\upmu\mathrm{m}\), compared with \(\RFNestedMelMaximum~\upmu\mathrm{m}\) for implemented log-mel. Thus, the result is not a unique ordering of representations: the preferred choice depends on whether aggregate accuracy or the most difficult observed condition is prioritised.
+
+The small differences in nested mean errors also depend on the condition mix. Reaggregating the existing 16 outer-fold differences after excluding Condition~8 changes nested dB-minus-dB-z from \(\InfluenceNestedDBAll\) to \(\InfluenceNestedDBNoEight~\upmu\mathrm{m}\), and implemented log-mel-minus-dB-z from \(\InfluenceNestedMelAll\) to \(\InfluenceNestedMelNoEight~\upmu\mathrm{m}\). Both signed contrasts reverse without refitting a model (Supplementary Table~\ref{tab:supp-condition-influence}). They do not establish a representation ranking for an independent campaign.
+
+Figure~\ref{fig:primary-conditions} shows where that ordering changes. Condition~7 dominates the maxima, but Condition~8 is relatively more difficult for dB-z than for the other two nested representations. Reducing the largest error in one condition can therefore be accompanied by a larger error elsewhere. Reporting only the best mean would conceal this distribution of gains and losses. Complete fold errors and selected hyperparameters are supplied in the Supplement, allowing the aggregate result to be traced to individual outer test conditions.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{primary_condition_errors.png}
+\caption{Primary RF condition errors on a logarithmic MAE axis. Each condition is excluded completely from the corresponding outer fit. Filled circles show fixed fused dB-z RF; open markers show inner-grouped selection within the other 15 conditions for each representation. Horizontal offsets separate the categorical condition IDs; no temporal sequence or interpolation is implied. Condition~7 dominates the maxima, while Condition~8 contributes differently to the representation comparisons.}\label{fig:primary-conditions}
+\end{figure}
+
+\subsection{Representation, normalisation and frequency compression}\label{representation-results}
+With RF settings held fixed, ordinary dB, dB-z and implemented log-mel again have closely spaced means but different maxima (Table~\ref{tab:primary-representations}). Removing per-pass standardisation by using ordinary dB changes the mean only slightly while increasing the maximum. Implemented log-mel has a lower fixed-setting mean than dB-z but a substantially larger maximum. The reduction from 38,223 to 8,512 fused coordinates therefore does not improve every criterion simultaneously.
+
+The normalisation comparison is informative because the RF architecture and outer fitting budget are unchanged. Relative spectral shape supports much of the observed mean prediction, while retaining absolute dB levels changes the behaviour of the difficult condition. This result does not imply that absolute signal level is irrelevant to grinding. It shows that, in this RF pipeline and campaign, normalisation can be evaluated differently by a mean-error criterion and by a maximum-error criterion.
+
+The mel comparison changes several properties together. Its filter bank combines neighbouring frequency bins, its output has lower dimensionality, and its amplitude treatment differs from the per-pass z-score. It also follows the pass-mean-dB processing order in Equation~\eqref{eq:implemented-mel}. Consequently, the result concerns the implemented pipeline, not a pure test of mel spacing or a general claim about conventional log-mel preprocessing. The Discussion brings fixed and nested results together in Figure~\ref{fig:mean-tail-tradeoff} to interpret these practical trade-offs.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Controlled fixed-RF representation comparison with fused AE and vibration. Each model uses 15 outer-training conditions. Implemented log-mel follows Equation~\eqref{eq:implemented-mel}. Values are condition-MAE summaries in \(\upmu\)m.}\label{tab:primary-representations}
+\input{main/generated/representation_table}
+\end{table}
+
+\subsection{Sensor contribution and the distribution of fusion gains}\label{modality-results}
+The primary modality ablation compares AE, vibration and their concatenation using the same fixed RF and the same 15-condition fitting rule. AE-only gives a mean MAE of \(\RFAEMean~\upmu\mathrm{m}\), vibration-only gives \(\RFVibrationMean~\upmu\mathrm{m}\), and fusion gives \(\RFPrimaryMean~\upmu\mathrm{m}\) (Table~\ref{tab:primary-modality}). Vibration therefore accounts for most of the mean predictive performance in this comparison. Adding AE reduces the mean by \(\RFFusionMeanGain~\upmu\mathrm{m}\), while increasing the maximum from \(\RFVibrationMaximum\) to \(\RFPrimaryMaximum~\upmu\mathrm{m}\).
+
+The paired distribution clarifies this modest average benefit (Figure~\ref{fig:primary-sensor-fusion}). Vibration-only has lower condition MAE in \(\VibrationWinsConditions\) folds, whereas fusion is lower in \(\FusionWinsConditions\). The median paired difference, defined as vibration minus fusion, is \(\MedianPairedVibMinusFusion~\upmu\mathrm{m}\), opposite in sign to the positive mean difference. A small number of sufficiently large fusion gains can thus outweigh more numerous, smaller vibration-only gains. The mean and the number of favourable conditions answer different questions and should not be used interchangeably.
+
+For the same 16 paired errors, omitting Condition~8 changes the mean vibration-minus-fusion difference to \(\InfluenceFusionNoEight~\upmu\mathrm{m}\), reversing the all-condition sign. Omitting Condition~7 changes it to \(\InfluenceFusionNoSeven~\upmu\mathrm{m}\). Condition~8 is the only single deletion among 16 that reverses the mean direction (Supplementary Table~\ref{tab:supp-condition-influence}). This is a post hoc condition-influence summary, not a retrained model or a new held-out evaluation.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{primary_sensor_fusion.png}
+\caption{Primary sensor-fusion comparison on the same 16 held-out conditions: \textbf{a}, paired vibration-only and fused AE/vibration condition MAEs on a logarithmic axis; \textbf{b}, vibration-minus-fusion MAE, with positive differences favouring fusion. Both pipelines use fixed RF settings, dB-z inputs and all 15 non-test conditions for fitting. Condition IDs denote stored groups, not time. Conditions~7 and 8 illustrate opposing large effects; vibration-only has smaller error in nine conditions and fusion in seven. Mean and median differences summarise the observed pairs, not independent experimental replications. Exact summaries remain in Table~\ref{tab:primary-modality} and Supplementary Table~\ref{tab:supp-primary-pairs}.}\label{fig:primary-sensor-fusion}
+\end{figure}
+
+These observations support a conditional sensor choice. A fused predictor is preferable under the observed mean-MAE criterion; a vibration-only predictor is competitive when installation simplicity, condition-wise consistency or the largest observed error is emphasised. The study does not measure installation costs, and practical acceptance should depend on the intended roughness tolerance. The controlled result nevertheless shows why a second sensor should be justified through an incremental comparison rather than assumed to help merely because it observes a different physical channel.
+
+\begin{table}[htbp]
+\centering
+\caption{Primary modality ablation with fixed RF settings and dB-z inputs. Values are condition-MAE summaries in \(\upmu\)m. The fused row is the primary fixed configuration, not an independent repetition.}\label{tab:primary-modality}
+\input{main/generated/modality_table}
+\end{table}
+
+The broader fixed-input comparisons and matched five-seed neural sensitivities provide supporting context rather than additional primary RF results (Supplementary Section~\ref{broader-comparison}). They show representation--learner interactions and optimisation variability under a separate 14-training/1-validation/1-test budget. The historical ranking is developed separately in Section~\ref{historical-benchmark-context}; complete architecture inventories and validation sensitivities remain in the Supplement, preserving their protocol identities without interrupting the primary condition-wise analysis.
+
+\subsection{Condition-wise failure at the high-roughness frontier}\label{condition-failure}
+\subsubsection{Error concentration and target support}
+Condition~7 has fixed-RF MAE \(\RFPrimaryMaximum~\upmu\mathrm{m}\), followed by Condition~8 at \(\RFConditionEight~\upmu\mathrm{m}\). Condition~7 contributes \(\RFConditionSevenShare\%\) of the sum of the 16 condition MAEs, and the two conditions together contribute \(\RFConditionSevenEightShare\%\). These are summaries of the primary fixed RF, not the inventory-wide historical error shares. The concentration explains why a relatively small median error coexists with a much larger mean and maximum.
+
+All 20 Condition~7 targets exceed the maximum target available in its 15 training conditions, \(\TargetSevenTrainMax~\upmu\mathrm{m}\). The condition's measured mean is \(\TargetSevenMean~\upmu\mathrm{m}\). A squared-error constant-leaf RF predicts averages of training responses and cannot exceed their observed range. The target-support bound on this fold's MAE is therefore \(\TargetSevenRFBound~\upmu\mathrm{m}\), before considering other sources of prediction error. All 20 Condition~7 predictions underestimate the measured targets, with mean prediction \(\TargetSevenPredictionMean~\upmu\mathrm{m}\). The formal bound and all-condition support table are given in Supplementary Section~\ref{supp-target-support}.
+
+Figure~\ref{fig:primary-condition7-support} places those targets and recorded predictions against the available training-response range. The separation shows the response-range restriction directly, while the additional gap between the predictions and the training maximum explains why the observed MAE exceeds the bound.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{primary_condition7_support.png}
+\caption{Retrospective response-range diagnostic for the primary fixed fused dB-z RF when Condition~7 is held out. Paired marks show the 20 measured targets and stored predictions; shading denotes the response range in the other 15 fitting conditions. Archived pass IDs identify pairs and do not establish acquisition chronology. Every target exceeds the training maximum, whereas every prediction remains below it. The range-constrained MAE bound (\(\TargetSevenRFBound~\upmu\mathrm{m}\)) is smaller than the observed MAE (\(\RFPrimaryMaximum~\upmu\mathrm{m}\)). It requires the held-out targets and is neither a deployable warning rule nor a physical explanation of roughness.}\label{fig:primary-condition7-support}
+\end{figure}
+
+This is a structural explanation of part of the failure, rather than a mechanism for the high measured roughness. It is also retrospective: the bound requires the unknown test targets and cannot itself be an online alarm. It suggests that adding information only within the already sampled response range may be insufficient for a range-constrained learner. Broader coverage of the high-roughness regime, an explicitly extrapolating predictor or a validated target-blind abstention rule would address different aspects of the problem.
+
+\subsubsection{Condition 7 versus Condition 10}
+Condition~10 provides a descriptive contrast under the local workbook's setting assignment. Both conditions are assigned 80~r/min workpiece speed and 20~\(\upmu\)m depth, with wheel speeds of 30 and 35~m/s for Conditions~7 and 10, respectively. Their measured mean roughness values are \(\TargetSevenMean\) and \(\TargetTenMean~\upmu\mathrm{m}\). The thesis/workbook discrepancies prevent treating every label-to-setting assignment as independently verified acquisition metadata. The roughness contrast therefore remains an archive-level observation; it does not isolate a wheel-speed effect or establish the conditions' machine-state histories.
+
+Figure~\ref{fig:condition7-condition10} compares the recorded spectra for these conditions. In the archived dB cache, Condition~7 is approximately 2.77~dB higher in the 0.1--1.0~MHz AE band and 3.14~dB lower in the 2--15~kHz vibration band. These contrasts are retained with their within-condition pass-bootstrap intervals in Supplementary Table~\ref{tab:restored-band-contrast}. They describe differences in recorded channels; the vibration interval partly exceeds the accelerometer's thesis-stated 10~kHz working range \cite{Chen2024Thesis}. They do not establish a calibrated energy comparison or prove that wheel speed caused the roughness change.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{condition7_condition10_spectra.png}
+\caption{Recorded spectra for Conditions~7 and 10: \textbf{a}, acoustic emission; \textbf{b}, vibration. Their nominal settings differ in wheel speed, although the correspondence between recorded groups and physical conditions remains incompletely verified. The spectra describe sensor responses, not causal mechanical mechanisms.}\label{fig:condition7-condition10}
+\end{figure}
+
+The archived RMS diagnostics do not show a simple monotonic trend against stored record order that accounts for Condition~7. That order has not been independently established as the acquisition timeline, and the plots cannot exclude changes in loading, contact or sensor coupling. Force, temperature, wheel-surface images and detailed machine-state records are unavailable to distinguish those alternatives. Accordingly, Condition~7 is retained as a critical generalisation case rather than removed as an unexplained outlier.
+
+\subsection{Frequency-domain attribution and retrained removal}\label{frequency-results}
+The primary out-of-fold RF profiles place \(\RFShapPooled\%\) of sample-pooled vibration attribution above 15~kHz. Equal-condition averaging gives \(\RFShapBalanced\%\), and excluding Condition~7 from that descriptive aggregation gives \(\RFShapBalancedNoSeven\%\). The high-frequency concentration is thus not solely a consequence of the largest-error condition. Dominant individual bins vary across outer fits, making the broad band a more stable description than a unique narrow peak.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{primary_rf_frequency_attribution.png}
+\caption{Frequency profiles from approximate out-of-fold TreeSHAP refits with the primary fixed dB-z RF settings and 15 fitting conditions: \textbf{a}, AE; \textbf{b}, vibration. Only held-out passes are explained (319 passes across 16 folds); exact identity to saved primary checkpoints is not established. Absolute attribution is normalised separately within each modality and aggregation, so cross-panel heights do not measure relative modality importance. Solid, dashed and dotted curves show sample-pooled, equal-condition and equal-condition-without-Condition~7 aggregation. The vibration shares above 15~kHz are 90.00\%, 88.23\% and 88.09\%, respectively. The shaded frequency range exceeds the source-reported nominal 10~kHz accelerometer range and represents acquisition-chain association, not calibrated mechanical energy.}\label{fig:primary-rf-frequency-attribution}
+\end{figure}
+
+Attribution alone does not show whether a model can recover comparable accuracy from other features. The strict retrained ablation addresses this question by deleting bins before recomputing the retained-bin standardisation. Removing all vibration above 15~kHz increases mean MAE from \(\RFBandBaseline\) to \(\RFBandRemovedMean~\upmu\mathrm{m}\), a paired mean increase of \(\RFBandRemovedDifference~\upmu\mathrm{m}\) (Table~\ref{tab:primary-frequency}). The archived descriptive paired interval is positive. Removing only 16--24~kHz produces a smaller mean change and an interval spanning zero.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Primary pre-normalisation frequency ablation. The full-spectrum baseline is separately recomputed from dB and is numerically distinct from the stored dB-z cache. Differences and intervals use that recomputed baseline. Errors and paired differences are in \(\upmu\)m.}\label{tab:primary-frequency}
+\input{main/generated/frequency_table}
+\end{table}
+
+The condition-paired results remain heterogeneous: removing the broad upper band does not increase error in every fold. Eight conditions have increased error and eight have decreased error after removal. Condition~7 accounts for \(\InfluenceCSevenBandShare\%\) of the summed paired MAE increase; omitting it reduces the descriptive mean increase to \(\InfluenceBandNoSeven~\upmu\mathrm{m}\), which remains positive among the other 15 conditions (Supplementary Table~\ref{tab:supp-condition-influence}). The positive mean effect reflects the magnitudes as well as the signs of the condition differences. The ablation therefore supports predictive value in these recorded inputs for this pipeline, not a universal requirement for every condition. Frequencies above 15~kHz exceed the thesis-stated nominal 10~kHz working range of the PCB 356A44 accelerometer \cite{Chen2024Thesis}. Without the calibrated sensor, mounting and analogue-filter response, the effect cannot be assigned to mechanical vibration in that band.
+
+Figure~\ref{fig:primary-frequency-removal} makes the paired heterogeneity visible alongside the absolute errors. Unlike the attribution profiles, this comparison concerns the retained outputs of models fitted after feature removal. It does not identify the physical source of the predictive information.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{primary_frequency_removal.png}
+\caption{Retained primary vibration-band removal results: \textbf{a}, paired condition MAEs for the full spectrum and removal above 15~kHz, on a logarithmic axis; \textbf{b}, removal-minus-full differences, with positive values indicating increased error after removal. Bins were removed before retained-bin standardisation, and the full-spectrum baseline was separately recomputed from dB rather than taken from the stored primary dB-z cache. Each fit uses 15 non-test conditions. Eight conditions improve and eight worsen after removal; Condition~7 contributes \(\InfluenceCSevenBandShare\%\) of the net summed increase. The aggregate interval is the retained descriptive 95\% paired-bootstrap interval, not evidence of independent condition-block replication. This above-nominal-range signal association is not calibrated mechanical energy.}\label{fig:primary-frequency-removal}
+\end{figure}
+
+Additional model-specific explanatory analyses provide complementary information. Ridge coefficients describe a signed linear mapping; the archived LightGBM global TreeSHAP refit identifies sparse model-sensitive coordinates; and ResNetVibCNN Grad-CAM describes spatially distributed sensitivity on its convolutional feature maps. These outputs can differ because learner, input and aggregation differ, not merely because different explainers were used. Figure~\ref{fig:historical-explanations} develops this distinction in the Discussion. The earlier 14-condition RF frequency profile remains in Supplementary Figure~\ref{fig:rf-oof-shap}; neither it nor the historical AE-above-1~MHz percentage is assigned to the primary 15-condition model.
+
+\subsection{Historical benchmark context}\label{historical-benchmark-context}
+The broader historical inventory asks a different question from the controlled primary comparisons: which of the previously explored model--representation pipelines achieved the smallest recorded error? Figure~\ref{fig:ranking} retains all 20 leading configurations and their condition-wise variation. Learner, input and selection procedure vary between entries, and the ranking was inspected after evaluation. It is therefore a map of the explored pipelines, not an unbiased ranking of model families or a replacement for the fixed and nested primary RF results.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{historical_benchmark_ranking.png}
+\caption{Historical top-20 model--configuration pairs ranked by recorded mean condition MAE, with fold standard deviations across 16 held-out conditions; lower SD whiskers are capped at zero. Model, representation and selection procedure vary; lower mean error is better, but this best-observed post-selection inventory does not isolate architecture, representation or sensor effects. Fold SD describes condition heterogeneity, not uncertainty of the mean. These are not the primary 15-condition RF fits.}\label{fig:ranking}
+\end{figure}
+
+The prediction--target views in Figure~\ref{fig:scatter-top3} make the selected historical predictors' error structure visible rather than reducing it to one mean. The difficult high-roughness region persists across these three RF configurations. The inventory-wide condition panel supplies complementary context: it averages heterogeneous historical predictors, not repeated estimates of one fixed model. Its prominent Condition~7 error motivates examining that group but neither establishes a primary RF error nor resolves its physical cause.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{historical_prediction_context.png}
+\caption{Historical prediction and condition context: \textbf{a--c}, predicted versus observed roughness for the selected top-three RF configurations (fused AE/vibration dB-z, implemented log-mel, and dB-z plus process parameters), with \(y=x\) as reference; \textbf{d}, mean condition MAE over the heterogeneous historical model--configuration inventory. Condition~7 is highlighted. These selected historical predictors are not the primary 15-condition RF models; the inventory average is not a fixed-model repeated-run distribution or independent campaign replicate. Condition identifiers denote archived groups.}\label{fig:scatter-top3}
+\end{figure}
+
+Figure~\ref{fig:historical-comparisons} keeps actual error levels beside the paired summaries for nine historical comparisons. Fold SD and a paired median effect answer different questions: between-condition dispersion can be large even when paired differences are consistently directed. The retained descriptive median-bootstrap intervals in Figure~\ref{fig:statistical-forest} are shown separately, without recalculation. They are not the Hodges--Lehmann intervals in Supplementary Table~\ref{tab:supp-holm}; zero exclusion is not equivalent to the Holm-adjusted decisions. The outer fits share training data and the family was explored retrospectively, so neither display supplies independent experimental replication or primary significance.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{historical_comparisons.png}
+\caption{Nine displayed historical paired comparisons, preserving the named model--input pairs, actual mean condition MAEs and fold SDs, retained median paired MAE differences and Holm-adjusted results from the full 14-comparison exploratory family (Supplementary Table~\ref{tab:supp-holm}). Lower SD whiskers are capped at zero; negative paired differences favour the first pipeline. No new interval is calculated here; the retained median-bootstrap display appears separately in Figure~\ref{fig:statistical-forest}. Historical comparison identities are not transferred to the primary analyses.}\label{fig:historical-comparisons}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{historical_interval_display.png}
+\caption{Historical median paired condition-MAE differences and descriptive unadjusted 95\% bootstrap intervals for the same nine displayed comparisons. Points and endpoints are transcribed from the retained graphic's printed four-decimal values, not recalculated or recovered at full precision. Negative differences favour the first model. These are not the Hodges--Lehmann intervals in Supplementary Table~\ref{tab:supp-holm}; zero exclusion is not Holm-adjusted significance. The original graphic remains preserved as the display-value source.}\label{fig:statistical-forest}
+\end{figure}
+
+\subsection{Secondary uncertainty and computational diagnostics}\label{secondary-reliability}
+The documented current-protocol ResNetVibCNN MC-dropout analysis provides a separate reliability case study. Across 319 held-out passes, bands formed as the stochastic predictive mean plus or minus 1.96 MC standard deviations cover 74.3\% of the measured targets, with mean width approximately 0.1005~\(\upmu\)m. Thus, the nominal 95\% construction does not attain 95\% empirical target coverage. Coverage is uneven: nine conditions are fully covered, while Conditions~3 and 7 have 10\% coverage and Condition~10 has 20\%. The source table is restored as Supplementary Table~\ref{tab:supp-mcdropout-full-logo}. These are bands for the recorded neural checkpoint set, not for the primary RF or the historical tuned CNN ranking.
+
+The neural result illustrates the distinction between error sensitivity and coverage. Activating dropout can reveal variation in a model's output while leaving a biased prediction far from its target under condition shift. A nominal multiplier on that dispersion does not calibrate the residual distribution. This is a useful negative finding about the evaluated diagnostic, but it is not evidence against every uncertainty method. No primary RF interval is reported from the unresolved RF uncertainty implementation.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{secondary_neural_reliability.png}
+\caption{Secondary neural reliability diagnostic on all 319 held-out passes for the fixed-setting seed-42 ResNetVibCNN: \textbf{a}, dropout bands and observed roughness sorted by predicted mean; \textbf{b}, target coverage by uncertainty bin; \textbf{c}, binned absolute error and nominal interval half-width; \textbf{d}, pass-level MC dispersion versus absolute error. Bands are \(\hat y\pm1.96\sigma_{\rm MC}\), not calibrated predictive intervals. Coverage is 74.3\% and mean width is 0.1005~\(\upmu\)m. Error sensitivity therefore coexists with substantial undercoverage. These are not primary RF intervals or the historical tuned CNN's predictions.}\label{fig:uncertainty-methods}
+\end{figure}
+
+Inference-time measurements for separately trained models range from approximately 1.28~ms for ResNetVibCNN to 8.02~ms for the fused dB-z RF when features are precomputed (Supplementary Table~\ref{tab:restored-latency}). These results are not timings for the primary RF model, and they exclude signal acquisition and preprocessing. Consequently, they do not establish the time required for a complete measurement-to-prediction workflow.

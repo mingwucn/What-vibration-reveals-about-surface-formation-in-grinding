@@ -1,0 +1,9 @@
+metric,estimate_type,estimate,ci_low,ci_high
+pearson_r,pass_level_descriptive,0.583379629336318,,
+pearson_r,condition_cluster_bootstrap_95ci,0.583379629336318,0.37936452003642873,0.8339126062684649
+spearman_rho,pass_level_descriptive,0.6721956881764949,,
+spearman_rho,condition_cluster_bootstrap_95ci,0.6721956881764949,0.36813493272010644,0.8040260688902326
+auroc_top20_error,pass_level_descriptive,0.9065563725490197,,
+auroc_top20_error,condition_cluster_bootstrap_95ci,0.9065563725490197,0.6994542472546267,0.9798239287992904
+pearson_r,condition_mean_n16,0.6463852098305922,,
+spearman_rho,condition_mean_n16,0.7294117647058823,,

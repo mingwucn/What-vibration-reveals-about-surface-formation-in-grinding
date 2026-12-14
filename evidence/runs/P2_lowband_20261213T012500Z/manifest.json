@@ -1,0 +1,19 @@
+{
+  "schema": "autocam-sealed-publication-v1",
+  "archive_sha256": "a2fcb9d8ee504554fa905be0a7fda1a1d8ca50fe65033fac7216d69367d5d3d4",
+  "files": {
+    "README.md": "2b0a6bb8dce597587fa746913ddd213bc7c281fa379d249f22677dfa0a785ba5",
+    "SHA256SUMS": "990ca53c2648caf1c0f498f2ab58d183427f496f733fcf124d13f631c2f6c3ff",
+    "TRANSFER_RECEIPT.json": "277cd3bab1abb0a766810d8fcf0d8c65673bcb622d3828bb2c675beb9edc4db8",
+    "design.md": "fafcd3bf44caec30727b6dc448e56214d8a5a1ab7e99ce193273304b692ee542",
+    "errors.csv": "24c3c448f8d8031e04fdf02f0477846b4184f503b1a36657d0f97fbea00fcf2b",
+    "lowband.pdf": "6dc4e655fdab426add7cc5901692db3d88deef00fddaeb5139d924d23ebd01f8",
+    "pairs.csv": "cf8d0984935b018d50dbe800bcc168cb50fa32d77bc8aeb2b2da83486ae12d3e",
+    "plot_mae.csv": "79f7cd6136e571ad95eb7f27a769e47b8b8773b36f168bad3d4dc13dfcbb4484",
+    "plot_pairs.csv": "357f3be07bfd4724e10d059ae39f68d89d801267beadad79c6ff8873c76901c3",
+    "power.npz": "4d95e069ba1e1f309ba0cd8e16f84e8882e6902100cbcd07bc5168552be4cd41",
+    "render.py": "a71016cae01ab1a9ec87dad818fb90254190a0b4db730d48e22cd5948523a42d",
+    "spectra.py": "08f159484d24f3ca695a31a227943fc581df0495b5df937e5d39cc550c30579c",
+    "test.py": "4bc5546816def084a34d4b85599b7209a7422186914b244b624fcf858f334989"
+  }
+}

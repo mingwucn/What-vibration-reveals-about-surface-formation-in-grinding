@@ -1,0 +1,4 @@
+experiment_id,variant,model,outer_protocol,n_conditions,n_samples,mean_mae,std_condition_mae,max_condition_mae,max_condition,trimmed_mean_10,mean_difference_vs_full,ci95_diff_low,ci95_diff_high
+rf-logo15-freq-full-v1,Full dB-z recomputed from dB,RandomForestRegressor,15-condition LOGO,16,319,0.02005488229322991,0.03465074671699987,0.13702726600897536,7,0.01292723044499445,0.0,0.0,0.0
+rf-logo15-freq-rm-gt15khz-v1,Remove Vib >15 kHz before z-score,RandomForestRegressor,15-condition LOGO,16,319,0.02537530179381262,0.04664591406050031,0.1870477001788899,7,0.015440473053851368,0.005320419500582713,0.0006656660996978554,0.012431318695335635
+rf-logo15-freq-rm-16-24khz-v1,Remove Vib 16-24 kHz before z-score,RandomForestRegressor,15-condition LOGO,16,319,0.024518622845324235,0.04251794400004901,0.17744215667207855,7,0.015150649494696841,0.004463740552094329,-0.0017411530210362403,0.011278388713569957

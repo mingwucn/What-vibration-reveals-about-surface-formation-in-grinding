@@ -1,0 +1,170 @@
+{
+  "archive_commit": "fa9a5114b3b6845fa5ee85f8094492a2d88d5003",
+  "base_sha": "20239c3b414fc46dbf486774276b7beacfee8dc0",
+  "failed_checks": [],
+  "files": {
+    "README.md": {
+      "bytes": 5841,
+      "role": "Protocol, verification, limitations and scientific findings",
+      "sha256": "65a8d12bf178146477ab8820bc164b3b599f79f96220a21c6d30be7e0db867e4"
+    },
+    "alignment.py": {
+      "bytes": 13672,
+      "role": "Deterministic scoring of archived inputs",
+      "sha256": "cfc739a2cefdcbd78689bf57f5f08cde12b1e6a0a6b7a5d2e0e2b844caa2d992"
+    },
+    "alignment_bounds.csv": {
+      "bytes": 453856,
+      "role": "Derived results for alignment bounds",
+      "sha256": "b46208b2bc30d4493f61418916a347f48aafa56cb40ea61c689e866290d39ec7"
+    },
+    "alignment_by_run.csv": {
+      "bytes": 54874630,
+      "role": "Derived results for alignment by run",
+      "sha256": "7ac3b32c939d7d0d3a5e14f0dfc8b4305e56af0bb1edb46fe3970fdeb2064316"
+    },
+    "alignment_scenarios.csv": {
+      "bytes": 96032,
+      "role": "Derived results for alignment scenarios",
+      "sha256": "ec8d6fd495b79ce3a63839ec8d496adf71514c2db128c9d78a83e72b1a189b59"
+    },
+    "inspection_alignment.csv": {
+      "bytes": 13791871,
+      "role": "Derived results for inspection alignment",
+      "sha256": "563febe228fcef72bf65b065f158802e64684d327b90fc6bed7eca8282e4df39"
+    },
+    "invariance_checks.csv": {
+      "bytes": 58144,
+      "role": "Derived results for invariance checks",
+      "sha256": "bd20bac52a9e1f9536d004973f2677206ea26344f70fe02d575ed57ece6f5413"
+    }
+  },
+  "inputs": {
+    "evidence/runs/P2_h1trajectory_20261213T100518Z/README.md": {
+      "blob": "eba9bc1c133bf85f985fb1d171285317761a50d3",
+      "bytes": 5364,
+      "sha256": "2c9617ec19b09c5c18ad5093846e7fa7cef32a2958b4d4a9d883addb01ab3b7c"
+    },
+    "evidence/runs/P2_h1trajectory_20261213T100518Z/forecast_blocks.csv": {
+      "blob": "1bf1b95076d811a8c87d710619640bcd34b6a4b5",
+      "bytes": 48025,
+      "sha256": "d5d38a245d9a64a290acfe0c1f8467aaabcd236dd3726f6fe2a9fb7e63be8617"
+    },
+    "evidence/runs/P2_h1trajectory_20261213T100518Z/h1_blocks.csv": {
+      "blob": "fd93dddc3bc9cdb77ae095dbace602db0136c9ec",
+      "bytes": 39464,
+      "sha256": "8847d9b532d00402e75ee8f9de5c08d0cf72ebaf43466275e3573d27b18eecc3"
+    },
+    "evidence/runs/P2_h1trajectory_20261213T100518Z/manifest.json": {
+      "blob": "02296e7c8a86baabda82b5f22db6d4df4f603e4e",
+      "bytes": 4165,
+      "sha256": "8ae3365c6acf26a56b6e0484e26bc201510d6a544f2f19de8af1946f73c8a462"
+    },
+    "evidence/runs/P2_h1trajectory_20261213T100518Z/trajectories.csv": {
+      "blob": "2b25b2723b2570cae00d2af95b728076d280ef61",
+      "bytes": 814188,
+      "sha256": "d575035c90b7eef0a7529ec3e261778f3e6d5e655425b85c59bb2363f639a008"
+    },
+    "evidence/runs/P2_inspection_20261213T105952Z/README.md": {
+      "blob": "69a7f7e0e42e189d0b75d25db226d8c2629bbfd9",
+      "bytes": 5205,
+      "sha256": "b71367fd487125ad78eb8627fe2dadab70f11ed6f0143fefcc277e3bbb9d807b"
+    },
+    "evidence/runs/P2_inspection_20261213T105952Z/inspection_runs.csv": {
+      "blob": "a979928e940c8d615a689678d41a748595f30d89",
+      "bytes": 1070890,
+      "sha256": "2f22eb477af7ea7ffbce700b053b50389f72e9592e002ef348879deb64a4c269"
+    },
+    "evidence/runs/P2_inspection_20261213T105952Z/inspection_schedule.csv": {
+      "blob": "8bbd6232996d78deb65fe72ebcadea0f3a629f65",
+      "bytes": 19056612,
+      "sha256": "79a4dc9aad777ad5dcd0d1d6fe9081d143286cd41c55b5d803f33cbdacc95fa1"
+    },
+    "evidence/runs/P2_inspection_20261213T105952Z/inspection_summary.csv": {
+      "blob": "d0ec1a35dd2dea8880573d59ae402783a9ec068c",
+      "bytes": 2062106,
+      "sha256": "faea72d8627107faa5bed1fc082ba4627a494cbb6966b009c72d83ec70393a47"
+    },
+    "evidence/runs/P2_inspection_20261213T105952Z/manifest.json": {
+      "blob": "81f8912f1c783ef91e08e0328dd1a25c55e0fa85",
+      "bytes": 3549,
+      "sha256": "63ee90150a73a06a14a5d97f3f3154ccb2d9e8d0b1674c126afbd312f70a44ca"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/README.md": {
+      "blob": "33ca867822688c16e40043cc60b7cbf098054254",
+      "bytes": 4015,
+      "sha256": "075cb4e2cf2a1c6727fcb71e11c10219d53865ee14be467ca69239e9b9276961"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/by_block.csv": {
+      "blob": "54cfd115cddf2ae3e7195926da7594f5521bdf36",
+      "bytes": 1007354,
+      "sha256": "cd7c59427bb53261320b19e6d2b2e887ddc48a415803cba90f51398423d8909d"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/manifest.json": {
+      "blob": "feb957d4441048f8de96d585f71d269e5200d0de",
+      "bytes": 5850,
+      "sha256": "d0a4d08954100d58f2be2a2ead48d8b38a4fb7679cc86cc67a9123c07fdfb4df"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/predictions.csv": {
+      "blob": "5e3001c707a75629677ee135f6f99e4f23fa45f7",
+      "bytes": 6900496,
+      "sha256": "e51baa03a218852eacfecffa50dd5f8d790bf2ca6db7a9034508effe4816e3f2"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/selection.csv": {
+      "blob": "6a83fde8f8812289d70d33086ddf934b781eb44c",
+      "bytes": 62810,
+      "sha256": "972c8ab6f7871b588b6dc819e6c704bc94e1ab6883f5dea963ab73349372dc92"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/summary.csv": {
+      "blob": "0b73b16704f6c38b612e478d9ea81f3699f86275",
+      "bytes": 463120,
+      "sha256": "f3482bf7fd1e4269cc394ce59de84295b37dc9f05f3f39f836b643fb3b7e68db"
+    },
+    "evidence/runs/P2_records_20261213T105952Z/README.md": {
+      "blob": "918e2d7b8235585f009f1943c3c3ea57b2dff787",
+      "bytes": 3477,
+      "sha256": "377a0ab887ce61e0909f222aa183869e1a3731e04972a519d39f9ecbd2d37449"
+    },
+    "evidence/runs/P2_records_20261213T105952Z/dictionary.md": {
+      "blob": "016d972e37069cfb10a7b1d16083063adc84b726",
+      "bytes": 2359,
+      "sha256": "f80c4c0ca52aa9857ee2513b58486677883ac252b5767b1ab2d8f00a224be9fb"
+    },
+    "evidence/runs/P2_records_20261213T105952Z/linkage.csv": {
+      "blob": "8c295c69914efe21c8ab5b1f1b0677f959c9d3a0",
+      "bytes": 58511,
+      "sha256": "5754c54f689f3b5e1e71d6f8adbc9dd9b1606ec0df9a68f0150e447614a39ca0"
+    },
+    "evidence/runs/P2_records_20261213T105952Z/manifest.json": {
+      "blob": "94bc0fa9156680299b4d168a9ca6832abf6a0d10",
+      "bytes": 4788,
+      "sha256": "eec0694eb23ea475c0a4ccff8f267fccd57a2e14f414fd72ce089f8404e6b8fc"
+    },
+    "research/handoffs/TASK_004_ALIGNMENT.md": {
+      "blob": "a2c5a5649411b2bee8aa4008a09b7767bab9d056",
+      "bytes": 2674,
+      "sha256": "fa5382715ece0a3c0a7048cd915d55baa61a4f2a1f97f74e221a6a94b6130e76"
+    },
+    "research/handoffs/TASK_004_INPUTS.json": {
+      "blob": "a17b0769680ac72f07dae80edbe20b4c38b15837",
+      "bytes": 17905,
+      "sha256": "e4318ee92d16710d4a80d4925ca7af9076eac72bd30a6971c9e0f2fe07ba049f"
+    }
+  },
+  "job": "alignment",
+  "missing_inputs": [],
+  "queue_sha256": "94e598e04b2905cd83adff8ce2b4af1908ae8dfeb3588c297ac013f947503dff",
+  "replay": "Copy alignment.py to an empty directory and run python3 -Bu alignment.py ROOT there. ROOT is the dispatch checkout.",
+  "request": "research/handoffs/TASK_004.md",
+  "request_commit": "20239c3b414fc46dbf486774276b7beacfee8dc0",
+  "request_sha256": "c94eac796163d060127b507ac6bda8b74633804cd56250401ff42e997a25e85f",
+  "run": "P2_alignment_20261213T145226Z",
+  "software": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "python": "3.11.11"
+  },
+  "status": "complete",
+  "task": "TASK-004",
+  "verification": "All CSVs reproduced byte-for-byte. See README.md for checks, adverse findings and claim limits."
+}

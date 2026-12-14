@@ -1,0 +1,286 @@
+{
+  "id": "P2_history_20261212T233438Z",
+  "utc": "2026-12-12T23:40:26.904501+00:00",
+  "server": "68e1a25a0396e04510e72b9acc5cceb089d62088",
+  "manuscript": "9c1313ca0926cffa4696e74b69b4c81926295cfd",
+  "protocol": "Retrospective history and rotational controls, design.md and extension.md",
+  "lineage": "EVD-002 and EVD-005, 320 records and 319 labels. Actual new source hashes in files.",
+  "limitations": "No shaft index or part continuity. See README.md.",
+  "environment": {
+    "python": "3.11.11",
+    "packages": {
+      "numpy": "2.1.3",
+      "scipy": "1.15.2",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.0",
+      "scikit-learn": "1.6.1",
+      "pymupdf": "1.28.0",
+      "openpyxl": "3.1.5"
+    }
+  },
+  "dependencies": {
+    "evidence/runs/P2_20261212T222439Z-68e1a25/manifest.json": {
+      "bytes": 29852,
+      "sha256": "9ff68769909cb1cb4fe83ff5a126c567e919d2a34a47e314bf9bae458d5003ad"
+    },
+    "evidence/runs/P2_20261212T222439Z-68e1a25/channels.csv": {
+      "bytes": 581265,
+      "sha256": "fb7ce2bdc846a60c335ff3820834180d37a4a300d891c8516bef03cfe0f3aacb"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/manifest.json": {
+      "bytes": 4592,
+      "sha256": "fb7fdd864ea9a53eddd3d7a24b738e30e21549524e056e55b3514fda2860811a"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/envelopes.npy": {
+      "bytes": 2041728,
+      "sha256": "9d2344df439abfdd54665d3f82ae2f578888ca32f926ae2b37b29ab7ccb3d4d8"
+    },
+    "evidence/runs/P2_axes_20261212T225832Z/manifest.json": {
+      "bytes": 1010,
+      "sha256": "732f86143a88c215245328739ff2f4b8f0b145df146e978e4e31cb76f4bfde18"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/manifest.json": {
+      "bytes": 3942,
+      "sha256": "32dc5fbed17ca3935b9a4990cf33949362adc57dd2c39264e320fda1d752e952"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/directions.csv": {
+      "bytes": 45398,
+      "sha256": "1196ad3433fb480eacd148fc8893e1900a554e3af786128657b7963b672099d0"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/envelopes.npy": {
+      "bytes": 6144128,
+      "sha256": "0b360c33df244753e144197b04254e63e5239374985e23a81af67cdd2ec764c7"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/passes.csv": {
+      "bytes": 161700,
+      "sha256": "a218abfd87fde7295ab4982d3d2debf31ec6a12446c00a596552c15658699c39"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/turns.npz": {
+      "bytes": 1523521,
+      "sha256": "559e29edab9f6a96b876292b71b87056850050d3ae179911867238d5e5dd8f3e"
+    }
+  },
+  "checks": {
+    "p2xai_historyquery_1797118491": [],
+    "p2xai_histsource_1797118510": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.41",
+      "Maximum resident set size (kbytes): 145436",
+      "Exit status: 1"
+    ],
+    "p2xai_histsource_1797118521": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.13",
+      "Maximum resident set size (kbytes): 239816",
+      "Exit status: 0"
+    ],
+    "p2xai_histreadlocal_1797118533": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.51",
+      "Maximum resident set size (kbytes): 56792",
+      "Exit status: 0"
+    ],
+    "p2xai_histrotation_1797118582": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.21",
+      "Maximum resident set size (kbytes): 125592",
+      "Exit status: 0"
+    ],
+    "p2xai_histhistory_1797118619": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.11",
+      "Maximum resident set size (kbytes): 179020",
+      "Exit status: 0"
+    ],
+    "p2xai_histrivals_1797118658": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.86",
+      "Maximum resident set size (kbytes): 120440",
+      "Exit status: 0"
+    ],
+    "p2xai_histdose_1797118684": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.32",
+      "Maximum resident set size (kbytes): 174804",
+      "Exit status: 0"
+    ],
+    "p2xai_histcheck_1797118738": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.54",
+      "Maximum resident set size (kbytes): 195920",
+      "Exit status: 0"
+    ],
+    "p2xai_histdraw_1797118748": []
+  },
+  "validation": "Counts converted to numeric after initial failure. All pins, temporal order, synthetic templates, independent ridge and dose replay passed.",
+  "proposals": {
+    "fig:p2-sequence": "history.pdf page 1",
+    "fig:p2-half-turn": "history.pdf page 2"
+  },
+  "existing_changes": [],
+  "status": "lead only",
+  "files": {
+    "source.py": {
+      "bytes": 1715,
+      "sha256": "3df34e18b25534840c12b9947f477e9601e3eb9635ddfa5d7312efe9e7bbc758",
+      "role": "producer, verification or renderer"
+    },
+    "clock.csv": {
+      "bytes": 20235,
+      "sha256": "de6e4d06156c81b3ff1fe1f344eed2a00d48b153eb59bcfbf903de63afdda9ed",
+      "role": "numerical table"
+    },
+    "readlocal.py": {
+      "bytes": 210,
+      "sha256": "d4dae75e0d6b7100850686814be47494d423477280c6fd0e3e537662d308d1af",
+      "role": "producer, verification or renderer"
+    },
+    "design.md": {
+      "bytes": 2235,
+      "sha256": "3012629931afd696c4bf50dc4058c7fc064dfe550b880477d61ab272667fdf31",
+      "role": "protocol or interpretation"
+    },
+    "rotation.py": {
+      "bytes": 2908,
+      "sha256": "9e7d4ed62eccbcc828f0a99a5f06ab625813532c017bd8f05c76c0a8dc1ecd82",
+      "role": "producer, verification or renderer"
+    },
+    "opposition.csv": {
+      "bytes": 51036,
+      "sha256": "af047a35a9e7f463e7654ae20366947becf46f365a3d2ed4f1acedca77d5d5c2",
+      "role": "numerical table"
+    },
+    "harmonics.csv": {
+      "bytes": 590929,
+      "sha256": "a81eb891d5483fac5309c70867cfc63568aea0a06ef78d803a4f6ca50513211d",
+      "role": "numerical table"
+    },
+    "phase.csv": {
+      "bytes": 121055,
+      "sha256": "5a992fc5ebb8ee45b48e470f6b11138f1422e5ffc6fa12195d9ff5c9772fa4f1",
+      "role": "numerical table"
+    },
+    "coupling.csv": {
+      "bytes": 3067,
+      "sha256": "0d7b14699652d88811ba3e41e7d4576b349e17f3d5702a1f4d97f6193b199777",
+      "role": "numerical table"
+    },
+    "history.py": {
+      "bytes": 4341,
+      "sha256": "d5569ce0d2a7de45828032cc8f7abd024670ddfe0ec06874faf11e0fcbe7f242",
+      "role": "producer, verification or renderer"
+    },
+    "sequence.csv": {
+      "bytes": 44427,
+      "sha256": "ab2294fe708ae0fe9ed3278b88b44a39707b517931731c37421fda143477d96f",
+      "role": "numerical table"
+    },
+    "trends.csv": {
+      "bytes": 2553,
+      "sha256": "e21ec06800df0e71b512436f88969a67f0f19ad786fde417a5f74de86f928819",
+      "role": "numerical table"
+    },
+    "oof.csv": {
+      "bytes": 980750,
+      "sha256": "a8e369f9b7a9a749f605619d5af8d075c95a1138f514e1a367929538843c76f1",
+      "role": "numerical table"
+    },
+    "errors.csv": {
+      "bytes": 14127,
+      "sha256": "00d31604db5aba27a07c8d13aef3d6d38bdf087cf290667a75fb833fb2582a05",
+      "role": "numerical table"
+    },
+    "contrasts.csv": {
+      "bytes": 3233,
+      "sha256": "dd2d95b4a9fa402e66d90c56f7953c673ea8785727d7422bfc0babe82f38e380",
+      "role": "numerical table"
+    },
+    "partial.csv": {
+      "bytes": 6719,
+      "sha256": "b196b631dd77c37ff2ec41589b5ae72bf2e4ed9f5eb0afe1b4d9c2098a39c02a",
+      "role": "numerical table"
+    },
+    "extension.md": {
+      "bytes": 1789,
+      "sha256": "29c4054d41f1a0c046bc6021d2c9ec2b1fc9705d75656851ae91310a79b6a80b",
+      "role": "protocol or interpretation"
+    },
+    "rivals.py": {
+      "bytes": 2825,
+      "sha256": "e06ea269eb96fd887a350fc88083a97b4b362ea3542b0eaba281ac38917ec5fe",
+      "role": "producer, verification or renderer"
+    },
+    "rivals.csv": {
+      "bytes": 177142,
+      "sha256": "1e2b9ed2a9202b941a1b6a317aad358148d799c671f51d0fe6ea0a712266bd24",
+      "role": "numerical table"
+    },
+    "change.csv": {
+      "bytes": 41494,
+      "sha256": "25f36b50779c34f7a5243b3d76fb9d6794ea31bf160bdfe0ec25f5912e14f63c",
+      "role": "numerical table"
+    },
+    "asymmetry.csv": {
+      "bytes": 1099,
+      "sha256": "e2e63a1f270ef6d08f13f06a88c8387476d139c7d39c68ab8d76558af060e5dc",
+      "role": "numerical table"
+    },
+    "dose.py": {
+      "bytes": 2054,
+      "sha256": "bab9637eef3548f5b676e9e20a0dd539c70880ec6481e79ce7838329c8f00fcd",
+      "role": "producer, verification or renderer"
+    },
+    "dose_oof.csv": {
+      "bytes": 1000317,
+      "sha256": "f80efd9b5ea52031723278f6c6adf3d8aa9bf586c2dee270af3478c5f7e26383",
+      "role": "numerical table"
+    },
+    "dose_blocks.csv": {
+      "bytes": 13052,
+      "sha256": "25e84d0173154e617d1e40762d1b6ad0ce2ca0ad168c90097b684ed1a310d5d3",
+      "role": "numerical table"
+    },
+    "render.py": {
+      "bytes": 3766,
+      "sha256": "bf8481a2513f99e59729cb7d9e941b214b1adf5139d0d415b210407606ed17c0",
+      "role": "producer, verification or renderer"
+    },
+    "check.py": {
+      "bytes": 2965,
+      "sha256": "0ed87715a460e29d4323cb156814697db13116d67b63cfed4c93823792600b4e",
+      "role": "producer, verification or renderer"
+    },
+    "plot_blocks.csv": {
+      "bytes": 3365,
+      "sha256": "2ebff257c7d0a748af5ab2eb6b7e001c973057ebb88a851074046fcbaddaf363",
+      "role": "numerical table"
+    },
+    "plot_errors.csv": {
+      "bytes": 483,
+      "sha256": "46df565a9d2aa6d12a7fe56e54a0f097dbf151b77ecf669b6fbf7e17639ab201",
+      "role": "numerical table"
+    },
+    "shape_scores.csv": {
+      "bytes": 872,
+      "sha256": "55c3146056cf6d04109531934c7587ee42c51e50dbc2085034d4c4b491930675",
+      "role": "numerical table"
+    },
+    "profiles.csv": {
+      "bytes": 4342,
+      "sha256": "6d96f6cd2aa34125f3ff3b37e37c689d086584b0ade08e8c6573cd256e382a24",
+      "role": "numerical table"
+    },
+    "history.pdf": {
+      "bytes": 44770,
+      "sha256": "1304fb68c326dc2dc1c3e9148342b799605747a05bec8050f461e2bbcfef2fd7",
+      "role": "candidate plot"
+    },
+    "README.md": {
+      "bytes": 7278,
+      "sha256": "be84c946f2122b01f42f99a6ee1e8e582dabc673042ac01d263b0b01860d91cf",
+      "role": "protocol or interpretation"
+    }
+  },
+  "source_documents": {
+    "data/西安交通大学硕士学位论文-最终版-陈勃昊-5.24.pdf": {
+      "bytes": 87078055,
+      "sha256": "4da32a80eafe0dcc479347059342be8586f342f80fe07e45ec106329f525cabc"
+    },
+    "data/parameters.xlsx": {
+      "bytes": 9462,
+      "sha256": "4ee575295b17502f8e6f04459b0f37db17e26e18690f6f85e017422d8d8892d2"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+requirement_id,source_id,model,split,reduction,uncertainty,prior_exposure,permitted_use,missing_fields,next_check
+REQ-001,coverage,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,reuse,setting assignments,verify setting assignments
+REQ-002,mae,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,context only,independent blocks,verify independent blocks
+REQ-003,coverage,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,reuse,pass timestamps,verify pass timestamps
+REQ-004,checks,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,context only,independent association,verify independent association
+REQ-005,none,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,unavailable in snapshot,transfer function,verify transfer function
+REQ-006,none,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,unavailable in snapshot,validation partition,verify validation partition
+REQ-007,prediction_check,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,context only,P1 training IDs,verify P1 training IDs
+REQ-008,checks,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,context only,stable median gain,verify stable median gain
+REQ-009,inputs,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,reuse,signed SHAP,verify signed SHAP
+REQ-010,source_manifest/rf_logo15_oof_shap_band_mass,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,context only,pass contributions,verify pass contributions
+REQ-011,rotation,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,unverified,wheel encoder,verify wheel encoder
+REQ-012,rotation,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,unverified,ring encoder,verify ring encoder
+REQ-013,alignment,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,unverified,shared trigger,verify shared trigger
+REQ-014,rotation,RF where applicable,held block where applicable,see README.md,descriptive only,blocks 7-8 and high frequencies,unverified,validated phase,verify validated phase

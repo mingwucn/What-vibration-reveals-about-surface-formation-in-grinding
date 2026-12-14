@@ -1,0 +1,88 @@
+{
+  "archive_commit": "2b2998f4fe537fb1b60b5fec59c299786076d2f2",
+  "base_sha": "a09139b205b5db4ef836ad5377352b5cfa07489b",
+  "checks": [
+    "Dispatch inputs matched archived Git blobs",
+    "CSV reproduction matched byte for byte",
+    "Independent coordinator audit passed"
+  ],
+  "failed_checks": [],
+  "files": {
+    "README.md": {
+      "bytes": 5205,
+      "role": "Methods, units, results and limitations",
+      "sha256": "b71367fd487125ad78eb8627fe2dadab70f11ed6f0143fefcc277e3bbb9d807b"
+    },
+    "inspection.py": {
+      "bytes": 9844,
+      "role": "Retrospective analysis or source audit",
+      "sha256": "ec7b765e5debd347f979372d4621afb4b85743bb2122deaa025452a915ed64cd"
+    },
+    "inspection_runs.csv": {
+      "bytes": 1070890,
+      "role": "Run detections, misses and delays",
+      "sha256": "2f22eb477af7ea7ffbce700b053b50389f72e9592e002ef348879deb64a4c269"
+    },
+    "inspection_schedule.csv": {
+      "bytes": 19056612,
+      "role": "Pass decisions and measured outcomes",
+      "sha256": "79a4dc9aad777ad5dcd0d1d6fe9081d143286cd41c55b5d803f33cbdacc95fa1"
+    },
+    "inspection_summary.csv": {
+      "bytes": 2062106,
+      "role": "Budget and omission comparisons",
+      "sha256": "faea72d8627107faa5bed1fc082ba4627a494cbb6966b009c72d83ec70393a47"
+    }
+  },
+  "inputs": {
+    "evidence/runs/P2_pass5ml_20261213T081839Z/README.md": {
+      "blob": "33ca867822688c16e40043cc60b7cbf098054254",
+      "bytes": 4015,
+      "sha256": "075cb4e2cf2a1c6727fcb71e11c10219d53865ee14be467ca69239e9b9276961"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/manifest.json": {
+      "blob": "feb957d4441048f8de96d585f71d269e5200d0de",
+      "bytes": 5850,
+      "sha256": "d0a4d08954100d58f2be2a2ead48d8b38a4fb7679cc86cc67a9123c07fdfb4df"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/predictions.csv": {
+      "blob": "5e3001c707a75629677ee135f6f99e4f23fa45f7",
+      "bytes": 6900496,
+      "sha256": "e51baa03a218852eacfecffa50dd5f8d790bf2ca6db7a9034508effe4816e3f2"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/selection.csv": {
+      "blob": "6a83fde8f8812289d70d33086ddf934b781eb44c",
+      "bytes": 62810,
+      "sha256": "972c8ab6f7871b588b6dc819e6c704bc94e1ab6883f5dea963ab73349372dc92"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/summary.csv": {
+      "blob": "0b73b16704f6c38b612e478d9ea81f3699f86275",
+      "bytes": 463120,
+      "sha256": "f3482bf7fd1e4269cc394ce59de84295b37dc9f05f3f39f836b643fb3b7e68db"
+    },
+    "research/handoffs/TASK_003_INPUTS.json": {
+      "blob": "84bc1eb2f27867adba6d24e5a9bb8f887493244b",
+      "bytes": 5776,
+      "sha256": "99ddd248ff0071303e31efa672cbe933e91ecdda5a6140c0811eeed111aa9653"
+    },
+    "research/handoffs/TASK_003_INSPECTION.md": {
+      "blob": "348fbf1d847b5f224a04ca1f5976bec413cd9b5a",
+      "bytes": 3492,
+      "sha256": "797154d3c60f44970572fd70082514db91ce9828219cb562dfbd051d1cced23f"
+    }
+  },
+  "job": "inspection",
+  "limitations": "See README.md for scope and exclusions.",
+  "missing_inputs": [],
+  "queue_sha256": "5828b534d06363a6f3eeb976b17973d01f3a7a17eccf73870d533223774be35e",
+  "reproduction": "See README.md for working directory and prerequisites. python3 -Bu inspection.py ROOT",
+  "request": "research/handoffs/TASK_003.md",
+  "request_commit": "a09139b205b5db4ef836ad5377352b5cfa07489b",
+  "request_sha256": "369e7cd98e5c97f15855de5b6c9403eaf0b5dd8d5d0ae8f295d0783c9304ab8c",
+  "run": "P2_inspection_20261213T105952Z",
+  "software": {
+    "python": "3.11.11"
+  },
+  "status": "complete",
+  "task": "TASK-003"
+}

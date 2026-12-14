@@ -1,0 +1,5 @@
+contrast_id,experiment_a,experiment_b,mean_diff_um,median_diff_um,n_a_lower,n_b_lower,n_tied,n_conditions
+vib_minus_fusion,rf-logo15-modality-vib-v1,rf-logo15-fixed-dbz-v1,0.000526609,-0.000669326,9,7,0,16
+nested_db_minus_dbz,rf-logo15-nested-db-v1,rf-logo15-nested-dbz-v1,-0.000312078,0.000270286,8,8,0,16
+nested_logmel_minus_dbz,rf-logo15-nested-logmel-v1,rf-logo15-nested-dbz-v1,-0.000122348,0.000698383,7,9,0,16
+high_band_removed_minus_full,rf-logo15-freq-rm-gt15khz-v1,rf-logo15-freq-full-v1,0.005320420,0.000582403,8,8,0,16

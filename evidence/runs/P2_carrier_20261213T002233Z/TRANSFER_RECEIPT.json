@@ -1,0 +1,166 @@
+{
+  "id": "P2_carrier_20261213T002233Z",
+  "utc": "2026-12-13T00:25:16.596464+00:00",
+  "server": "68e1a25a0396e04510e72b9acc5cceb089d62088",
+  "manuscript": "a939ff6281bfe1ecb23d57fa66fc186b013cc875",
+  "protocol": "P2 C1-C4 design.md and README.md",
+  "lineage": "EVD-005 and EVD-008. 160 eligible passes. New carrier simulations and raw XYZ reductions with hashes in real.csv.",
+  "limitations": "Uncalibrated fixture and sensor transfer. See README.md.",
+  "environment": {
+    "python": "3.11.11",
+    "packages": {
+      "numpy": "2.1.3",
+      "scipy": "1.15.2",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.0",
+      "nptdms": "1.10.0",
+      "openpyxl": "3.1.5",
+      "pymupdf": "1.28.0"
+    },
+    "solver": "see README.md"
+  },
+  "dependencies": {
+    "evidence/runs/P2_20261212T222439Z-68e1a25/manifest.json": {
+      "bytes": 29852,
+      "sha256": "9ff68769909cb1cb4fe83ff5a126c567e919d2a34a47e314bf9bae458d5003ad"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/manifest.json": {
+      "bytes": 4592,
+      "sha256": "fb7fdd864ea9a53eddd3d7a24b738e30e21549524e056e55b3514fda2860811a"
+    },
+    "evidence/runs/P2_axes_20261212T225832Z/manifest.json": {
+      "bytes": 1010,
+      "sha256": "732f86143a88c215245328739ff2f4b8f0b145df146e978e4e31cb76f4bfde18"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/manifest.json": {
+      "bytes": 3942,
+      "sha256": "32dc5fbed17ca3935b9a4990cf33949362adc57dd2c39264e320fda1d752e952"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/block_medians.csv": {
+      "bytes": 7210,
+      "sha256": "18b355fbd86289dfaac45e5395e75e39621b8d568a8072411f94d80593334ece"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/passes.csv": {
+      "bytes": 161700,
+      "sha256": "a218abfd87fde7295ab4982d3d2debf31ec6a12446c00a596552c15658699c39"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/protocol.md": {
+      "bytes": 3350,
+      "sha256": "62ea46ce4a9caa0e4b828394346c18a830ddc68ced1f484fef3aedc6a0178a90"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/turns.npz": {
+      "bytes": 1523521,
+      "sha256": "559e29edab9f6a96b876292b71b87056850050d3ae179911867238d5e5dd8f3e"
+    },
+    "evidence/runs/P2_history_20261212T233438Z/manifest.json": {
+      "bytes": 3122,
+      "sha256": "9f23d05344cc98a3c257d428b61fd5e1d50dec4816641ab12d03ea5d46474453"
+    },
+    "evidence/runs/P2_state_20261212T235052Z/manifest.json": {
+      "bytes": 3321,
+      "sha256": "4e320b18702aebeaaae5b8410681b8b610d8b2d1b3f1a4277d0dfef8c165d59a"
+    },
+    "evidence/runs/P2_dynamic_20261213T001213Z/manifest.json": {
+      "bytes": 2688,
+      "sha256": "f14a93854640c14427a3dc29d1c0040fb773ced3e623edb85d9c1ce3cfccb07a"
+    },
+    "evidence/runs/P2_dynamic_20261213T001213Z/cross_summary.csv": {
+      "bytes": 784,
+      "sha256": "b35ab860eb2d960af4ae35e3d5fbc8e073038d35664d3e8c72e2b9220ee5d172"
+    },
+    "evidence/runs/P2_dynamic_20261213T001213Z/design.md": {
+      "bytes": 1922,
+      "sha256": "3b0f40a0e1b767d749f4804adeb4de57e61fd56d02e19c5f2fab9b0476f20cde"
+    }
+  },
+  "validation": "Parent hashes, TDMS hashes, full amplitude replay, synthetic recovery and held predictions. Results in README.md.",
+  "proposals": {
+    "fig:p2-carrier": "carrier.pdf page 1",
+    "fig:p2-carrier-tests": "carrier.pdf page 2"
+  },
+  "existing_changes": [],
+  "status": "lead only",
+  "files": {
+    "design.md": {
+      "bytes": 1078,
+      "sha256": "95398ce9b72c764db76f0f341b7875469f61f95a4875a6f0e595836a86cc4744",
+      "role": "protocol or interpretation"
+    },
+    "carrier.py": {
+      "bytes": 2592,
+      "sha256": "33226f36064cb6fa9f1b083531f57e979ac604dbc7de849fb67fb101a372a218",
+      "role": "producer, verification or renderer"
+    },
+    "sim.csv": {
+      "bytes": 148154,
+      "sha256": "71404ec2852c36c593fa9e4e77180646b7b71f4744121b59393b8646eac25da5",
+      "role": "numerical table"
+    },
+    "test.py": {
+      "bytes": 2263,
+      "sha256": "31c1423edb68de71d4a359f1e7f828367bc79fef866a545932bf8a0bdb90dbce",
+      "role": "producer, verification or renderer"
+    },
+    "real.csv": {
+      "bytes": 106308,
+      "sha256": "ae5a4f8afdb1bd689172ba6deffe7a1fae3066614b523736e151653c835b9843",
+      "role": "numerical table"
+    },
+    "blocks.csv": {
+      "bytes": 1960,
+      "sha256": "d94332ac1c4cdfa4e51a40650a7a8c4a10f19fe570d4b7467cb6209215753182",
+      "role": "numerical table"
+    },
+    "scenarios.csv": {
+      "bytes": 4992,
+      "sha256": "4ec54b708d97ed08b2cff0b36077cf07007ab2bb8fc15be40a12392224a43a27",
+      "role": "numerical table"
+    },
+    "replicate.csv": {
+      "bytes": 5557,
+      "sha256": "7961c7cbf8fdfc31cfe876bd6a3c3ecb15496988ef4b9de27d17431b49eabd22",
+      "role": "numerical table"
+    },
+    "timing.csv": {
+      "bytes": 1082,
+      "sha256": "30b216f2b94ce4eb48f435f4ae541172082f26a1edf1aab01203599b32cca6f5",
+      "role": "numerical table"
+    },
+    "held.csv": {
+      "bytes": 446733,
+      "sha256": "c9ad73e966f4691602a82ade71579d5daf71bb4c3809101254180b53a05afa1b",
+      "role": "numerical table"
+    },
+    "scores.csv": {
+      "bytes": 2276,
+      "sha256": "e5f45f8c4aba2b792c3cd520ed27139bfaced1161ee7d67395c6285e57e09134",
+      "role": "numerical table"
+    },
+    "render.py": {
+      "bytes": 2244,
+      "sha256": "6f875f44130211ec324ed514193ea297faf7dec7c0643e74dd6cecf075dc5b2a",
+      "role": "producer, verification or renderer"
+    },
+    "verify.py": {
+      "bytes": 791,
+      "sha256": "35458df69c4dc190bfa986769ea111f9da6d1c78c334c28ac4780283a0433955",
+      "role": "producer, verification or renderer"
+    },
+    "carrier.pdf": {
+      "bytes": 24841,
+      "sha256": "84ae3bcc1beafee53d8945c1be29d5feeb57b1fbc040619f18cc77a4ead7ee5d",
+      "role": "candidate plot"
+    },
+    "README.md": {
+      "bytes": 5065,
+      "sha256": "d02c9dbd637fee67ac15c28080ba37608c3cc28bf3fa11fba890a8e349abc716",
+      "role": "protocol or interpretation"
+    }
+  },
+  "source_documents": {
+    "data/parameters.xlsx": {
+      "bytes": 9462,
+      "sha256": "4ee575295b17502f8e6f04459b0f37db17e26e18690f6f85e017422d8d8892d2"
+    }
+  }
+}

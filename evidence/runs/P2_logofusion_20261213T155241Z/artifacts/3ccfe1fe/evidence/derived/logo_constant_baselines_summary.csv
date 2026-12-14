@@ -1,0 +1,3 @@
+baseline,mean_condition_mae_um,median_condition_mae_um,max_condition_mae_um,n_conditions,n_samples
+mean,0.047406709,0.030245134,0.249359966,16,319
+median,0.033983585,0.010050000,0.257969999,16,319

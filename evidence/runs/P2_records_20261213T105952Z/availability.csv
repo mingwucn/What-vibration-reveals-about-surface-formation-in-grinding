@@ -1,0 +1,26 @@
+family,source_id,status,records_checked,coverage,units,archive,locator,sha256,limitation,extract
+linkage,PASS,present,keys and stored hashes,320 recordings,um,dispatch,evidence/runs/P2_mechanics_20261212T230418Z/passes.csv,a218abfd87fde7295ab4982d3d2debf31ec6a12446c00a596552c15658699c39,archive order only,linkage.csv
+linkage,AUDIT,present,prior metadata and hash audit,320 recordings,um,dispatch,evidence/runs/P2_source_20261213T004257Z/README.md,c2590a3b338dcbca77c9b618a82f1d16aa9bbf2bb5f0a6c8ace3b8fe23acebb1,no independent key,linkage.csv
+linkage,DISPUTE,present,printed settings vs grouping,158-162,m/s rpm um,dispatch,evidence/runs/P2_source_20261213T004257Z/disputed.csv,4b65526905929179ea053479c3cf8cf4096b45c65894e1f3ce6b80b8ac3db9e1,five conflicts retained,linkage.csv
+linkage,INDEX,partial,paths and means,319 paired rows,um,server,manifests/paper/p2/cohort_manifest.csv,e302a749709518c28f243175ad593fb9f6b4902b4cbec155e0258d6aaf8d6a59,derived pairing only,linkage.csv
+linkage,RA,partial,all fields and values,320 means,implicit um per PDF,campaign,surface roughness.csv,2559ba01e788e019cdc35e454d542bebbb196ff6d9266496e04bf6af11606b12,no specimen or pass IDs,linkage.csv
+linkage,PDF,partial,pp. 33 and 64-66,14 examples,um,campaign,*.pdf,4da32a80eafe0dcc479347059342be8586f342f80fe07e45ec106329f525cabc,protocol and serial rows only,linkage.csv
+setup,BOOK,partial,sheet dimensions and settings,16 design rows,m/s r/min μm,campaign,parameters.xlsx,4ee575295b17502f8e6f04459b0f37db17e26e18690f6f85e017422d8d8892d2,no executed pass log,setup.csv
+setup,PDF,partial,pp. 26-31 and 64-65,fixture diagrams and dimensions,mm,campaign,*.pdf,4da32a80eafe0dcc479347059342be8586f342f80fe07e45ec106329f525cabc,no revision or stock history,setup.csv
+fixture,PDF,partial,pp. 26-34 and 65,mount and simulation,unknown,campaign,*.pdf,4da32a80eafe0dcc479347059342be8586f342f80fe07e45ec106329f525cabc,no measured loaded response,fixture_transfer.csv
+wheel,GAP,present,prior timing review,both shafts,unknown,dispatch,evidence/runs/P2_20261212T222439Z-68e1a25/rotation_gaps.md,4620628c5b8093abcbced7b76e7b8cf8336c2c92b97da46005de76d99eb2d968,no validated phase,shaft_reference.csv
+wheel,TDMS,partial,nine channel headers per file and index names,320 recordings,s,campaign,Vibration,,relative timing only. Recording hashes in linkage.csv,shaft_reference.csv
+wheel,AE,partial,column definitions and 320 AE filenames,narrow and wide bands,unknown,campaign,AE meta.txt,39de9b3eacf30443767972e0a2f6082c9b0f8b0eba9fe287c7a0a9a711232b9c,no trigger or offset. Digest covers note only,shaft_reference.csv
+workpiece,GAP,present,prior timing review,both shafts,unknown,dispatch,evidence/runs/P2_20261212T222439Z-68e1a25/rotation_gaps.md,4620628c5b8093abcbced7b76e7b8cf8336c2c92b97da46005de76d99eb2d968,no validated phase,shaft_reference.csv
+workpiece,TDMS,partial,nine channel headers per file and index names,320 recordings,s,campaign,Vibration,,relative timing only. Recording hashes in linkage.csv,shaft_reference.csv
+workpiece,AE,partial,column definitions and 320 AE filenames,narrow and wide bands,unknown,campaign,AE meta.txt,39de9b3eacf30443767972e0a2f6082c9b0f8b0eba9fe287c7a0a9a711232b9c,no trigger or offset. Digest covers note only,shaft_reference.csv
+linkage,CAT,unavailable,recursive inventory and source review,964 files,unknown,campaign,.,,No independent keyed profilometer export or measurement log found,
+linkage,EXT,unknown,outside accessible archive,unexamined,unknown,external,unknown,,"No external machine, instrument or laboratory archive supplied",
+wheel,CAT,unavailable,recursive inventory and source review,964 files,unknown,campaign,.,,"No independent wheel index, encoder or wiring and trigger map found",
+wheel,EXT,unknown,outside accessible archive,unexamined,unknown,external,unknown,,"No external machine, instrument or laboratory archive supplied",
+workpiece,CAT,unavailable,recursive inventory and source review,964 files,unknown,campaign,.,,"No independent ring index, encoder or wiring and trigger map found",
+workpiece,EXT,unknown,outside accessible archive,unexamined,unknown,external,unknown,,"No external machine, instrument or laboratory archive supplied",
+setup,CAT,unavailable,recursive inventory and source review,964 files,unknown,campaign,.,,"No independent dressing, mounting, actual infeed, stock or revisioned section drawing found",
+setup,EXT,unknown,outside accessible archive,unexamined,unknown,external,unknown,,"No external machine, instrument or laboratory archive supplied",
+fixture,CAT,unavailable,recursive inventory and source review,964 files,unknown,campaign,.,,"No independent impact or shaker test, axis map or calibration record found",
+fixture,EXT,unknown,outside accessible archive,unexamined,unknown,external,unknown,,"No external machine, instrument or laboratory archive supplied",

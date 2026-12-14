@@ -1,0 +1,29 @@
+{
+  "experiment_id": "rf-logo15-oob-uncertainty-v2",
+  "parent_accuracy_experiment": "rf-logo15-fixed-dbz-v1",
+  "evidence_class": "PRIMARY",
+  "evidence_version": "review-v4",
+  "git_commit": "b63980bd0a30d5c041acf75ecfe37134829b7d98",
+  "target_manifest_sha256": "bb38470120d61894a7f5b83a800e343eb6edbc3529a4fc88fc21b0e636a221d4",
+  "representation": "AE-dB-z + Vib-dB-z",
+  "outer_split": "leave-one-condition-out",
+  "n_outer_folds": 16,
+  "n_training_conditions": 15,
+  "n_validation_conditions": 0,
+  "same_training_budget": true,
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 8,
+    "min_samples_leaf": 1,
+    "random_state": 42
+  },
+  "random_seed": 42,
+  "differences": [
+    "OOB calibration",
+    "tree variance calculation",
+    "condition-aware intervals"
+  ],
+  "software_environment": "conda env ai (python 3.11)",
+  "script": "scripts/review_rf_uncertainty.py",
+  "role": "primary uncertainty diagnostic"
+}

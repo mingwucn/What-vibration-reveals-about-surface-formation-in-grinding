@@ -1,0 +1,187 @@
+{
+  "archive_commit": "046726d57944436ebd21369fa613b28fda8bc2ad",
+  "base_sha": "b0db780326c72b9987ca514f62da3381462fcfad",
+  "checks": {
+    "details": "checks.csv",
+    "folds": 37,
+    "pinned_files": 17,
+    "predictions": 2312,
+    "replay": "passed"
+  },
+  "environment": {
+    "machine": "x86_64",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "python": "3.11.11",
+    "system": "Linux",
+    "threads": 1
+  },
+  "failed_checks": [],
+  "files": {
+    "README.md": {
+      "bytes": 6188,
+      "role": "Reproduction, results and scope",
+      "sha256": "827f592d47f98c46a6d1327903184e89dcb9b524c784c9933c4e0da0327adb0e"
+    },
+    "checks.csv": {
+      "bytes": 15568,
+      "role": "Input, score, membership and numerical checks",
+      "sha256": "31ff912ad12e2169015cdf3020ec4a433df1c6040076aacc10fdaa58e4bfbf0c"
+    },
+    "folds.csv": {
+      "bytes": 98260,
+      "role": "Training and held keys, feature transforms and coefficients",
+      "sha256": "ff4925e167c1798ad7943eb5c4b850decd16adb03b837a73e36b06923cf182fe"
+    },
+    "omissions.csv": {
+      "bytes": 301893,
+      "role": "Single scored-run deletions",
+      "sha256": "1bde49135598596850cbd77af3e58c003d0cb9a1dc31fa16c359c24953bb0ff4"
+    },
+    "paired_effects.csv": {
+      "bytes": 212346,
+      "role": "Paired endpoint errors and gains by run",
+      "sha256": "ee368efebd27696405ad988e5ee52120c3112f2560f9dfd08cd2c83266331878"
+    },
+    "predictions.csv": {
+      "bytes": 458414,
+      "role": "Held predictions without elapsed time",
+      "sha256": "fd57cac4a6a18c6795c6b8903ddb7baffb184b9a90864c95718449ff17e16061"
+    },
+    "progression.py": {
+      "bytes": 16351,
+      "role": "Fixed ridge and archived comparison replay",
+      "sha256": "89d779a3045864ccd180a66f4f5da434f10eeabb5ee7692b73afe0e9f104952c"
+    },
+    "run_scores.csv": {
+      "bytes": 191062,
+      "role": "Original and new per-run errors",
+      "sha256": "3bab10325886c2b2736d4d0cf212301de713e39498341bd26ddc35e5363bf0e7"
+    },
+    "summary.csv": {
+      "bytes": 26814,
+      "role": "Equal-run paired comparisons",
+      "sha256": "499b3e324daa2f225a0b13e88a540233f0d01a5181d24cc0edda9e657b634956"
+    }
+  },
+  "inputs": {
+    "evidence/runs/P2_bridge_20261213T005500Z/README.md": {
+      "blob": "904168d696e29aa1fd565964b889e38f1e1507dd",
+      "bytes": 4416,
+      "sha256": "a153ac2857d0321ef74ea0290a72030f6aaa2b72b3709e3eee9b412e8a611ef7"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/check.py": {
+      "blob": "6b89de3e9320f800defb326c143c4c1aefeb7d47",
+      "bytes": 3113,
+      "sha256": "f043180b575c8e0e7d833a28cafb7d58377afb7bfa163684da72007dfb9ac364"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/evaluate.py": {
+      "blob": "0afeaf4a7342fc68bfdd6102ac9a27a9b247d184",
+      "bytes": 5792,
+      "sha256": "3ee0877d911a95cb64ea523b0906ec8cdff8af6e58c0f0ba716246aa3895dd78"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/fits.csv": {
+      "blob": "7cfae25e14f4fbff5f920c28e57398ae3105e8b8",
+      "bytes": 399296,
+      "sha256": "7d7583cc4165e6ae5c7c66918bae381e29a0e890d62555c598898bfc563408cf"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/held.csv": {
+      "blob": "cfedf4eb76af9785cb9322a3cb70212a6399352f",
+      "bytes": 1970320,
+      "sha256": "4fc46138ac20fc5b91e237a4b59ae585cf0e9d29a8f9a80d75b95bd29b801a9a"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/manifest.json": {
+      "blob": "2ff8c5946bb8e134d617662c8852d0a92452177b",
+      "bytes": 3030,
+      "sha256": "f9aee0c1ad68494739fab3e8e4471a2cae2a3e85202eb18b6c7e09f3f0b1e660"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/observed.csv": {
+      "blob": "669f48cb994d99b5f4313759a33a082fafe1d071",
+      "bytes": 73046,
+      "sha256": "f7cd35dbe4c39affa9691db146c4f7573ffd24f8e65c5594468c5af11d444295"
+    },
+    "evidence/runs/P2_contactpattern_20261213T145226Z/README.md": {
+      "blob": "c9e87b1f80d53dfaf4f10989d0a5225dfbd80e11",
+      "bytes": 4043,
+      "sha256": "5234b0cc69c7e902c2165312183e69122f08fc7b4f22ab2e28add7d915799ff9"
+    },
+    "evidence/runs/P2_contactpattern_20261213T145226Z/joint_outcomes.csv": {
+      "blob": "8bf8102adab80e4384a00e3418f5c65e88142271",
+      "bytes": 93454,
+      "sha256": "9996576a6f5b56a55a6c89f74158bf4fba03d040f2ad78a3703d51c53248981b"
+    },
+    "evidence/runs/P2_contactpattern_20261213T145226Z/manifest.json": {
+      "blob": "bddc71788cd412066c7b7096bcca81f33f8bd2eb",
+      "bytes": 6264,
+      "sha256": "c2e32ad011b825e7f8719dfedabcae1b425f3356a04087eee8baa0c79fe83941"
+    },
+    "evidence/runs/P2_contactpattern_20261213T145226Z/physical_trajectory_components.csv": {
+      "blob": "a10ece9527d6b164b96627b292ff97f08b4c624c",
+      "bytes": 127763,
+      "sha256": "4e50af0e55669ccac98f9921f8f5bf9d38acfa554e3c08afb7cbbb5f9fdb11eb"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/README.md": {
+      "blob": "9d236a5df9b71f57728b2fcbadb781821d0f588b",
+      "bytes": 5854,
+      "sha256": "184ad1a82f2fcbbe0d28bd0831431ea01999d5010c858b946055253310056fc7"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/h3_scores.csv": {
+      "blob": "e6a9537b0be222b9381317a2823f83aa731869dc",
+      "bytes": 16605,
+      "sha256": "c91e65227f5afda142c1be3f58e7f40acbe8de240922d4e0d8039425a07f248b"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/joint.py": {
+      "blob": "6f1e9a10f197d26bfd75cf1fa6e7f05cbca058e0",
+      "bytes": 6535,
+      "sha256": "36ec99f041f5251f89c8fb2c8d1fd58ff8ee5c28d9d081ba2f19fde8a9136397"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/joint_components.csv": {
+      "blob": "eb431b0d89526ce56a547f7b8428cd75e31dfc3f",
+      "bytes": 106870,
+      "sha256": "c414cb41faf671f643a777c414ec2f7cbc3494ec1aa88f7f9bd186b77150e11b"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/joint_wins.csv": {
+      "blob": "c097f53c181e8f8d561638b196441c820f6e54a3",
+      "bytes": 65684,
+      "sha256": "f1a5ed2baae2c7852874677968266b853de95060c52dc62e2460d95b77b7f1f2"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/manifest.json": {
+      "blob": "a34d01ed47007d41a843f1098a963d09c526010e",
+      "bytes": 3794,
+      "sha256": "33c434ce5d6690d6c9edf02852b177726fda2689c1ae6a31d6a2ac76c49ab1ab"
+    },
+    "research/handoffs/README.md": {
+      "blob": "6879fca512f7d9ffda51a98fa0552d223e297858",
+      "bytes": 3447,
+      "sha256": "1093d810c6c8af5e0d410e2208d24e2b8689a2a8df8544220d9b5133f1bfb554"
+    },
+    "research/handoffs/TASK_006.md": {
+      "blob": "248b6d7c23b10fe5d672f0582df2de17e354779c",
+      "bytes": 6988,
+      "sha256": "a7a02d8204beefe27a67df8f40ec0344303179f627b21f83ec102d38366932bd"
+    },
+    "research/handoffs/TASK_006_INPUTS.json": {
+      "blob": "adcbafa9b5ee84df94b89b8ace12997925950621",
+      "bytes": 10113,
+      "sha256": "b16f9a32b3741c43e837ead2731c72574a236852d67cb77f060aa30ff2c71028"
+    },
+    "research/handoffs/TASK_006_PROGRESSION.md": {
+      "blob": "4b416a6d040c76ed57634530b24b007defda4705",
+      "bytes": 5137,
+      "sha256": "2a5a9bec0d424a8f6b0335840212a916ca2fc844941625cc638a42b2065204d1"
+    }
+  },
+  "job": "progression",
+  "missing_inputs": [],
+  "project": "PRJ-001",
+  "queue_sha256": "1093d810c6c8af5e0d410e2208d24e2b8689a2a8df8544220d9b5133f1bfb554",
+  "repository": "mingwucn/Paper_Grinding_XAI",
+  "request": "research/handoffs/TASK_006.md",
+  "request_commit": "b0db780326c72b9987ca514f62da3381462fcfad",
+  "request_sha256": "a7a02d8204beefe27a67df8f40ec0344303179f627b21f83ec102d38366932bd",
+  "result": "New progress_no_elapsed, saved contact and original benchmarks reused",
+  "run": "P2_progression_20261214T014026Z",
+  "scope": "Only fixed two-output ridge without elapsed and paired scoring. Core and all run and speed holdouts.",
+  "status": "complete",
+  "task": "TASK-006"
+}

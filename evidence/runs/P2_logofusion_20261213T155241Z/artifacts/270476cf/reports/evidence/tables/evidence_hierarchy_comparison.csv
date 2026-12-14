@@ -1,0 +1,7 @@
+Evidence,Experiment,Train cond.,Mean MAE,Purpose
+Primary,RF fixed dB-z,15,0.0201,headline reproducible primary result
+Primary,RF nested dB-z,15,0.0197,hyperparameter tuning sensitivity
+Primary,RF nested implemented log-mel,15,0.0196,representation sensitivity under nested tuning
+Matched-14,RF fixed dB-z,14,0.0210,neural budget comparison
+Matched-14,RF nested dB-z,14,0.0207,matched nested tuning comparison
+Historical,RF dB-z (canonical),14,0.0200,archived provenance benchmark

@@ -1,0 +1,641 @@
+pass_key,block_id,channel_pair,matching_headers,offset,drift,uncertainty,synchronized_use,reason
+1-01,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-01,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-02,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-02,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-03,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-03,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-04,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-04,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-05,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-05,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-06,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-06,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-07,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-07,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-08,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-08,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-09,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-09,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-10,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-10,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-11,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-11,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-12,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-12,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-13,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-13,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-14,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-14,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-15,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-15,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-16,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-16,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-17,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-17,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-18,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-18,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-19,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-19,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+1-20,1,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+1-20,1,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-01,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-01,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-02,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-02,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-03,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-03,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-04,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-04,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-05,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-05,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-06,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-06,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-07,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-07,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-08,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-08,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-09,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-09,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-10,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-10,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-11,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-11,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-12,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-12,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-13,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-13,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-14,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-14,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-15,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-15,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-16,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-16,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-17,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-17,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-18,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-18,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-19,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-19,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+2-20,2,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+2-20,2,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-01,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-01,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-02,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-02,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-03,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-03,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-04,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-04,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-05,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-05,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-06,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-06,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-07,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-07,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-08,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-08,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-09,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-09,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-10,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-10,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-11,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-11,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-12,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-12,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-13,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-13,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-14,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-14,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-15,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-15,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-16,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-16,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-17,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-17,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-18,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-18,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-19,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-19,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+3-20,3,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+3-20,3,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-01,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-01,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-02,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-02,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-03,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-03,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-04,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-04,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-05,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-05,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-06,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-06,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-07,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-07,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-08,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-08,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-09,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-09,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-10,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-10,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-11,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-11,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-12,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-12,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-13,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-13,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-14,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-14,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-15,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-15,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-16,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-16,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-17,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-17,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-18,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-18,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-19,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-19,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+4-20,4,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+4-20,4,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-01,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-01,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-02,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-02,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-03,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-03,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-04,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-04,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-05,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-05,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-06,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-06,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-07,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-07,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-08,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-08,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-09,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-09,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-10,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-10,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-11,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-11,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-12,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-12,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-13,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-13,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-14,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-14,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-15,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-15,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-16,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-16,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-17,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-17,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-18,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-18,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-19,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-19,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+5-20,5,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+5-20,5,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-01,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-01,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-02,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-02,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-03,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-03,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-04,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-04,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-05,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-05,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-06,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-06,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-07,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-07,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-08,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-08,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-09,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-09,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-10,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-10,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-11,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-11,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-12,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-12,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-13,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-13,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-14,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-14,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-15,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-15,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-16,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-16,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-17,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-17,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-18,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-18,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-19,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-19,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+6-20,6,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+6-20,6,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-01,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-01,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-02,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-02,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-03,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-03,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-04,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-04,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-05,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-05,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-06,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-06,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-07,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-07,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-08,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-08,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-09,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-09,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-10,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-10,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-11,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-11,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-12,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-12,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-13,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-13,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-14,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-14,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-15,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-15,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-16,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-16,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-17,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-17,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-18,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-18,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-19,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-19,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+7-20,7,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+7-20,7,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-01,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-01,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-02,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-02,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-03,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-03,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-04,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-04,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-05,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-05,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-06,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-06,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-07,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-07,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-08,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-08,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-09,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-09,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-10,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-10,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-11,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-11,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-12,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-12,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-13,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-13,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-14,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-14,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-15,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-15,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-16,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-16,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-17,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-17,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-18,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-18,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-19,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-19,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+8-20,8,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+8-20,8,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-01,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-01,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-02,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-02,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-03,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-03,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-04,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-04,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-05,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-05,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-06,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-06,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-07,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-07,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-08,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-08,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-09,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-09,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-10,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-10,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-11,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-11,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-12,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-12,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-13,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-13,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-14,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-14,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-15,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-15,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-16,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-16,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-17,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-17,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-18,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-18,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-19,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-19,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+9-20,9,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+9-20,9,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-01,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-01,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-02,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-02,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-03,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-03,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-04,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-04,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-05,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-05,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-06,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-06,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-07,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-07,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-08,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-08,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-09,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-09,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-10,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-10,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-11,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-11,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-12,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-12,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-13,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-13,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-14,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-14,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-15,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-15,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-16,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-16,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-17,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-17,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-18,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-18,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-19,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-19,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+10-20,10,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+10-20,10,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-01,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-01,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-02,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-02,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-03,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-03,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-04,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-04,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-05,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-05,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-06,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-06,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-07,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-07,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-08,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-08,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-09,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-09,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-10,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-10,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-11,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-11,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-12,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-12,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-13,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-13,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-14,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-14,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-15,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-15,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-16,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-16,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-17,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-17,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-18,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-18,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-19,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-19,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+11-20,11,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+11-20,11,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-01,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-01,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-02,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-02,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-03,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-03,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-04,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-04,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-05,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-05,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-06,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-06,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-07,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-07,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-08,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-08,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-09,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-09,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-10,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-10,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-11,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-11,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-12,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-12,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-13,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-13,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-14,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-14,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-15,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-15,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-16,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-16,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-17,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-17,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-18,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-18,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-19,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-19,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+12-20,12,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+12-20,12,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-01,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-01,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-02,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-02,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-03,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-03,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-04,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-04,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-05,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-05,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-06,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-06,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-07,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-07,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-08,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-08,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-09,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-09,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-10,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-10,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-11,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-11,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-12,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-12,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-13,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-13,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-14,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-14,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-15,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-15,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-16,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-16,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-17,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-17,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-18,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-18,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-19,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-19,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+13-20,13,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+13-20,13,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-01,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-01,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-02,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-02,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-03,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-03,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-04,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-04,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-05,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-05,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-06,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-06,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-07,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-07,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-08,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-08,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-09,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-09,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-10,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-10,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-11,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-11,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-12,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-12,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-13,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-13,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-14,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-14,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-15,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-15,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-16,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-16,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-17,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-17,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-18,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-18,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-19,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-19,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+14-20,14,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+14-20,14,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-01,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-01,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-02,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-02,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-03,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-03,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-04,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-04,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-05,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-05,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-06,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-06,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-07,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-07,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-08,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-08,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-09,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-09,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-10,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-10,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-11,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-11,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-12,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-12,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-13,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-13,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-14,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-14,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-15,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-15,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-16,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-16,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-17,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-17,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-18,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-18,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-19,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-19,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+15-20,15,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+15-20,15,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-01,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-01,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-02,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-02,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-03,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-03,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-04,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-04,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-05,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-05,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-06,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-06,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-07,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-07,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-08,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-08,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-09,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-09,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-10,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-10,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-11,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-11,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-12,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-12,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-13,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-13,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-14,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-14,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-15,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-15,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-16,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-16,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-17,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-17,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-18,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-18,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-19,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-19,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check
+16-20,16,TDMS channels,True,header only,unknown,unknown,relative diagnostic only,no independent clock check
+16-20,16,AE vs TDMS,False,unknown,unknown,unknown,no,no independent clock check

@@ -1,0 +1,21 @@
+{
+  "schema": "autocam-sealed-publication-v1",
+  "purpose": "Figure 1. Blender schematic and retained P2 observations. Display only.",
+  "source_revision": "45e94c8e62abc003683e086fff203e3a63588d28",
+  "myvis_revision": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+  "source_manifests": {
+    "P2_mechanics_20261212T230418Z": "32dc5fbed17ca3935b9a4990cf33949362adc57dd2c39264e320fda1d752e952",
+    "P2_lowband_20261213T012500Z": "bd13737240eda21e723aa10e3e490aef99bc6eb92217eb59f1221ce23f27871e"
+  },
+  "recipe_sha256": {
+    "overview.py": "ffdcd57d3931c8617a04d20dcabde4b8fac4e8326362ed130960315661955408",
+    "overview_scene.py": "25595ca6967dbf5aedf31e9dc368e97ff65c4ef5f068725278b03bdcc405cadb",
+    "render.py": "6621b6ce9047ed22f173c5194de05c20de4984ee60445828d3b0bd1b9d90e6a3",
+    "visual_specs.json": "290c69ccc459952e240028eb59f041d7f6b7014f14aae355d0f85b4660cfc6fe"
+  },
+  "files": {
+    "images/p2_overview.pdf": "1708176ea13f30e4f8bc9664b62f06b062d4c30835d854485fc638426a67e3f9",
+    "receipts/overview.json": "7d9a1ed248ae00f0a73bab30102050160d5bc8c655d01833ac5197861b2be5d5",
+    "renders/contact.png": "922c025f3be33dfdb920f5ecc68efd3f0363c2e84fe339c209832c912306ea86"
+  }
+}

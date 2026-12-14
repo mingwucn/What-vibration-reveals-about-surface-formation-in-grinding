@@ -1,0 +1,321 @@
+{
+  "id": "P2_mechanics_20261212T230418Z",
+  "utc": "2026-12-12T23:12:31.363114+00:00",
+  "server": "68e1a25a0396e04510e72b9acc5cceb089d62088",
+  "manuscript": "25500d3d262ce36647c0b5fb4a4ae7234f38ef51",
+  "source_state": "Manuscript clean before import. New uncommitted producers identified by actual hashes. No changes to prior payloads.",
+  "protocol": "K1–K6 retrospective mechanics campaign. See protocol.md, mechanism_spec.json and extension.md.",
+  "lineage": "EVD-002 to 004, original TDMS SHA-256 per pass in passes.csv. Nominal settings from pilot. 320 passes, 319 paired. No synchronized AE.",
+  "limitations": "See README.md. Retrospective, disputed blocks, no calibrated transfer, encoder, metrology or independent replication.",
+  "environment": {
+    "python": "3.11.11",
+    "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "numpy": "2.1.3",
+      "scipy": "1.15.2",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.0",
+      "scikit-learn": "1.6.1",
+      "nptdms": "1.10.0",
+      "pymupdf": "1.28.0"
+    }
+  },
+  "dependencies": {
+    "evidence/runs/P2_20261212T222439Z-68e1a25/manifest.json": {
+      "bytes": 29852,
+      "sha256": "9ff68769909cb1cb4fe83ff5a126c567e919d2a34a47e314bf9bae458d5003ad"
+    },
+    "evidence/runs/P2_20261212T222439Z-68e1a25/coverage.csv": {
+      "bytes": 38197,
+      "sha256": "47ed1bca0d38b383e47b603eae3552efe7d093665a128e8dc7bec1a7d5b4f791"
+    },
+    "evidence/runs/P2_20261212T222439Z-68e1a25/signals.csv": {
+      "bytes": 188278,
+      "sha256": "34eaf42add8b9abd6683373733b8a8e5b44ff42c9bdb6e3353062d693a4c4a16"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/manifest.json": {
+      "bytes": 4592,
+      "sha256": "fb7fdd864ea9a53eddd3d7a24b738e30e21549524e056e55b3514fda2860811a"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/band.npy": {
+      "bytes": 2041728,
+      "sha256": "e8e688202ab688e54486d0ead047b94ddd8a11e1a500311103b5ced07a90ffab"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/cohort.csv": {
+      "bytes": 238124,
+      "sha256": "795a29c9f3a46b256a95bd140b9be997f39e956bbdb72a276a6cae9c48c5be85"
+    },
+    "evidence/runs/P2_axes_20261212T225832Z/manifest.json": {
+      "bytes": 1010,
+      "sha256": "732f86143a88c215245328739ff2f4b8f0b145df146e978e4e31cb76f4bfde18"
+    },
+    "evidence/runs/P2_axes_20261212T225832Z/xyz.npy": {
+      "bytes": 6272,
+      "sha256": "f90bbe18fb3b62b832249bbeef7ecc5cbae75cb0c305fdfb4c9324c990bb52c7"
+    }
+  },
+  "checks": {
+    "p2xai_mechquery_1797116682": [],
+    "p2xai_mechanicspins_1797116725": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.05",
+      "Maximum resident set size (kbytes): 17332",
+      "Exit status: 0"
+    ],
+    "p2xai_mechanicsxyz_1797116760": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 1:04.06",
+      "Maximum resident set size (kbytes): 318720",
+      "Exit status: 0"
+    ],
+    "p2xai_mechanicsstudy_1797116828": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.24",
+      "Maximum resident set size (kbytes): 174196",
+      "Exit status: 0"
+    ],
+    "p2xai_mechanicssolve_1797116845": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.86",
+      "Maximum resident set size (kbytes): 114160",
+      "Exit status: 0"
+    ],
+    "p2xai_mechanicscompare_1797116889": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.82",
+      "Maximum resident set size (kbytes): 116884",
+      "Exit status: 0"
+    ],
+    "p2xai_mechanicsadjust_1797116920": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.74",
+      "Maximum resident set size (kbytes): 129636",
+      "Exit status: 0"
+    ],
+    "p2xai_mechanicschallenge_1797116943": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.73",
+      "Maximum resident set size (kbytes): 129592",
+      "Exit status: 0"
+    ],
+    "p2xai_mechanicspair_1797116960": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.75",
+      "Maximum resident set size (kbytes): 117008",
+      "Exit status: 0"
+    ],
+    "p2xai_mechdraw_1797117018": [],
+    "p2xai_mechanicsaudit_1797117041": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.54",
+      "Maximum resident set size (kbytes): 233904",
+      "Exit status: 0"
+    ]
+  },
+  "validation": "All raw hashes and clock headers, 319 Z traces, XYZ fixture, convergence, analytical reference, 320 grids, all eligible split correlations and independent ridge replay passed. Rendered 18 pages.",
+  "proposals": {
+    "fig:p2-mechanics": "mechanics.pdf page 1",
+    "fig:p2-directional": "mechanics.pdf page 2",
+    "fig:p2-polar-atlas": "atlas.pdf pages 1–16"
+  },
+  "existing_changes": [],
+  "status": "lead only",
+  "files": {
+    "protocol.md": {
+      "bytes": 3350,
+      "sha256": "62ea46ce4a9caa0e4b828394346c18a830ddc68ced1f484fef3aedc6a0178a90",
+      "role": "protocol or interpretation"
+    },
+    "verify.py": {
+      "bytes": 523,
+      "sha256": "e55bc85e88904abe4ad0c22d6b120a197b7c69712cf360d787d5c9d943030e1c",
+      "role": "producer, verification or renderer"
+    },
+    "pins.json": {
+      "bytes": 406,
+      "sha256": "86bc51888bdcc6a126d3786b8a1cd7bc5e3526f9bee2b8c02e6784ef1a7417aa",
+      "role": "pins or model specification"
+    },
+    "extract.py": {
+      "bytes": 3380,
+      "sha256": "e2a4de0410d527deb3e3661aa23c3337fc2af8724e955bcf4fe6a8ffaa924b21",
+      "role": "producer, verification or renderer"
+    },
+    "study.py": {
+      "bytes": 4159,
+      "sha256": "5f1f76158f357beb1dc3d128d9c9f649858f5d241377fa409cd6469b2aa969dc",
+      "role": "producer, verification or renderer"
+    },
+    "mechanism_spec.json": {
+      "bytes": 1677,
+      "sha256": "3dbd320f189a71f6a46f1b4f039ecf376c88e2f3ab256637b8c4d200a9cae3b2",
+      "role": "pins or model specification"
+    },
+    "turns.npz": {
+      "bytes": 1523521,
+      "sha256": "559e29edab9f6a96b876292b71b87056850050d3ae179911867238d5e5dd8f3e",
+      "role": "polar inputs"
+    },
+    "envelopes.npy": {
+      "bytes": 6144128,
+      "sha256": "0b360c33df244753e144197b04254e63e5239374985e23a81af67cdd2ec764c7",
+      "role": "numerical array"
+    },
+    "scrambled.npy": {
+      "bytes": 1520768,
+      "sha256": "fb733659c9e23d72e841497ad8035178cf4957288d7d0ac47458b21ad72387cf",
+      "role": "numerical array"
+    },
+    "passes.csv": {
+      "bytes": 161700,
+      "sha256": "a218abfd87fde7295ab4982d3d2debf31ec6a12446c00a596552c15658699c39",
+      "role": "numerical table"
+    },
+    "physics.py": {
+      "bytes": 702,
+      "sha256": "98c6078342dd60d4180cdbc589e2653d4e88e0a74793077ae603b4f826d0d2c6",
+      "role": "producer, verification or renderer"
+    },
+    "block_medians.csv": {
+      "bytes": 7210,
+      "sha256": "18b355fbd86289dfaac45e5395e75e39621b8d568a8072411f94d80593334ece",
+      "role": "numerical table"
+    },
+    "association.csv": {
+      "bytes": 10028,
+      "sha256": "651fb4eb7c8bd5adc8582e4228f2558988dca5adbe3a92d7049ecaf56356a433",
+      "role": "numerical table"
+    },
+    "oof.csv": {
+      "bytes": 341112,
+      "sha256": "a53402dce6aa907423388868e9ffaffd56e91015a67585f67858a61558936785",
+      "role": "numerical table"
+    },
+    "null.csv": {
+      "bytes": 42617,
+      "sha256": "aa9208900b1ea75689d9ad081e4cecfc1f960c05bfe4b605467cbdb45cae3255",
+      "role": "numerical table"
+    },
+    "settings.csv": {
+      "bytes": 604,
+      "sha256": "97db1d4d10566700dfec276359bea2cc5d75b7a49c1c8e5e7707ee5abe992821",
+      "role": "numerical table"
+    },
+    "scores.csv": {
+      "bytes": 3939,
+      "sha256": "3d2ca3ca290f78a17ced6f9ed8e739e1ffa7e04bdd7fb6b7ca88c59bb2c5cb77",
+      "role": "numerical table"
+    },
+    "solve.py": {
+      "bytes": 1608,
+      "sha256": "856b0da22bbc28564309674f31053ce7580a1aff88a6a5015ad36019dee201cb",
+      "role": "producer, verification or renderer"
+    },
+    "response.csv": {
+      "bytes": 76263,
+      "sha256": "17baadc0481b89a4bf8fd7ef699a94a56e52832c049f3375b313d1ea56683ed5",
+      "role": "numerical table"
+    },
+    "tracks.npy": {
+      "bytes": 65664,
+      "sha256": "8e0eb125e818846c8910e993861644797d3aebb8c0d92e20cecadd346347efba",
+      "role": "numerical array"
+    },
+    "surface.csv": {
+      "bytes": 13557,
+      "sha256": "b12ee33ff37bd3e9438158fcd87ab0ddcb0390fa8995fafc797f25da73154e23",
+      "role": "numerical table"
+    },
+    "compare.py": {
+      "bytes": 3481,
+      "sha256": "873da74deb5cdb735b28057b8271c44686437029565e42cc23c93b8585570921",
+      "role": "producer, verification or renderer"
+    },
+    "extension.md": {
+      "bytes": 1647,
+      "sha256": "8e80bf6e6cd9b692df1278846c4f324103573e5f9f4aefab030e5320278c9bed",
+      "role": "protocol or interpretation"
+    },
+    "surface_oof.csv": {
+      "bytes": 300681,
+      "sha256": "4c38bd29bc044b3b4d1a80327c28508f6c60718a4d40aa35408b9398d8aa0c0e",
+      "role": "numerical table"
+    },
+    "transmission.csv": {
+      "bytes": 55382,
+      "sha256": "6e27703dc0946d74663f4fd7551d798b485eede26aaa7ce080a4ad7b1c0a1b11",
+      "role": "numerical table"
+    },
+    "frequency.csv": {
+      "bytes": 9887,
+      "sha256": "576cecfc65af897a65bac1b00d5e4b25c31ce02840fbf5141c7bf36f3705bfee",
+      "role": "numerical table"
+    },
+    "sensitivity.py": {
+      "bytes": 3117,
+      "sha256": "185f9c163a9969cdb93a10d2991e62baa7fdf8e54473e3a84c82c4d2f31b62b0",
+      "role": "producer, verification or renderer"
+    },
+    "directions.csv": {
+      "bytes": 45398,
+      "sha256": "1196ad3433fb480eacd148fc8893e1900a554e3af786128657b7963b672099d0",
+      "role": "numerical table"
+    },
+    "direction_oof.csv": {
+      "bytes": 116536,
+      "sha256": "362c9161f32d2a82ecd00d370d34c7acc0f55af413c39afca349db75e5636030",
+      "role": "numerical table"
+    },
+    "speed_oof.csv": {
+      "bytes": 22398,
+      "sha256": "db1f0483dda39245b055e9f924db0d4e0c83edbc09f88dfcb8728c6942cd2a03",
+      "role": "numerical table"
+    },
+    "challenge.py": {
+      "bytes": 1579,
+      "sha256": "7338c0e292ce4b7e024973740dfa06be94ca8ef0033f606a5884e156f0a5e678",
+      "role": "producer, verification or renderer"
+    },
+    "challenge.csv": {
+      "bytes": 1707830,
+      "sha256": "0f75b3ae8866a5d628459cf0ca63eb6e8d7297b706fa5c2478322434d26578e4",
+      "role": "numerical table"
+    },
+    "challenge_blocks.csv": {
+      "bytes": 24734,
+      "sha256": "b8fdb4b7cf6923ffee5782767d5516fb7d421aaaaf6ac0ad211f08eef6576af4",
+      "role": "numerical table"
+    },
+    "challenge_summary.csv": {
+      "bytes": 1712,
+      "sha256": "12300613fd1088dde5f4b3a02bfa104d52484efde5aab6d2c750815a44c48090",
+      "role": "numerical table"
+    },
+    "pairing.py": {
+      "bytes": 1126,
+      "sha256": "c5dce03ce78e8f0c2ad4084a5613b61b7f53c470a9f119a91a2af1db0035f75c",
+      "role": "producer, verification or renderer"
+    },
+    "pairing.csv": {
+      "bytes": 9183,
+      "sha256": "54f0a39b7572d1d6788136ea2e3ba08c4b68e84befd4d5fcf214a2678d2ac8d7",
+      "role": "numerical table"
+    },
+    "render.py": {
+      "bytes": 6648,
+      "sha256": "774e33a01c306b16be61af27cdc0cd60bdf6c601c3670b467707f0ac1f2a1e8f",
+      "role": "producer, verification or renderer"
+    },
+    "mechanics.pdf": {
+      "bytes": 45677,
+      "sha256": "93bdbed533061b505e90b3500b51d64128a6b23d1f6f727ddd01987b8ff24901",
+      "role": "candidate plot"
+    },
+    "atlas.pdf": {
+      "bytes": 2026613,
+      "sha256": "93831f7a4cb7f0e7e8ab263092572c6d5d3ebe71d6225f9b1b7098e7859c0072",
+      "role": "candidate plot"
+    },
+    "audit.py": {
+      "bytes": 1677,
+      "sha256": "8b4978355a9081397a4dacec7c8b05367e59c0bbc968ac1f20eb7cea3e6870cc",
+      "role": "producer, verification or renderer"
+    },
+    "README.md": {
+      "bytes": 9307,
+      "sha256": "e57c9980f772082f7d25d7215992a499e9fd92cd03728d6505e6914b4b1b1c6b",
+      "role": "protocol or interpretation"
+    }
+  }
+}

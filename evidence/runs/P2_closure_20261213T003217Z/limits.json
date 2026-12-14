@@ -1,0 +1,22 @@
+{
+  "reports/evidence/p2/data_audit/g1/G1_GATE.json": {
+    "bytes": 1312,
+    "sha256": "2042eeb875cabd222088b96df7fad757eee667f98ef6117102d20ec76fc311b5",
+    "extract": {
+      "passed": false,
+      "base_record_count": 319,
+      "common_complete_case_count": 1
+    }
+  },
+  "reports/evidence/p2/process_basis/g2/G2_GATE.json": {
+    "bytes": 350,
+    "sha256": "267477b7e0474f7c2a1f867772eb69c1025cc8090fcf6b541339901cf29f46d1",
+    "extract": {
+      "passed": true,
+      "same_linear_span_as_raw_log_settings": true
+    }
+  },
+  "min_eigenvalue": 0.0011613158032585176,
+  "identity": 4.4408985976965896e-15,
+  "unitary": 4.440908479404574e-15
+}

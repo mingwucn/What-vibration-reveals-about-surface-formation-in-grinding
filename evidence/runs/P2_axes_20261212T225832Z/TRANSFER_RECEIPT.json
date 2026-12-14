@@ -1,0 +1,84 @@
+{
+  "server": "68e1a25a0396e04510e72b9acc5cceb089d62088",
+  "manuscript": "171f1d64c7e0c301dbf4e8992ed88a0edb9cc7e5",
+  "protocol": "Exploratory 3-01 nominal XYZ. Exact scope and limitations in README.md",
+  "proposed": [
+    "fig:p2-xyz-polar"
+  ],
+  "existing_changes": [],
+  "dependencies": {
+    "evidence/runs/P2_full_20261212T223803Z_r2/manifest.json": {
+      "bytes": 4592,
+      "sha256": "fb7fdd864ea9a53eddd3d7a24b738e30e21549524e056e55b3514fda2860811a"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/cohort.csv": {
+      "bytes": 238124,
+      "sha256": "795a29c9f3a46b256a95bd140b9be997f39e956bbdb72a276a6cae9c48c5be85"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/candidates.csv": {
+      "bytes": 6902,
+      "sha256": "787eae294b63494937af17e3dd9a7c57bfce8c3aa2be0ceaf285451ef54958e5"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/band.npy": {
+      "bytes": 2041728,
+      "sha256": "e8e688202ab688e54486d0ead047b94ddd8a11e1a500311103b5ced07a90ffab"
+    }
+  },
+  "raw": {
+    "data/Vibration/3-01/Test_Data.tdms": {
+      "bytes": 53086102,
+      "sha256": "9ce6e27a547d20847c0ae9e584dd94c9926214bd0abb575c6463572820e53ba6"
+    }
+  },
+  "checks": "source hashes, Z reference and synthetic detuning control, rendering passed",
+  "environment": [
+    "3.11.11",
+    "numpy 2.1.3",
+    "scipy 1.15.2",
+    "pandas 2.2.3",
+    "matplotlib 3.10.0",
+    "nptdms 1.10.0"
+  ],
+  "files": {
+    "axes.py": {
+      "bytes": 2012,
+      "sha256": "55593edc3c4980059308096488384f188f4298516490ea5954e795a823a10ec6",
+      "role": "producer or renderer"
+    },
+    "plot.py": {
+      "bytes": 1196,
+      "sha256": "ccd2dcd5be3b3365c46e512035ca7a8e6820a6570c9e297e2c6457f3f4da9668",
+      "role": "producer or renderer"
+    },
+    "xyz.npy": {
+      "bytes": 6272,
+      "sha256": "f90bbe18fb3b62b832249bbeef7ecc5cbae75cb0c305fdfb4c9324c990bb52c7",
+      "role": "RMS grid"
+    },
+    "blocks.csv": {
+      "bytes": 461,
+      "sha256": "29c445068a5ef91ad2d7103b6a3b60faea8ef31d6fa754f1f15fb2569f8f4ebd",
+      "role": "measurement or controls"
+    },
+    "controls.csv": {
+      "bytes": 224,
+      "sha256": "24a9cf20d275a67dcc890e3011b2fadba86606f6bdece85bbb2234d35f3db075",
+      "role": "measurement or controls"
+    },
+    "xyz.pdf": {
+      "bytes": 49226,
+      "sha256": "8e5dda09832a0274728c83410774fe578832a5c32ca3d57f918c39e6c3860052",
+      "role": "plot"
+    },
+    "xyz.png": {
+      "bytes": 125039,
+      "sha256": "87a82f3498987dc5ca874c00e670de0bafcf0159f543f72e6eb0292877afe06c",
+      "role": "preview"
+    },
+    "README.md": {
+      "bytes": 1720,
+      "sha256": "011a40c1f9463fe94e7631e16535bb314313be5739d5e8960c3a8681259bbe09",
+      "role": "protocol"
+    }
+  }
+}

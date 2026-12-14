@@ -1,0 +1,31 @@
+{
+  "schema": "autocam-sealed-publication-v1",
+  "purpose": "P2 local publication displays, no model execution",
+  "source_revision": "45e94c8e62abc003683e086fff203e3a63588d28",
+  "myvis_revision": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+  "source_manifests": {
+    "P2_state_20261212T235052Z": "4e320b18702aebeaaae5b8410681b8b610d8b2d1b3f1a4277d0dfef8c165d59a",
+    "P2_lowband_20261213T012500Z": "bd13737240eda21e723aa10e3e490aef99bc6eb92217eb59f1221ce23f27871e",
+    "legacy-publication": "1b74a4a7526d6855b46f7fb3875dcee592cd4f4165f2a7607ae89af5ddee5a24"
+  },
+  "photos": "Paper_Grinding_Fusion_Lean legacy-publication/images/experimental_setup/redesign_crops, unchanged",
+  "recipe_sha256": {
+    "render.py": "6621b6ce9047ed22f173c5194de05c20de4984ee60445828d3b0bd1b9d90e6a3",
+    "visual_specs.json": "290c69ccc459952e240028eb59f041d7f6b7014f14aae355d0f85b4660cfc6fe"
+  },
+  "files": {
+    "images/p2_contact.pdf": "2a6d6d29c323d9783075cb427d9274af2bfadf252fd465f1995315bae5d390d5",
+    "images/p2_early.pdf": "3d87ec76ab83ac4cd9eff0929178f4a071f39db94cedc4e6ebf6a662310b544a",
+    "images/p2_frequency.pdf": "2a1939d240b0b7c8454c7b322ee8c9e9cf9e371c56d2192a2498948e767d7a94",
+    "images/p2_mechanics.pdf": "ffe7f491d4d488a0feede3a255c6b1e4cebb1c22462810228a51528912dc7d3b",
+    "images/p2_turns.pdf": "4a1761f1b7b855e2973c7adf9e677f2bd89cf6aab535c094c68004f4cb441e92",
+    "images/setup/cell_overview_wide.png": "49207818ad2024912e1e610f4b14792b8ca37d5daa912cf8716be605ef77165d",
+    "images/setup/grinding_zone_wide.png": "ce3a988ecc50e2a1dcbd099662fa459542813b5d11381ed3da7a524b0358c8e8",
+    "images/setup/ring_workpiece_compact.png": "ab1ee481c4d26e404e3fbfd3da08a18b57894fa20d66842afe17be91246644d5",
+    "receipts/contact.json": "dbdbc66ed698d67e166094ca63c46f60f79ee031cabd2c37546bc72dac4013f6",
+    "receipts/early.json": "a0bb7c8fb997fcde1cb36c1dfef1f9917821890c1f548b831c177c751ce7bb8b",
+    "receipts/frequency.json": "bbf8d4488f4615076bec3431a682b216d5958cb8df230947154a1a447087b171",
+    "receipts/mechanics.json": "085288bf3022ee8785b8768472312e5e8579b0ac9cd62e71747df267a6bd9ec3",
+    "receipts/turns.json": "cc18dd088ef86b3c17483282c0b794add1f5fb7fbe03f1516bc1b3a81fd3b6c3"
+  }
+}

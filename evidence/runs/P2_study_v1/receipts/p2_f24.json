@@ -1,0 +1,67 @@
+{
+  "spec": {
+    "stem": "p2_f24",
+    "width_mm": 164.6,
+    "height_mm": 76
+  },
+  "profile": {
+    "journal": "nature",
+    "use_tex": false,
+    "render_dpi": 100.0,
+    "raster_export_dpi": 900,
+    "font_candidates": [
+      "Arial"
+    ],
+    "explicit_fallback_font": null
+  },
+  "display_sha256": "9f1e7e5fdcf3bc59056984b5b017e379cde29754b0fc62babe766f682a0872ed",
+  "evidence": {
+    "purpose": "Early minus late = -1000 times archived signed change. Core at 2% advance.",
+    "myvis": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+    "sources": {
+      "evidence/runs/P2_bridge_20261213T005500Z/changes.csv": "1c75e83577204e74de713587e0958b455f5365303539721d2e259c039694ea93",
+      "evidence/runs/P2_bridge_20261213T005500Z/change_blocks.csv": "86a52336556af83b6929dab02b10f7f72725e0800ba39c3402be874041bbe9a5"
+    },
+    "blender": {}
+  },
+  "myvis_source_sha256": {
+    "src/visualization/figure_contract.py": "c030d1e35d6a6d2303fa923f46196932cd2bb6685649435e8ae0d94ece81c36f",
+    "src/visualization/plot_engine.py": "eab80cd57ac12a38c6903f5bb347baeb111e81aa76562666ac41d575f4f2aa1d",
+    "src/abstract/figure_interface.py": "e2ff0c83c0b6515cb134aef4172aa9f78274fcafb472e58d726c2b20c62126f0",
+    "src/visualization/nature_tokens.json": "d9ef530b032a347bbc02def005fe607c8d85f073c2885d4593e936a6884670ab",
+    "references/nature_figure_guidelines.md": "d7521e9a0ff3c55267141ebc97f771155f3b6a98cf65797a06cea99c858f9ea2"
+  },
+  "validation": {
+    "compliant": true,
+    "issues": [],
+    "warnings": [],
+    "summary": "0 issues, 0 warnings",
+    "checked_text_count": 52,
+    "overlap_count": 0
+  },
+  "outputs": {
+    "pdf": {
+      "path": "images/p2_f24.pdf",
+      "sha256": "fe23bfa62895aa9ff2d2a6cd156f5a2c2da0306498bdf292dda88e79335aebb0",
+      "pdf_audit": {
+        "pages": 1,
+        "width_mm": 164.59999821980793,
+        "height_mm": 76.00000144110784,
+        "fonts": [
+          {
+            "name": "HIQOUK+ArialMT",
+            "type": "Type0",
+            "extension": "ttf"
+          },
+          {
+            "name": "HIQOUK+Arial-BoldMT",
+            "type": "Type0",
+            "extension": "ttf"
+          }
+        ],
+        "editable_text_spans": 52,
+        "embedded_images": 0
+      }
+    }
+  }
+}

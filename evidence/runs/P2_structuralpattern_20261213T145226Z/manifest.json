@@ -1,0 +1,122 @@
+{
+  "archive_commit": "fa9a5114b3b6845fa5ee85f8094492a2d88d5003",
+  "base_sha": "20239c3b414fc46dbf486774276b7beacfee8dc0",
+  "failed_checks": [
+    "Raw reference core flat MAE 2.3334982903152497 dB rounds to 2.333 dB. TASK_004_STRUCTURE.md quotes 2.334 dB. Archived numerical comparisons match."
+  ],
+  "files": {
+    "README.md": {
+      "bytes": 5379,
+      "role": "Protocol, verification, limitations and scientific findings",
+      "sha256": "6f25f5c834c71c8228c0234921f11b77b578610087e4dc4dd44f6695b30de37c"
+    },
+    "identity_checks.csv": {
+      "bytes": 130122,
+      "role": "Derived results for identity checks",
+      "sha256": "ab3ab79124ddfe2192800dd7006c7fa241b0d6cc634c1ee53be5d2cbc3585e87"
+    },
+    "spectral_alignment.csv": {
+      "bytes": 15511,
+      "role": "Derived results for spectral alignment",
+      "sha256": "b713d80a265cec4c6b98e8dc54a40530b1596a75509c3f358ae401ca1faba8f2"
+    },
+    "spectral_components.csv": {
+      "bytes": 277393,
+      "role": "Derived results for spectral components",
+      "sha256": "17d593ebc273088fa32922083c4a72ff7d2e05cf4743a29dacf189249b2fd1ab"
+    },
+    "spectral_contrasts.csv": {
+      "bytes": 772532,
+      "role": "Derived results for spectral contrasts",
+      "sha256": "5f8b26eb8deb34feeba510155b51535784cf09d147d1b34db0edeec80bb4b7a7"
+    },
+    "structural_scenarios.csv": {
+      "bytes": 63363,
+      "role": "Derived results for structural scenarios",
+      "sha256": "381ffba654f90b1a5375f628b57b5ea19afc948fb777f5c3b7c043870b670587"
+    },
+    "structure.py": {
+      "bytes": 10715,
+      "role": "Deterministic scoring of archived inputs",
+      "sha256": "7d3ce414c0a2ff0477301a3c8f0c2e5f5a0271a5c9ba759d32f8efc79e5ed6a6"
+    }
+  },
+  "inputs": {
+    "evidence/runs/P2_h2shape_20261213T100518Z/README.md": {
+      "blob": "c69119b3c38ab58069c12b485511d8da6f057ec9",
+      "bytes": 4480,
+      "sha256": "2530ce5d04f42f94209ae42d0fb6227875bae0c8ca49bfa6cc6030c0e8db553d"
+    },
+    "evidence/runs/P2_h2shape_20261213T100518Z/h2.py": {
+      "blob": "ac5eeabd00d3b0d143e2ffad485c3fd66a298f8f",
+      "bytes": 5959,
+      "sha256": "6803d512837b4b97ba41a95e44becf4152789ff9783133802b61efd74b4ba4ff"
+    },
+    "evidence/runs/P2_h2shape_20261213T100518Z/h2_scores.csv": {
+      "blob": "4562af042cef86f9bda5077cfaaf681389673bd6",
+      "bytes": 89019,
+      "sha256": "fa84ea8e55f80e2507789376d5f40468ffecd76536474570187396ff93013477"
+    },
+    "evidence/runs/P2_h2shape_20261213T100518Z/manifest.json": {
+      "blob": "c5321ac0dc1e2c206d70d112cc010c7ac7648ce4",
+      "bytes": 3477,
+      "sha256": "5132e24375cdf4d97e93dc85c5d95199ebdbd24af8a414806cb2bb8957867ea5"
+    },
+    "evidence/runs/P2_h2shape_20261213T100518Z/spectral_differences.csv": {
+      "blob": "a6b12555957018b0ec702b3f682871464331d65d",
+      "bytes": 10671723,
+      "sha256": "ad0efcdba53084a8373e1009b2c8d3c21fb34bae82a59051089dd1b1cd82b2db"
+    },
+    "evidence/runs/P2_h2shape_20261213T100518Z/summary.csv": {
+      "blob": "bfda5b879085fbe0686509311bcd31d334403500",
+      "bytes": 15242,
+      "sha256": "0ce834303431eed684da178e1d0f1e9c5c533c972a10423239e8f6f419093041"
+    },
+    "evidence/runs/P2_lowfrf_20261213T081839Z/README.md": {
+      "blob": "26613df5d52102eb6e681d7357b11c182ce06b42",
+      "bytes": 3632,
+      "sha256": "76cc107f4eb9e2c6365b194c109774d4a374fc24924a017341b073c98de15841"
+    },
+    "evidence/runs/P2_lowfrf_20261213T081839Z/manifest.json": {
+      "blob": "55a0daf339c2864382409a01c18058565f787819",
+      "bytes": 7614,
+      "sha256": "008ab2848f12c6ff399955fb16d2e0f31ac168dbf54a4067902106a5f86a8b93"
+    },
+    "evidence/runs/P2_lowfrf_20261213T081839Z/scores.csv": {
+      "blob": "1291a145ac7eec1503a3fc32d089f576c49af9fa",
+      "bytes": 100132,
+      "sha256": "70fe39eec52064089992ccb17f2da7fbb6fdac406a56bea6b0a67d63e716f0df"
+    },
+    "evidence/runs/P2_lowfrf_20261213T081839Z/spectra.csv": {
+      "blob": "fcc2bd859f6cd11491449e3054a7311313499eff",
+      "bytes": 34106690,
+      "sha256": "a3a666eba4e86eae736b456944abfd081a661e9eb8b2550a2909655b9b2e8322"
+    },
+    "research/handoffs/TASK_004_INPUTS.json": {
+      "blob": "a17b0769680ac72f07dae80edbe20b4c38b15837",
+      "bytes": 17905,
+      "sha256": "e4318ee92d16710d4a80d4925ca7af9076eac72bd30a6971c9e0f2fe07ba049f"
+    },
+    "research/handoffs/TASK_004_STRUCTURE.md": {
+      "blob": "5e891680db2076211ee67046b6c726e9db7f6d1c",
+      "bytes": 2094,
+      "sha256": "d28110daa9393dbe3b94e4b8bd1897e39bcb0ba41750f96a857592fda17d593b"
+    }
+  },
+  "job": "structure",
+  "missing_inputs": [],
+  "queue_sha256": "94e598e04b2905cd83adff8ce2b4af1908ae8dfeb3588c297ac013f947503dff",
+  "replay": "Copy structure.py to an empty directory and run python3 -Bu structure.py ROOT there. ROOT is the dispatch checkout.",
+  "request": "research/handoffs/TASK_004.md",
+  "request_commit": "20239c3b414fc46dbf486774276b7beacfee8dc0",
+  "request_sha256": "c94eac796163d060127b507ac6bda8b74633804cd56250401ff42e997a25e85f",
+  "run": "P2_structuralpattern_20261213T145226Z",
+  "software": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "python": "3.11.11"
+  },
+  "status": "incomplete",
+  "task": "TASK-004",
+  "verification": "All CSVs reproduced byte-for-byte. See README.md for checks, adverse findings and claim limits."
+}

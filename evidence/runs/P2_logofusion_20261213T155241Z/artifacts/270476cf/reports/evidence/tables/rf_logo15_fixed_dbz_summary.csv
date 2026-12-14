@@ -1,0 +1,2 @@
+experiment_id,model,representation,n_conditions,n_samples,mean_mae,median_condition_mae,std_condition_mae,min_condition_mae,max_condition_mae,max_condition,trimmed_mean_10
+rf-logo15-fixed-dbz-v1,RandomForestRegressor,AE-dB-z + Vib-dB-z,16,319,0.02013921440627843,0.009384223252009008,0.03470155776746624,0.0028947489634978986,0.13726841244728938,7,0.013004590649261974

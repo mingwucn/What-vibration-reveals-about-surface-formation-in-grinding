@@ -1,0 +1,229 @@
+{
+  "run": "P2_lowfrf_20261213T081839Z",
+  "request_commit": "85adb05565c1d024f5ff32f522a9ae53add7626e",
+  "base_sha": "85adb05565c1d024f5ff32f522a9ae53add7626e",
+  "request": "research/handoffs/P2_LOW_FREQUENCY_MECHANICS.md",
+  "request_sha256": "ad598ef67287803339c14e214e046d7fcd87736ddf547cba0dfde9812757eb34",
+  "queue_sha256": "b917a32862461fc240afdb96e5b09d267947ef2df55735206349deecaea76fed",
+  "archive_commit": "45e94c8e62abc003683e086fff203e3a63588d28",
+  "inputs": {
+    "evidence/runs/P2_lowband_20261213T012500Z/power.npz": {
+      "sha256": "4d95e069ba1e1f309ba0cd8e16f84e8882e6902100cbcd07bc5168552be4cd41",
+      "bytes": 14606142,
+      "blob": "2199e973b55b9a04eef420affed24fc7e16eea33"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/observed.csv": {
+      "sha256": "f7cd35dbe4c39affa9691db146c4f7573ffd24f8e65c5594468c5af11d444295",
+      "bytes": 73046,
+      "blob": "669f48cb994d99b5f4313759a33a082fafe1d071"
+    },
+    "evidence/runs/P2_closure_20261213T003217Z/fe.py": {
+      "sha256": "e81452592bfdc39c2dd47e7ab946949fed9fc7e2320c21c0572d5103e60a2642",
+      "bytes": 2212,
+      "blob": "58d644474035f87f00c900541952e0e6cac38ff4"
+    },
+    "evidence/runs/P2_closure_20261213T003217Z/replay.md": {
+      "sha256": "6e238e312ac02484093abda4b51d24b5e8a9a81d5006991a0fbdd3a14c30e44f",
+      "bytes": 5557,
+      "blob": "6a03549b31620351774ecb6ff470f2be124d47e7"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/transfer.py": {
+      "sha256": "4afbefeb9b4b819dd91400c387f05258336b13f1520c33fe0783f44c53c1c1f9",
+      "bytes": 1773,
+      "blob": "19b01c4f2b62b89885b5a256a0e788ee570d5d49"
+    },
+    "evidence/runs/P2_state_20261212T235052Z/forces.csv": {
+      "sha256": "673e3e21db309a1e29645edec5163f289d4cba823f6625cb2d44162dac2cccac",
+      "bytes": 35232,
+      "blob": "ccbc4784978a90d36a916ba531e9bd82ebc2bd07"
+    },
+    "evidence/runs/P2_state_20261212T235052Z/loads.npz": {
+      "sha256": "dc6257d527f89c97f84c70b69f59c5fcb717345851aa76a7b2a7a4e1c9f4cc4a",
+      "bytes": 655688,
+      "blob": "f40fa2b01cdae71de2e1e3ea8ba7a790de09bbda"
+    }
+  },
+  "units": "Hz, mm/N, dimensionless relative power, dB",
+  "folds": "core excludes 7-9, all includes 16. Block and rpm hold out whole groups. Both cohorts. Empirical only trained, passes 1-5.",
+  "parameters": {
+    "mesh_mm": [
+      2,
+      3
+    ],
+    "loss": [
+      0.02,
+      0.01,
+      0.04
+    ],
+    "stiffness_N_mm": [
+      10000,
+      1000,
+      100000
+    ],
+    "spacing_hz": [
+      12.5,
+      25
+    ],
+    "band_hz": [
+      1000,
+      3000
+    ],
+    "seeds": [],
+    "settings": "One factor at a time, see diagnostics.csv and transfer.py"
+  },
+  "software": {
+    "python": "3.11.11",
+    "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3"
+    },
+    "solver": {
+      "ngsolve": "6.2.2608",
+      "netgen-mesher": "6.2.2608",
+      "netgen-occt": "7.8.1",
+      "ngsolve-openblas": "0.3.33",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "python": "3.11.11"
+    }
+  },
+  "commands": [
+    "solver_python -B fe.py 2 .02",
+    "solver_python -B fe.py 2 .01",
+    "solver_python -B fe.py 2 .04",
+    "solver_python -B fe.py 3 .02",
+    "python -B transfer.py ROOT",
+    "python -B audit.py"
+  ],
+  "threads": "OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=MKL_NUM_THREADS=1",
+  "timing": {
+    "frf202": {
+      "start_utc": "2026-12-13T08:18:52+00:00",
+      "end_utc": "2026-12-13T08:19:18.760449+00:00",
+      "approx_wall_s": 26.76
+    },
+    "frf201": {
+      "start_utc": "2026-12-13T08:18:52+00:00",
+      "end_utc": "2026-12-13T08:19:19.503447+00:00",
+      "approx_wall_s": 27.5
+    },
+    "frf204": {
+      "start_utc": "2026-12-13T08:18:52+00:00",
+      "end_utc": "2026-12-13T08:19:16.728455+00:00",
+      "approx_wall_s": 24.73
+    },
+    "frf302": {
+      "start_utc": "2026-12-13T08:18:52+00:00",
+      "end_utc": "2026-12-13T08:19:06.575485+00:00",
+      "approx_wall_s": 14.58
+    },
+    "handfrf": {
+      "start_utc": "2026-12-13T08:21:29+00:00",
+      "end_utc": "2026-12-13T08:21:39.760534+00:00",
+      "approx_wall_s": 10.76
+    },
+    "auditfrf": {
+      "start_utc": "2026-12-13T08:22:22+00:00",
+      "end_utc": "2026-12-13T08:22:26.419396+00:00",
+      "approx_wall_s": 4.42
+    }
+  },
+  "counts": {
+    "scenarios": 7,
+    "free_grids": 4,
+    "spectral_rows": 224112,
+    "comparisons": 1218
+  },
+  "status": "complete",
+  "failed_checks": [],
+  "missing_inputs": [],
+  "validation": "Input hashes verified at both commits. Numerical assertions and audit.py passed. See README.md for adverse scientific outcomes.",
+  "files": {
+    "README.md": {
+      "bytes": 3632,
+      "sha256": "76cc107f4eb9e2c6365b194c109774d4a374fc24924a017341b073c98de15841",
+      "role": "methods and interpretation"
+    },
+    "audit.py": {
+      "bytes": 1236,
+      "sha256": "3c6e495ec98d954ce93617e360cb6e316ef778943f715df93e87ccb4c6abd91e",
+      "role": "producer or validation"
+    },
+    "by_speed.csv": {
+      "bytes": 33671,
+      "sha256": "f9a3c1541b18fa0a2aa8a15bd95c2034cc47a23c791b97ae70baae4fda46dea6",
+      "role": "retained numerical results"
+    },
+    "diagnostics.csv": {
+      "bytes": 5120,
+      "sha256": "82398bcdd41e817a4d8cf06027638a8e46f8a0c1bd1a8280fe731856814130fb",
+      "role": "retained numerical results"
+    },
+    "empirical_db.npz": {
+      "bytes": 582338,
+      "sha256": "b194b999274356177790b58b0aefdadd7b801f6d1215211520dffcb449516838",
+      "role": "numerical arrays"
+    },
+    "fe.py": {
+      "bytes": 2131,
+      "sha256": "c61e7967f51f69dbd0b2b3ab3d7ea039c487ecbb1144da4bbb3fcaca78af98e6",
+      "role": "producer or validation"
+    },
+    "low2_0.01.npz": {
+      "bytes": 215046,
+      "sha256": "45f257ba1ba647367ffbce10f7fa9d85329d7d74307c6255abd2ce4db97a29a9",
+      "role": "numerical arrays"
+    },
+    "low2_0.02.npz": {
+      "bytes": 215046,
+      "sha256": "4600334558d0be0a01b811b8455ffedf51517219b40474e6021f0bb9265bc563",
+      "role": "numerical arrays"
+    },
+    "low2_0.04.npz": {
+      "bytes": 215046,
+      "sha256": "f50f3af04ce571919037a35d48cb1c3a1884e2bf74874aeb6fc655e6424a8aa6",
+      "role": "numerical arrays"
+    },
+    "low3_0.02.npz": {
+      "bytes": 215046,
+      "sha256": "adef66d3abbab726337290255145a3b252ba1021704009408c423d0a1a372971",
+      "role": "numerical arrays"
+    },
+    "measured.npz": {
+      "bytes": 1476502,
+      "sha256": "36bf0c9e08f3a3d0eb71f9a3aad2d56f69cef1ae07710244624c94832fe09771",
+      "role": "numerical arrays"
+    },
+    "per_block.csv": {
+      "bytes": 47879,
+      "sha256": "a14102ade76e5f96b2b9bc70bd45bbe1684423ec206694ce6929f61081c5a44d",
+      "role": "retained numerical results"
+    },
+    "scores.csv": {
+      "bytes": 100132,
+      "sha256": "70fe39eec52064089992ccb17f2da7fbb6fdac406a56bea6b0a67d63e716f0df",
+      "role": "retained numerical results"
+    },
+    "spectra.csv": {
+      "bytes": 34106690,
+      "sha256": "a3a666eba4e86eae736b456944abfd081a661e9eb8b2550a2909655b9b2e8322",
+      "role": "retained numerical results"
+    },
+    "summary.csv": {
+      "bytes": 8348,
+      "sha256": "24b24b00e20eeda3eb07fbbe0ad4dc76a29b69417755acb30952dc14b3249169",
+      "role": "retained numerical results"
+    },
+    "transfer.csv": {
+      "bytes": 221923,
+      "sha256": "c027b0300808f3764853185f2839d1b7fef334330cc12e10984ab2850cf22291",
+      "role": "retained numerical results"
+    },
+    "transfer.py": {
+      "bytes": 5504,
+      "sha256": "133d74f001252b47e1ec4d68856735840e66d8551905acfab2fd467300e3c3fc",
+      "role": "producer or validation"
+    }
+  }
+}

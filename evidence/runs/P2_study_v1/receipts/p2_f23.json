@@ -1,0 +1,67 @@
+{
+  "spec": {
+    "stem": "p2_f23",
+    "width_mm": 164.6,
+    "height_mm": 73
+  },
+  "profile": {
+    "journal": "nature",
+    "use_tex": false,
+    "render_dpi": 100.0,
+    "raster_export_dpi": 900,
+    "font_candidates": [
+      "Arial"
+    ],
+    "explicit_fallback_font": null
+  },
+  "display_sha256": "e7d0dc6f3975ef86900bfb7239a421fa5de806503039cbf537f654a0c3a54c9d",
+  "evidence": {
+    "purpose": "Envelope peak medians and nominal rival peaks. Central-window block coherence.",
+    "myvis": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+    "sources": {
+      "evidence/runs/P2_mechanics_20261212T230418Z/frequency.csv": "576cecfc65af897a65bac1b00d5e4b25c31ce02840fbf5141c7bf36f3705bfee",
+      "evidence/runs/P2_closure_20261213T003217Z/band_blocks.csv": "a93a98bc76252f99a2cfbe82e5f146154ff7173e9586f42c167ba5e9dd371318"
+    },
+    "blender": {}
+  },
+  "myvis_source_sha256": {
+    "src/visualization/figure_contract.py": "c030d1e35d6a6d2303fa923f46196932cd2bb6685649435e8ae0d94ece81c36f",
+    "src/visualization/plot_engine.py": "eab80cd57ac12a38c6903f5bb347baeb111e81aa76562666ac41d575f4f2aa1d",
+    "src/abstract/figure_interface.py": "e2ff0c83c0b6515cb134aef4172aa9f78274fcafb472e58d726c2b20c62126f0",
+    "src/visualization/nature_tokens.json": "d9ef530b032a347bbc02def005fe607c8d85f073c2885d4593e936a6884670ab",
+    "references/nature_figure_guidelines.md": "d7521e9a0ff3c55267141ebc97f771155f3b6a98cf65797a06cea99c858f9ea2"
+  },
+  "validation": {
+    "compliant": true,
+    "issues": [],
+    "warnings": [],
+    "summary": "0 issues, 0 warnings",
+    "checked_text_count": 41,
+    "overlap_count": 0
+  },
+  "outputs": {
+    "pdf": {
+      "path": "images/p2_f23.pdf",
+      "sha256": "57791eb746ea3bcde8ccb4d5aceef1b313b1620aac43139382aa88c0af41469c",
+      "pdf_audit": {
+        "pages": 1,
+        "width_mm": 164.59999821980793,
+        "height_mm": 73.0000015258789,
+        "fonts": [
+          {
+            "name": "HIQOUK+ArialMT",
+            "type": "Type0",
+            "extension": "ttf"
+          },
+          {
+            "name": "HIQOUK+Arial-BoldMT",
+            "type": "Type0",
+            "extension": "ttf"
+          }
+        ],
+        "editable_text_spans": 41,
+        "embedded_images": 0
+      }
+    }
+  }
+}

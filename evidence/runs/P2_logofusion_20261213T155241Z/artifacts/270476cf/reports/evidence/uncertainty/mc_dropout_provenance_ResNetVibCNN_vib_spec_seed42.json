@@ -1,0 +1,27 @@
+{
+  "script": "scripts/mc_dropout_full_logo.py",
+  "checkpoint_tag": "_seed42",
+  "scale_target": false,
+  "validation_assignment": "canonical_seed42",
+  "n_mc": 50,
+  "z": 1.96,
+  "date": "2026-07-28T14:41:17",
+  "checkpoints": {
+    "ResNetVibCNN_vib_spec_fold0_repeat0_seed42.pt": "c0b287102a5d41d1b012ca6d617a910dc088269894020a174dbd9edbb5fe4fa3",
+    "ResNetVibCNN_vib_spec_fold1_repeat0_seed42.pt": "888a31a2a0899cdfbb8a1e327982b984dd15363f1112253679d5b0dba4f4262d",
+    "ResNetVibCNN_vib_spec_fold2_repeat0_seed42.pt": "a2aa78ad8ba10758332fd4ad1a45893e4007abdb96bec185c8ea09b6cf2aa819",
+    "ResNetVibCNN_vib_spec_fold3_repeat0_seed42.pt": "e8a8b09dee31df731356637be5d330c7bd06aa0126dfebd20ad820c619449c1a",
+    "ResNetVibCNN_vib_spec_fold4_repeat0_seed42.pt": "18a01e149a4c44ca7029efccd7911b3d9dfdd2b12ccb5626cf7e66e2149895a0",
+    "ResNetVibCNN_vib_spec_fold5_repeat0_seed42.pt": "0afa1178f8840d16146cf0261ac7a97cad8c18ca64914d211ae77b60bddd486d",
+    "ResNetVibCNN_vib_spec_fold6_repeat0_seed42.pt": "7b1111901bda1b67df64e2684c80e8d2d6186ca56e4a9d195f78e272cd58a527",
+    "ResNetVibCNN_vib_spec_fold7_repeat0_seed42.pt": "757fe60245c6f5a97a0e75fb84480fadb288f87f7f5d891dd2dc090c7054276e",
+    "ResNetVibCNN_vib_spec_fold8_repeat0_seed42.pt": "b63e1d793847dd4ca6aa08d1a21ed271a1fbeb48e5a275fcec1f2563110d325d",
+    "ResNetVibCNN_vib_spec_fold9_repeat0_seed42.pt": "4b05c8b5ca9942e6e9ad58b7375ebc73e8f6db217264cd1368cdb5232d139f00",
+    "ResNetVibCNN_vib_spec_fold10_repeat0_seed42.pt": "83cb99941ada8b46c2c5f17c61ce15fa12c506fb918d8e103fd778538bcb6019",
+    "ResNetVibCNN_vib_spec_fold11_repeat0_seed42.pt": "41441239bd9f82354aaa2e6563dc71e43197c79df7af8bbb8ac204ae24fb4a4e",
+    "ResNetVibCNN_vib_spec_fold12_repeat0_seed42.pt": "5d40075b42118a50a7cb2ab382f777bbd42107e02460a5ef3777ab8310987fc4",
+    "ResNetVibCNN_vib_spec_fold13_repeat0_seed42.pt": "c71c9e1a0655eb1ce0e6cb8c2d71c0dcd05d89184f93a420e2c8f558a299c143",
+    "ResNetVibCNN_vib_spec_fold14_repeat0_seed42.pt": "2ed7b86e80debc16f2800fd5f4d89ba0f4289847e36073a0519b9b26a89d9f96",
+    "ResNetVibCNN_vib_spec_fold15_repeat0_seed42.pt": "84b7b999b42470ae2bb8ae502b00ae390f6f048ac61a1496023a1f114ce06119"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-10-22",
+  "scope": "documentary_inspection_of_existing_records_and_outputs",
+  "submission_clearance": "not_certified",
+  "scientific_numerical_artifacts_modified": false,
+  "training_rerun": false,
+  "inference_rerun": false,
+  "cache_regeneration": false,
+  "physical_experiments": false,
+  "raw_signal_reconstruction": false,
+  "source_records": {
+    "thesis": {
+      "path_from_computational_root": "data/西安交通大学硕士学位论文-最终版-陈勃昊-5.24.pdf",
+      "sha256": "4da32a80eafe0dcc479347059342be8586f342f80fe07e45ec106329f525cabc",
+      "author": "Bohao Chen",
+      "year": 2024,
+      "institution": "Xi'an Jiaotong University",
+      "bibliography_key": "Chen2024Thesis",
+      "pdf_pages": {"title": [1, 3], "vibration_sensor": [31], "ae_sensors": [32], "profilometer": [33], "campaign_and_metrology": [64, 65], "target_examples_and_subset": [66]}
+    },
+    "roughness_csv": {
+      "path_from_computational_root": "data/surface roughness.csv",
+      "sha256": "2559ba01e788e019cdc35e454d542bebbb196ff6d9266496e04bf6af11606b12",
+      "row_count": 320,
+      "contains_sample_ids": false,
+      "contains_individual_measurement_traces": false
+    },
+    "parameter_workbook": {
+      "path_from_computational_root": "data/parameters.xlsx",
+      "sha256": "4ee575295b17502f8e6f04459b0f37db17e26e18690f6f85e017422d8d8892d2",
+      "setting_count": 16,
+      "all_setting_triples_match_p1": true
+    }
+  },
+  "present_archive_lineage": {
+    "raw_ae_file_count": 320,
+    "raw_vibration_folder_count": 320,
+    "retained_pass_count": 319,
+    "per_archived_block_counts": [19, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20],
+    "source_index_convention": "zero_based_index=(condition_id-1)*20+(sample_id-1)",
+    "retained_source_indices_inclusive": [1, 319],
+    "excluded_sample": {"condition_id": 1, "sample_id": 1, "raw_ae_present": true, "raw_vibration_present": true, "spectral_and_physics_intermediate_present": false, "engineered_feature_present": true, "raw_invalidity_established": false},
+    "target_export_matches_after_existing_float32_format": 319,
+    "cache_targets_bitwise_equal_original_float32_excluding_first_row": true,
+    "physical_setting_assignment_independently_authenticated": false,
+    "authenticated_acquisition_date_recovered": false
+  },
+  "published_lineage": {
+    "classification": "archival_reanalysis_with_common_research_lineage_and_partial_target_correspondence",
+    "thesis_displayed_targets_matching_at_global_indices": 14,
+    "independent_acquisition_established": false,
+    "complete_published_raw_record_identity_established": false,
+    "independent_validation_by_shi_or_chen": false,
+    "thesis_small_subset_description": "first_five_passes_per_setting_80_records",
+    "all_published_subset_membership_authenticated": false,
+    "unresolved_thesis_setting_labels": [
+      {"one_based_global_rows_inclusive": [158, 160], "targets_um": [0.2296, 0.2232, 0.2316], "thesis_nominal_setting_id_in_p1": 7, "archive_block_id": 8},
+      {"one_based_global_rows_inclusive": [161, 162], "targets_um": [0.0960, 0.0998], "thesis_nominal_setting_id_in_p1": 8, "archive_block_id": 9}
+    ]
+  },
+  "training_output_inspection": {
+    "source_commit": "6139ab662b973285a1439b50efeeb590badb4cd7",
+    "artifact_commit": "a40f185354d1f7e87ca4026a461d8b1db1d1b9c1",
+    "pinned_numerical_snapshot": "270476cfb3823f74bae18a57ce8df583df099256",
+    "primary_prediction_csvs_matching_pinned_blobs": 6,
+    "primary_experiment_series": 12,
+    "experiment_pass_records": 3828,
+    "saved_fold_metric_rows_reconciled": 112,
+    "maximum_absolute_metric_difference_upper_bound": 2.8e-17,
+    "logged_fixed_and_nested_fold_maes_matching_at_printed_precision": 64,
+    "primary_protocol_input_hashes": "literal_constants_in_fixed_script_not_runtime_computed_other_11_entries_omit_cache_digests",
+    "primary_outer_fold_checkpoints_recovered": false,
+    "resolved_historical_environment_recovered": false,
+    "historical_runtime_input_receipt_recovered": false,
+    "historical_rf_checkpoint_hashes_matching_timing_ledger": 32,
+    "historical_dbz_prediction_hashes_matching_manifest": 16,
+    "historical_models_are_primary_logo15_models": false
+  },
+  "present_cache_identity": {
+    "prior_completed_receipt": "hand-off/local-runs/20261022T091450Z-1593927/L03_cache_identity.json",
+    "prior_cache_audit_rerun_for_this_correction": false,
+    "status": "present_cache_identities_audited_not_training_reproduced",
+    "full_spectral_array_digests_matching_preserved_ledger": 6,
+    "preserved_ledger_path": "reports/evidence/tables/cache_provenance.csv",
+    "preserved_ledger_blob": "8df93aa0d94b97f84409f0a40903b3f721a27cec",
+    "file_sha256": {
+      "mean_specs.npz": "ac1bdbea30b4fabdfb74dbbaf5c2a02daa23e3a21283f1e27b180d32b60b52c0",
+      "alternative_reps.npz": "02e55e16b6867a058330c23d9f51e5caf101da099bc6802e11cd9b39c3cd7400"
+    },
+    "array_sha256_c_contiguous": {
+      "ae_spec": "e19ab882af8980dba983fe09b594e2a1a23ceaf9bc6ede324e338c61e90c35b6",
+      "vib_spec": "7f9573cb3fe9635563aeefbc04158e1b50fa8ecdcb8827563e680f335e1bea1b",
+      "ae_logspec": "33e9bade3f4b8eeb234e0b952a77f15eaacf024fc4b3446bd72b88547bbc05ed",
+      "vib_logspec": "eaf5bd9e879ffe0d00ef9008093d248f6c02d3503a9d98f4f687110d936843ae",
+      "ae_mel": "ddc30dfd872afdbaae2946811f02aa188b04345a09a0a10921620b37729d0156",
+      "vib_mel": "b1f04f5e4e95559472fb8e1406c68447ae59ab69140dacac92698d29f31c29a4"
+    }
+  },
+  "interpretation_limits": {
+    "group_holdouts_are_independently_verified_physical_setting_transfer": false,
+    "source_reported_accelerometer_upper_working_frequency_hz": 10000,
+    "upper_band_sensitivity_lower_edge_hz": 15000,
+    "upper_band_claim": "predictive_sensitivity_of_recorded_inputs_not_calibrated_mechanical_response",
+    "source_reported_profilometry_positions_per_pass": 5,
+    "source_reported_instrument_display_resolution_um": 0.001,
+    "study_specific_measurement_uncertainty_established": false
+  },
+  "correction_verification": {
+    "scope": "static_source_and_latex_only_not_model_or_experiment_reproduction",
+    "git_diff_check": "PASS",
+    "source_integration_check": "PASS",
+    "active_labels": 93,
+    "cited_keys": 45,
+    "protected_scientific_files_checked": 64,
+    "protected_numerical_trees_unchanged_from_pre_correction_head": true,
+    "latex_builds": {"Manuscript": 43, "HighlightsPage": 1, "GraphicalAbstract": 1},
+    "undefined_pdf_citations_or_references": false,
+    "full_visual_signoff": false,
+    "full_verification_runner_rerun": false,
+    "regression_suite_rerun": false,
+    "local_build_directory": "hand-off/local-runs/20261022-lineage-tex-QnhCqQwr"
+  },
+  "unresolved": [
+    "physical_setting_assignment_for_discrepant_published_labels",
+    "complete_cross_publication_measurement_and_raw_signal_identity",
+    "authenticated_acquisition_dates_and_measurement_level_chain_of_custody",
+    "historical_primary_training_input_bytes_and_exact_environment",
+    "raw_to_cache_reconstruction",
+    "study_specific_measurement_uncertainty_and_calibrated_signal_transfer_functions"
+  ]
+}

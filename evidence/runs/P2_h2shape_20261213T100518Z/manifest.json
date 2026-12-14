@@ -1,0 +1,79 @@
+{
+  "run": "P2_h2shape_20261213T100518Z",
+  "task": "TASK-002",
+  "project": "PRJ-001",
+  "hypothesis": "H2",
+  "status": "complete",
+  "failed_checks": [],
+  "missing_inputs": [],
+  "base_sha": "0381ee0ba82a688b593ac950b13a0d9645768f68",
+  "request_commit": "0381ee0ba82a688b593ac950b13a0d9645768f68",
+  "request": "research/handoffs/P2_HYPOTHESIS_TESTS.md",
+  "request_sha256": "6cff3abd1eaea973061bef3dded79b90871d499d2f3389f25638c1f21f8f87f4",
+  "queue_sha256": "a29dd08474cb1cb3a19861299bbcaf305365c84c05874e4ca7f11494539b4975",
+  "retained_revision": "9f57d70f80237d5ae0804d27d658b56ef13b632d",
+  "inputs": {
+    "evidence/runs/P2_lowfrf_20261213T081839Z/spectra.csv": {
+      "sha256": "a3a666eba4e86eae736b456944abfd081a661e9eb8b2550a2909655b9b2e8322",
+      "bytes": 34106690,
+      "blob": "fcc2bd859f6cd11491449e3054a7311313499eff"
+    },
+    "evidence/runs/P2_lowfrf_20261213T081839Z/scores.csv": {
+      "sha256": "70fe39eec52064089992ccb17f2da7fbb6fdac406a56bea6b0a67d63e716f0df",
+      "bytes": 100132,
+      "blob": "1291a145ac7eec1503a3fc32d089f576c49af9fa"
+    },
+    "evidence/runs/P2_lowfrf_20261213T081839Z/README.md": {
+      "sha256": "76cc107f4eb9e2c6365b194c109774d4a374fc24924a017341b073c98de15841",
+      "bytes": 3632,
+      "blob": "26613df5d52102eb6e681d7357b11c182ce06b42"
+    }
+  },
+  "files": {
+    "README.md": {
+      "sha256": "2530ce5d04f42f94209ae42d0fb6227875bae0c8ca49bfa6cc6030c0e8db553d",
+      "bytes": 4480,
+      "role": "Study question, methods, controls, interpretation, limitations and reproduction"
+    },
+    "h2.py": {
+      "sha256": "6803d512837b4b97ba41a95e44becf4152789ff9783133802b61efd74b4ba4ff",
+      "bytes": 5959,
+      "role": "Executable arithmetic and protocol checks on archived rows"
+    },
+    "h2_scores.csv": {
+      "sha256": "fa84ea8e55f80e2507789376d5f40468ffecd76536474570187396ff93013477",
+      "bytes": 89019,
+      "role": "Matched spectral errors for every scenario and held block",
+      "rows": 406
+    },
+    "omissions.csv": {
+      "sha256": "0e68fb0cdcd8ee6f8bec472d24e745510728656933d502504ba317762d6ffa58",
+      "bytes": 64465,
+      "role": "All single-scored-block omission contrasts",
+      "rows": 1218
+    },
+    "spectral_differences.csv": {
+      "sha256": "ad0efcdba53084a8373e1009b2c8d3c21fb34bae82a59051089dd1b1cd82b2db",
+      "bytes": 10671723,
+      "role": "Reference-case differential measured and model spectra by frequency",
+      "rows": 116058
+    },
+    "summary.csv": {
+      "sha256": "0ce834303431eed684da178e1d0f1e9c5c533c972a10423239e8f6f419093041",
+      "bytes": 15242,
+      "role": "Sensitivity and reference contrasts with wins and deletion extrema",
+      "rows": 84
+    }
+  },
+  "units": "Hz, dB, differential MAE dB",
+  "folds": "Original block and workpiece rpm holdouts separately. Equal scored block weights. Primary excludes 7–9, all includes 1–16. Each omission changes scoring only.",
+  "method": "Deterministic retrospective arithmetic only. No training, inference, waveform extraction, solver or acquisition. See README.md.",
+  "validation": "2001 frequencies. Reconciled 1218 archived scores. Independent residual comparisons for 406 scenario-block rows and all omission endpoints. Clean script replay reproduced every CSV byte for byte.",
+  "software": {
+    "python": "3.11.11",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "system": "Linux"
+  },
+  "command": "Copy h2.py into fresh directory, then run python -B h2.py MANUSCRIPT_ROOT"
+}

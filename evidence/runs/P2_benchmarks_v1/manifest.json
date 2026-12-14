@@ -1,0 +1,44 @@
+{
+  "schema": "autocam-sealed-publication-v1",
+  "purpose": "Three distinct same-pass benchmarks, plotted from retained scores in nm",
+  "source_revision": "45e94c8e62abc003683e086fff203e3a63588d28",
+  "myvis_revision": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+  "sources": {
+    "seeds": {
+      "repository": "Paper_Grinding_Fusion_Lean",
+      "commit": "889c084c3a60038d1f3fe9b21dd1ef0ea6f4f63d",
+      "source": "evidence/runs/legacy-publication/main/matched_seed_table.tex",
+      "blob": "09c564185f0db96faf6e58e027e1911a22327ac6",
+      "sha256": "50d03da8156a51d4d775a7970a258e9a07ded30b3bcad426bc05cbf364412273",
+      "local": "evidence/runs/P2_benchmarks_v1/sources/matched_seed_table.tex"
+    },
+    "fixed": {
+      "repository": "Paper_Grinding_Fusion_Lean",
+      "commit": "889c084c3a60038d1f3fe9b21dd1ef0ea6f4f63d",
+      "source": "evidence/runs/legacy-publication/evidence/restored-context/source/fixed_input_representation_comparison.csv",
+      "blob": "ccb05471dc6f7a54c8043b1b7b56546375d90ac4",
+      "sha256": "46aa030f46f65aaaf4d35ade63ce0ddd84c345f630ef64fd0c6aea175a4959af",
+      "local": "evidence/runs/P2_benchmarks_v1/sources/fixed_input_representation_comparison.csv"
+    },
+    "refits": {
+      "repository": "Paper_Grinding_XAI",
+      "commit": "45e94c8e62abc003683e086fff203e3a63588d28",
+      "source": "evidence/runs/P2_full_20261212T223803Z_r2/summary.csv",
+      "blob": "58d8f94248d72129c02dd2e02469298c29657057",
+      "sha256": "560afe405025218527664b07c0efa7ff1d44ed35ff4883820756b97713e0640b",
+      "local": "evidence/runs/P2_full_20261212T223803Z_r2/summary.csv"
+    }
+  },
+  "recipe_sha256": {
+    "images/scripts/benchmarks.py": "f71c1c6e5c3c90c444cbf7d89cf2268b35b92b1fae550774e3c0611fdbddb4ba",
+    "images/scripts/prediction_plates.py": "eb84f6ef498e76aed66c6efb13024eb81701941cd90ea301a6dfab3da8dc0662",
+    "images/scripts/render.py": "6621b6ce9047ed22f173c5194de05c20de4984ee60445828d3b0bd1b9d90e6a3",
+    "images/scripts/visual_specs.json": "290c69ccc459952e240028eb59f041d7f6b7014f14aae355d0f85b4660cfc6fe"
+  },
+  "files": {
+    "images/p2_benchmarks.pdf": "b6e91b15a6f858a3249dabc34fdbd8bbe0789cde317b965bb2015498b6002861",
+    "receipts/p2_benchmarks.json": "429b0770709e01b6e666346b25a0307dc512310a6da35cce3ce07d2c61f46578",
+    "sources/fixed_input_representation_comparison.csv": "46aa030f46f65aaaf4d35ade63ce0ddd84c345f630ef64fd0c6aea175a4959af",
+    "sources/matched_seed_table.tex": "50d03da8156a51d4d775a7970a258e9a07ded30b3bcad426bc05cbf364412273"
+  }
+}

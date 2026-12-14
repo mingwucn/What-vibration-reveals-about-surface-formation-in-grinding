@@ -1,0 +1,86 @@
+\section*{Supplementary material}\label{supplementary}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theHtable}{S\arabic{table}}
+\setcounter{table}{0}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theHfigure}{S\arabic{figure}}
+\setcounter{figure}{0}
+\setcounter{subsection}{0}
+\renewcommand{\thesubsection}{S\arabic{subsection}}
+\renewcommand{\theHsubsection}{supp.\arabic{subsection}}
+
+\subsection{Primary outer-fold results and inner selections}
+All primary RF outer fits exclude one complete test condition and use the remaining 15 conditions. Table~\ref{tab:supp-primary-folds} reports the condition-level errors that generate the main accuracy summaries. Table~\ref{tab:supp-logo15-selections} records the selected tree count and maximum depth for the nested analyses. The candidate grid is fixed before each inner search; ordinary dB, dB-z and implemented log-mel are selected separately. The selected RF was refitted using the entire outer-training set before predicting the withheld condition.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Primary condition-level MAEs (\(\upmu\)m). Each outer fit uses all 15 non-test conditions.}\label{tab:supp-primary-folds}
+\input{main/generated/primary_fold_table}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Selected RF hyperparameters in the primary nested analyses. Unlimited denotes no maximum-depth constraint. Every candidate uses seed 42.}\label{tab:supp-logo15-selections}
+\input{main/generated/nested_selections_table}
+\end{table}
+
+\subsection{Condition-paired primary comparisons}\label{supp-primary-pairwise}
+For each pair, differences are calculated as \(e_{A,c}-e_{B,c}\) on identical outer test conditions. Negative values favour the first named pipeline. Table~\ref{tab:supp-primary-pairs} reports mean and median differences and counts of conditions with smaller error for each configuration. The upper-band removal comparison uses the separately recomputed full-spectrum baseline, not the cached primary dB-z result. These summaries are descriptive properties of the 16 observed conditions; the overlapping training sets do not constitute independent experimental replications.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Paired differences in condition MAE (\(\upmu\)m). Positive values of \(A-B\) favour \(B\). The final columns count the conditions with smaller MAE for \(A\) or \(B\).}\label{tab:supp-primary-pairs}
+\input{main/generated/primary_paired_comparisons_table}
+\end{table}
+
+\subsection{Post hoc single-condition influence}\label{supp-condition-influence}
+For four previously reported condition-paired contrasts, \(\Delta_c=e_{A,c}-e_{B,c}\) is the difference between already recorded outer-fold MAEs. The mean after omission of existing condition~\(j\) is \(\overline\Delta_{-j}=(\sum_{c=1}^{16}\Delta_c-\Delta_j)/15\). This diagnostic does not refit models, constitute a new outer-fold validation or justify omitting any condition from the primary summary. Positive \(A-B\) favours \(B\). The upper-frequency comparison uses its separately recomputed full-spectrum baseline. Each contrast was examined after omitting, in turn, each of the 16 observed conditions.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Descriptive influence of omitting one existing condition from paired primary condition-MAE differences (\(\upmu\)m). The columns headed Without aggregate 15 previously observed conditions, not newly fitted or independently tested models. The sign of \(A-B\) is positive when \(B\) has smaller error; win counts refer to all 16 original conditions.}\label{tab:supp-condition-influence}
+\input{main/generated/condition_influence_table}
+\end{table}
+
+For the broad vibration-frequency removal, Condition~7 contributes \(+0.050020434~\upmu\mathrm{m}\) of summed paired error difference, equivalent to \(\InfluenceCSevenBandShare\%\) of the total. The observed mean ablation effect remains positive without that condition, but eight of the original 16 differences favour the reduced-frequency pipeline. These are numerical sensitivities, not physical identification of a frequency mechanism or prospective error bounds.
+
+\input{main/supp_restored_methods.tex}
+
+\subsection{Matched-budget current neural results}\label{supp-matched}
+The current repetitions use 14 complete training conditions, one complete validation condition and one complete test condition. The matched RF excludes the same validation condition. Table~\ref{tab:supp-logo-assignments} gives the canonical assignments, generated using successive seed-42 draws in ascending outer-fold order. Table~\ref{tab:supp-seed-level} gives the mean condition error for each seed; Table~\ref{tab:supp-seed-repeat-all} instead averages seeds within each condition. These different aggregations distinguish training stochasticity from changes in the held-out operating regime.
+
+\input{main/supp_logo_assignments.tex}
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Current matched-budget mean condition MAEs (\(\upmu\)m) across seeds. RF and neural fits exclude the same complete validation condition. These are fixed-setting 14-condition results, not a homogeneous ranking with the primary 15-condition RF.}\label{tab:supp-seed-level}
+\input{main/matched_seed_table}
+\end{table}
+
+\input{main/supp_seed_repeat_all.tex}
+
+The neural architectures and input representations differ between models. Repetition across random seeds describes optimisation variability rather than variation between independent grinding campaigns. These results are interpreted descriptively, without extending significance claims from earlier exploratory comparisons.
+
+\input{main/supp_restored_diagnostics.tex}
+
+\input{main/supp_secondary_comparisons.tex}
+
+\subsection{Secondary model comparisons}\label{supp-historical}
+Earlier exploratory comparisons reported mean errors of 0.0200~\(\upmu\)m for fused dB-z RF, 0.0259~\(\upmu\)m for a vibration-trajectory CNN and 0.0268~\(\upmu\)m for a vibration-spectrogram CNN. These analyses used different fitting procedures, including additional withheld validation conditions in some RF comparisons. Their results are therefore not directly comparable with the primary RF fitted using all 15 non-test conditions.
+
+The investigated architectures and their main input representations are described in Supplementary Section~\ref{supp-restored-models}. Earlier best-observed results involved different selected models and training procedures and should not be equated with the fixed-input comparison in Table~\ref{tab:restored-fixed-input}.
+
+Historical paired comparisons are shown in Table~\ref{tab:supp-holm}. Only the RF--shallow-MLP contrast remains significant after Holm correction (\(p<0.05\)). These exploratory comparisons used different model-selection and validation procedures from the primary RF analyses; their significance levels should not be transferred to the present experiments. The Hodges--Lehmann intervals are unadjusted.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Exploratory model comparisons using the Wilcoxon signed-rank test with Holm adjustment. Negative differences favour the first model; the results were obtained under earlier validation protocols.}\label{tab:supp-holm}
+\input{main/supp_holm_table}
+\end{table}
+
+\input{main/supp_archived_figures.tex}
+
+\subsection{Data provenance and reproducibility}\label{supp-evidence-gaps}
+Predictions for all 319 retained passes were recorded under each of the 12 primary experiment configurations. The individual prediction errors and condition-level summaries were checked against the measured roughness values. These checks support the reported numerical results but do not constitute independent model retraining or reconstruction of the complete signal-processing procedure.
+
+The analysis uses measurements originating from the same research programme as Chen's thesis and related studies \cite{Chen2024Thesis,Shi2025FeatureExtraction}. Exact displayed target correspondences support that lineage, but complete measurement-level identity across the publications and the relationship between several condition labels and physical grinding settings remain unresolved. Present-cache digests agree with a separately retained hash ledger committed before the primary computational runs; this establishes continuity of the surviving arrays, not which bytes historical training consumed. The fixed primary protocol records literal input digests rather than runtime-computed input receipts, and the other primary protocols do not supply complete cache hashes. Primary outer-fold RF checkpoints and a resolved historical computational environment have not been recovered. The numerical checks therefore verify stored-output arithmetic and present data identity, not independent reproduction of the fitted models or historical training-input linkage. The results remain retrospective assessments of the preserved condition groups rather than independent-campaign validation.

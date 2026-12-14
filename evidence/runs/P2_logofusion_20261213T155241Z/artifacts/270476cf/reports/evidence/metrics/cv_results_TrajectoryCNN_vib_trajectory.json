@@ -1,0 +1,125 @@
+{
+  "model_name": "TrajectoryCNN",
+  "config": "vib_trajectory",
+  "mae_mean": 0.025870934856357,
+  "mae_std": 0.0564638923147174,
+  "rmse_mean": 0.029517491922365777,
+  "rmse_std": 0.0556333739364138,
+  "r2_mean": -25.118699885493832,
+  "r2_std": 80.6659021060164,
+  "folds": [
+    {
+      "mae": 0.005092710722237825,
+      "mse": 3.73743059753906e-05,
+      "r2": -0.002541213936054554,
+      "fold": 0,
+      "repeat": 0
+    },
+    {
+      "mae": 0.004105936735868454,
+      "mse": 2.49845179496333e-05,
+      "r2": -0.3257829108714474,
+      "fold": 1,
+      "repeat": 0
+    },
+    {
+      "mae": 0.007945610210299492,
+      "mse": 9.928736835718155e-05,
+      "r2": 0.028365330392158827,
+      "fold": 2,
+      "repeat": 0
+    },
+    {
+      "mae": 0.008230049163103104,
+      "mse": 0.00012074757978552952,
+      "r2": -0.05811620532064099,
+      "fold": 3,
+      "repeat": 0
+    },
+    {
+      "mae": 0.004106827080249786,
+      "mse": 2.8006350476061925e-05,
+      "r2": 0.05656762614467914,
+      "fold": 4,
+      "repeat": 0
+    },
+    {
+      "mae": 0.007194670848548412,
+      "mse": 6.863531598355621e-05,
+      "r2": -0.3163181833983417,
+      "fold": 5,
+      "repeat": 0
+    },
+    {
+      "mae": 0.23333904147148132,
+      "mse": 0.05646660923957825,
+      "r2": -325.54542370701773,
+      "fold": 6,
+      "repeat": 0
+    },
+    {
+      "mae": 0.04647154361009598,
+      "mse": 0.0036631834227591753,
+      "r2": -29.542691709151363,
+      "fold": 7,
+      "repeat": 0
+    },
+    {
+      "mae": 0.014302240684628487,
+      "mse": 0.0005051869084127247,
+      "r2": -5.916474694134907,
+      "fold": 8,
+      "repeat": 0
+    },
+    {
+      "mae": 0.032055456191301346,
+      "mse": 0.0017439998919144273,
+      "r2": -27.895021615978376,
+      "fold": 9,
+      "repeat": 0
+    },
+    {
+      "mae": 0.007872151210904121,
+      "mse": 9.238626807928085e-05,
+      "r2": -2.404362393651453,
+      "fold": 10,
+      "repeat": 0
+    },
+    {
+      "mae": 0.010728048160672188,
+      "mse": 0.00017335657321382314,
+      "r2": -1.850602387223145,
+      "fold": 11,
+      "repeat": 0
+    },
+    {
+      "mae": 0.009769323281943798,
+      "mse": 0.0001269864005735144,
+      "r2": -1.217002727910368,
+      "fold": 12,
+      "repeat": 0
+    },
+    {
+      "mae": 0.006812959909439087,
+      "mse": 0.00011750597332138568,
+      "r2": -4.506472966647531,
+      "fold": 13,
+      "repeat": 0
+    },
+    {
+      "mae": 0.006391201168298721,
+      "mse": 6.32528099231422e-05,
+      "r2": -0.9061003046765537,
+      "fold": 14,
+      "repeat": 0
+    },
+    {
+      "mae": 0.009517187252640724,
+      "mse": 0.00013017107266932726,
+      "r2": -1.4972201045202294,
+      "fold": 15,
+      "repeat": 0
+    }
+  ],
+  "provenance": "Reconstructed from reports/evidence/tables/full_results_logo_only.csv (TrajectoryCNN/vib_trajectory row) by scripts/rebuild_trajectorycnn_canonical.py. The original canonical JSON was overwritten by seed-repeat runs (git commits a5e84a2, e54fe20) and had become a byte-identical copy of cv_results_TrajectoryCNN_vib_trajectory_seed43.json. Per-fold predictions and targets of the historical run were not archived; historical tuned checkpoints are unavailable, so this result is not reproduced under the current protocol (see the manuscript's post-selection caveat)."
+}

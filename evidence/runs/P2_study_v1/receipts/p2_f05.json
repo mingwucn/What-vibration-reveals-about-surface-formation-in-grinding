@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "stem": "p2_f05",
+    "width_mm": 164.6,
+    "height_mm": 77
+  },
+  "profile": {
+    "journal": "nature",
+    "use_tex": false,
+    "render_dpi": 100.0,
+    "raster_export_dpi": 900,
+    "font_candidates": [
+      "Arial"
+    ],
+    "explicit_fallback_font": null
+  },
+  "display_sha256": "1cc69a71e17170ba4b34a65495178b2ab8545f64965fdb0e27caf64679a2cdc2",
+  "evidence": {
+    "purpose": "Exploded, nominal geometry. Runout enlarged 3000 times.",
+    "myvis": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+    "sources": {
+      "evidence/runs/P2_state_20261212T235052Z/ports.py": "7ce386be7afd90e593a5adfd9986c633b7d2d58ee4b731df4bc4af1c56b9c464",
+      "evidence/runs/P2_state_20261212T235052Z/multiscale.md": "7499343377b31c5784d8e8d6f2a31eaf2842691e6c0b3a910e7d2336c7f99616"
+    },
+    "blender": {
+      "anchors.json": "826b74c54263ab845c1c54a3a4f8e8453e67f343ee61791a7b0022b8ef044f13",
+      "f05.png": "0e5e983fbcf521ed4d56693ac66d47717e5b2eab01e8e43440539ae33715a4ea"
+    }
+  },
+  "myvis_source_sha256": {
+    "src/visualization/figure_contract.py": "c030d1e35d6a6d2303fa923f46196932cd2bb6685649435e8ae0d94ece81c36f",
+    "src/visualization/plot_engine.py": "eab80cd57ac12a38c6903f5bb347baeb111e81aa76562666ac41d575f4f2aa1d",
+    "src/abstract/figure_interface.py": "e2ff0c83c0b6515cb134aef4172aa9f78274fcafb472e58d726c2b20c62126f0",
+    "src/visualization/nature_tokens.json": "d9ef530b032a347bbc02def005fe607c8d85f073c2885d4593e936a6884670ab",
+    "references/nature_figure_guidelines.md": "d7521e9a0ff3c55267141ebc97f771155f3b6a98cf65797a06cea99c858f9ea2"
+  },
+  "validation": {
+    "compliant": true,
+    "issues": [],
+    "warnings": [],
+    "summary": "0 issues, 0 warnings",
+    "checked_text_count": 13,
+    "overlap_count": 0
+  },
+  "outputs": {
+    "pdf": {
+      "path": "images/p2_f05.pdf",
+      "sha256": "fe5b936a57b19bf88aadf4da61b7eaa3bf02f995cfcddac44d2f92d5a7181fc1",
+      "pdf_audit": {
+        "pages": 1,
+        "width_mm": 164.59999821980793,
+        "height_mm": 76.99999961853027,
+        "fonts": [
+          {
+            "name": "HIQOUK+ArialMT",
+            "type": "Type0",
+            "extension": "ttf"
+          },
+          {
+            "name": "HIQOUK+Arial-BoldMT",
+            "type": "Type0",
+            "extension": "ttf"
+          }
+        ],
+        "editable_text_spans": 13,
+        "embedded_images": 1
+      }
+    }
+  }
+}

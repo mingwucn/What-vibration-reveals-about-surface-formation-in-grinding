@@ -1,0 +1,49 @@
+# What does early vibration reveal about grinding roughness?
+
+Journal-neutral evidence selection for local composition. All figure and table labels below are proposals. The linked runs contain the full record, including negative controls. Historical filenames identify experiments and do not prescribe a journal.
+
+**Main inference.** In this grinding campaign, early XYZ vibration helped estimate the typical roughness of a run. We found little evidence that it tracked individual departures from the run's progression. The distinction matters when deciding whether a sensor can monitor individual passes.
+
+**Study population.** A block is a sequence of 20 passes under one archived combination of wheel speed, workpiece rpm and programmed depth. The archive has 320 XYZ records and 319 paired roughness values. Keep 1-01 for early vibration only. Five printed examples conflict with archive groupings around blocks 7–9. Preserve the historical mapping, exclude these three blocks in the primary analysis and show the 16-block sensitivity. See the [linkage audit](../runs/P2_source_20261213T004257Z/README.md). No independent repeats isolate the full setting from wheel, mounting, specimen or run history.
+
+## Main displays in reading order
+
+### 1. Separate run-level prediction from pass tracking
+
+Proposed fig:p2-early-errors. Pair the base and nested MAE values in [block_errors.csv](block_errors.csv) for each block in archive order. In the adjacent panel use [error_components.csv](error_components.csv) for the same two models. Show squared error of the block mean (bias2) and mean squared centered pass error (within), both in nm². Their sum is MSE. All blocks have equal weight. No intervals were estimated. The early model improved 11 of 13 blocks. Its mean component fell from 60.89 to 22.66 nm² while the centered component changed from 19.96 to 19.73 nm². The former accounts for 99.4% of this model's MSE reduction. This is not a percentage of variance explained.
+
+The primary comparison uses 195 later passes, positions 6–20 in 13 held-out blocks. The ridge baseline uses wheel speed, workpiece speed, depth, position, position times rpm and elapsed minutes at the target pass. It cannot issue all forecasts at pass 5. Add the first five passes' mean log vector RMS and two orthogonal log contrasts of XYZ. Use the fixed 5–10 kHz result as the original test. In the exploratory nested procedure select among six bands using only training folds. The 1–3 kHz band won 12 of 13 splits. The band column in the baseline rows records that fold's choice and is unused by the baseline.
+
+An additive early summary cannot change a within-block trajectory directly. Use [residuals.csv](residuals.csv) as a separate check. After removing linear position and elapsed effects in each block, none of six same-pass models beat zero residual. The zero, same and best_shift columns are MSE in nm². These retrospective residuals require target observations. [Full evaluation and replay](../runs/P2_mssp_20261213T010500Z/README.md).
+
+### 2. Compare XYZ modulation at nominal workpiece phase
+
+Proposed fig:p2-xyz-turns. [polar.csv](polar.csv) has 1,728 cells. Preserve pass_key as text on import. Columns X, Y, Z in the layout correspond to axis values. Rows 3-01 and 4-01 are the first archive examples at the two primary speeds with at least six complete turns. Both use a 25 m/s wheel. Depth differs (40 and 50 µm), so do not treat the contrast as an isolated speed intervention.
+
+Use one annulus per turn, turn 1 innermost. Draw the 32 sectors in increasing counterclockwise order from zero at right using start_deg and end_deg. Equal radial increments encode order only. Plot relative_db with a common scale clipped at ±12 dB and disclose clipping. Stored values remain unclipped. No smoothing, peak alignment or phase shifts. The central eight seconds at 51,200 Hz were filtered at 5–10 kHz. Each cell is 20 log10 of sector RMS divided by that pass-axis median over all turns and sectors. Absolute axis comparisons require rms_recorded in acquisition units. The time origin is arbitrary for every recording. These maps cannot identify a surface location or force direction.
+
+Use [angular_controls.csv](angular_controls.csv) for all six eligible primary blocks. Plot each block's median split-half profile correlation by axis under nominal speed (corr), 99 random turn rotations (shift, median per record), and 5% faster folding (detune). No interval interpretation. The maps illustrate repeatability. They do not establish incremental angular prediction. Full [turn arrays](../runs/P2_mechanics_20261212T230418Z/turns.npz) are keyed by pass, float64 XYZ × complete turns × 32 bins. [Pass metadata](../runs/P2_mechanics_20261212T230418Z/passes.csv) and [original renderer](../runs/P2_mechanics_20261212T230418Z/render.py) cover all 320 records.
+
+### 3. Test whether frequency structure moves with speed
+
+Proposed fig:p2-frequency-scaling. Use the frozen [pair coordinates](../runs/P2_lowband_20261213T012500Z/plot_pairs.csv) directly. Compare wheel and workpiece speed panels. Put scaled on x and fixed on y with identical limits −1 to 1 and a diagonal. Distinguish shape and detail by marker. Each point averages Pearson correlations across axes for one pair, using mean power spectra over passes 1–5. Detail removes a 51-bin local median from the log spectrum. Both comparisons favor fixed frequencies in all 62 wheel and 45 workpiece pairs. Pairs reuse blocks. The [frequency protocol](../runs/P2_lowband_20261213T012500Z/README.md) defines common frequency support, rotation assumptions and the [power array](../runs/P2_lowband_20261213T012500Z/power.npz).
+
+Keep [peak clipping](../runs/P2_lowband_20261213T012500Z/plot_mae.csv) in prose. Capping local excess power with a 101-bin median changed fixed-band MAE from 4.600 to 4.641 nm. This exposed comparison integrates PSD bins. It cannot replace the nested estimate. Stable spectral structure can coexist with changing excitation and directional amplitudes. The evidence cannot distinguish fixture response, fixed forcing and sensor coupling. The 1–3 kHz spectrum and the 5–10 kHz angular envelope answer different questions.
+
+### One validation table
+
+Proposed tab:p2-validation. In [validation.csv](validation.csv) use columns base, high, nested and stylus (MAE in nm, lower is better). Order rows core block time, core rpm time, core forward time, core block index, all block time. The rpm split withholds entire speeds. Forward trains on earlier blocks after six initial blocks. Index omits elapsed time. The stylus reference adds mean Ra of passes 2–5. Low is an exposed fixed 1–3 kHz comparison. StylusPlus adds vibration to the stylus reference. Wins and min_del concern nested versus base. Deletion ranges quantify sensitivity to removing one scored block, not confidence intervals.
+
+The nested comparison fell from 7.425 to 5.208 nm. Early metrology gave 4.430 nm. Only three of seven future blocks improved with vibration, and the gain almost vanished without elapsed time. On all 16 blocks the gain reversed under at least one deletion. Avoid a deployment or sensor replacement claim.
+
+## Supporting physical evidence
+
+- [Settings](settings.csv). Compare adjusted slopes for block median Ra in µm per population SD of each input. Core workpiece speed had the largest magnitude (−0.00668). The slope changed sign under full inclusion. Min and max are refitted one-block deletion bounds. Rho is the unadjusted Spearman coefficient. No causal setting recommendation follows.
+- [Directional ablation](direction.csv). Level alone at 5–10 kHz gave 7.799 nm and the balances alone gave 6.492 nm. In 1–3 kHz the joint descriptor (k5) was stronger than either alone. Bands in Hz, MAE and gain in nm, error components in nm². [Matched comparisons](matching.csv) give closed-set identification accuracy and uniform chance as fractions. Own and swapped are MAE in nm when both donor and recipient were held out. Match one setting at a time.
+- [Simulation comparison](simulation.csv). The [grain and transfer study](../runs/P2_bridge_20261213T005500Z/README.md) used the same simulated contacts for removal and excitation. With 259 paired primary passes, held-block mean error increased from 7.696 to 8.738 nm for Ra and from 0.288 to 0.366 for log vibration. Multiply Ra errors in µm by 1,000 only. Progress denotes the empirical comparator and joint the selected common-contact model. The latter failed the joint predictive test. Report this negative result in the discussion. The [finite-element response](../runs/P2_closure_20261213T003217Z/README.md) covers 5–10 kHz and lacks a calibrated fixture-to-sensor transformation. It cannot establish a 1–3 kHz mode.
+
+## Local composition
+
+Use [MyVis](https://github.com/mingwucn/MyVis) on the PC. The manuscript pins 17c9a7e. The [shared profile guide at a9f8595](https://github.com/mingwucn/MyVis/blob/a9f85954ca191498f695a42b14295f19573b9cb5/references/reuse_nature_profile.md) also documents paired panels and native tables. Record whichever revision is used at integration. No visual assets, paper configuration or accepted registrations changed here.
+
+CSVs use UTF-8 headers, string identifiers, integer indices and decimal numeric values for float64 import. Load from the manuscript root. No solver, TeX, training or raw files are needed. To check the extracts optionally run python -B evidence/neutral/extract.py NEW_DIRECTORY with NumPy and pandas. Compare against the ten CSVs. Source identities are in pins.json. The two linked frequency CSVs are already frozen in the manuscript and are not duplicated. When composing, verify the proposed labels against the canonical registries, integrate renderers under images/scripts and run the manuscript's supported checks before accepting any display.

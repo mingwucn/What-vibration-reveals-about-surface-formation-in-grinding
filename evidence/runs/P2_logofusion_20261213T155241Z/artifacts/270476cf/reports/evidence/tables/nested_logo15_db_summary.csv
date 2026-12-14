@@ -1,0 +1,2 @@
+experiment_id,model,representation,n_conditions,n_samples,mean_mae,median_condition_mae,std_condition_mae,min_condition_mae,max_condition_mae,max_condition,trimmed_mean_10
+rf-logo15-nested-db-v1,RandomForestRegressor,AE-dB + Vib-dB,16,319,0.019424559803914374,0.0086192407050001,0.04313790451330393,0.0035525269984270184,0.18055989827215674,7,0.009048609399431872

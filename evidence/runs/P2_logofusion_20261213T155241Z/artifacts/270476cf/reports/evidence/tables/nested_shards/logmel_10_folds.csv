@@ -1,0 +1,2 @@
+model,config,fold,test_condition,best_hparams,inner_val_mae,outer_test_mae
+RandomForestModel,ae_mel+vib_mel,9,10,"{""n_estimators"": 100, ""max_depth"": 10, ""random_state"": 42, ""n_jobs"": 2}",0.026517210013256427,0.009418489786728355

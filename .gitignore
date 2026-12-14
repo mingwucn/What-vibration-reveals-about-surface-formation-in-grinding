@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+data/
+!src/grinding_physic_fusion/data/
+!**/src/grinding_physic_fusion/data/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+.env

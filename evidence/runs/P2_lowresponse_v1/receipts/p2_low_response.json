@@ -1,0 +1,92 @@
+{
+  "spec": {
+    "stem": "p2_low_response",
+    "width_mm": 164.6,
+    "height_mm": 150
+  },
+  "profile": {
+    "journal": "nature",
+    "use_tex": false,
+    "render_dpi": 100.0,
+    "raster_export_dpi": 900,
+    "font_candidates": [
+      "Arial"
+    ],
+    "explicit_fallback_font": null
+  },
+  "display_sha256": "5d854f9ea408a39c26b1f2af0504806a5aba98c36d69d23cc7cc00fc0f195469",
+  "evidence": {
+    "source_revision": "a519604549a4cb48f5b7c866c68631d51a8847f9",
+    "source_run": "P2_lowfrf_20261213T081839Z",
+    "source_manifest": "008ab2848f12c6ff399955fb16d2e0f31ac168dbf54a4067902106a5f86a8b93",
+    "manifest_blob": "55a0daf339c2864382409a01c18058565f787819",
+    "sources": {
+      "spectra.csv": "a3a666eba4e86eae736b456944abfd081a661e9eb8b2550a2909655b9b2e8322",
+      "empirical_db.npz": "b194b999274356177790b58b0aefdadd7b801f6d1215211520dffcb449516838",
+      "per_block.csv": "a14102ade76e5f96b2b9bc70bd45bbe1684423ec206694ce6929f61081c5a44d",
+      "summary.csv": "24b24b00e20eeda3eb07fbbe0ad4dc76a29b69417755acb30952dc14b3249169",
+      "diagnostics.csv": "82398bcdd41e817a4d8cf06027638a8e46f8a0c1bd1a8280fe731856814130fb"
+    },
+    "myvis_revision": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+    "claim": "The prescribed support transmission increased the spectral shape error in every primary run.",
+    "population": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "sample": "Run 3, first five passes. Sum of mean XYZ powers.",
+    "aggregation": "Mean absolute error over 2,001 frequency bins, then equal runs. Lower is better.",
+    "reference": "The empirical curve averages the other training runs in dB.",
+    "units": "dB relative to arithmetic band-mean power, kHz"
+  },
+  "myvis_source_sha256": {
+    "src/visualization/figure_contract.py": "c030d1e35d6a6d2303fa923f46196932cd2bb6685649435e8ae0d94ece81c36f",
+    "src/visualization/plot_engine.py": "eab80cd57ac12a38c6903f5bb347baeb111e81aa76562666ac41d575f4f2aa1d",
+    "src/abstract/figure_interface.py": "e2ff0c83c0b6515cb134aef4172aa9f78274fcafb472e58d726c2b20c62126f0",
+    "src/visualization/nature_tokens.json": "d9ef530b032a347bbc02def005fe607c8d85f073c2885d4593e936a6884670ab",
+    "references/nature_figure_guidelines.md": "d7521e9a0ff3c55267141ebc97f771155f3b6a98cf65797a06cea99c858f9ea2"
+  },
+  "validation": {
+    "compliant": true,
+    "issues": [],
+    "warnings": [],
+    "summary": "0 issues, 0 warnings",
+    "checked_text_count": 98,
+    "overlap_count": 0
+  },
+  "outputs": {
+    "pdf": {
+      "path": "images/p2_low_response.pdf",
+      "sha256": "ec351b6c9f7d754add2c6a144b1f93f59a2faff2269507295d2d1e52623513fc",
+      "pdf_audit": {
+        "pages": 1,
+        "width_mm": 164.59999821980793,
+        "height_mm": 149.99999576144748,
+        "fonts": [
+          {
+            "name": "HIQOUK+ArialMT",
+            "type": "Type0",
+            "extension": "ttf"
+          },
+          {
+            "name": "HIQOUK+Arial-BoldMT",
+            "type": "Type0",
+            "extension": "ttf"
+          }
+        ],
+        "editable_text_spans": 98,
+        "embedded_images": 0
+      }
+    }
+  }
+}

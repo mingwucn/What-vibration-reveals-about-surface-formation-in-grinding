@@ -1,0 +1,121 @@
+{
+  "archive_commit": "2b2998f4fe537fb1b60b5fec59c299786076d2f2",
+  "base_sha": "a09139b205b5db4ef836ad5377352b5cfa07489b",
+  "checks": [
+    "Dispatch inputs matched archived Git blobs",
+    "CSV reproduction matched byte for byte",
+    "Independent coordinator audit passed"
+  ],
+  "failed_checks": [],
+  "files": {
+    "README.md": {
+      "bytes": 3477,
+      "role": "Methods, units, results and limitations",
+      "sha256": "377a0ab887ce61e0909f222aa183869e1a3731e04972a519d39f9ecbd2d37449"
+    },
+    "availability.csv": {
+      "bytes": 4834,
+      "role": "Campaign source ledger",
+      "sha256": "bce068498b19da02698469615b4f14c1c8730689660fd497a2866413dbcb79b7"
+    },
+    "check.py": {
+      "bytes": 9391,
+      "role": "Retrospective analysis or source audit",
+      "sha256": "1d6dc86c39df0cd03ead73e2d183248a1bb8db840395b422d49f9842c437b884"
+    },
+    "dictionary.md": {
+      "bytes": 2359,
+      "role": "Records field dictionary and units",
+      "sha256": "f80c4c0ca52aa9857ee2513b58486677883ac252b5767b1ab2d8f00a224be9fb"
+    },
+    "fixture_transfer.csv": {
+      "bytes": 255,
+      "role": "Fixture metadata and transfer gaps",
+      "sha256": "74f5f53dbbdf882f795ce6cd820793bb1eda0f7919accd48c3d1c2b4fe9c69c5"
+    },
+    "linkage.csv": {
+      "bytes": 58511,
+      "role": "Recording keys and linkage audit",
+      "sha256": "5754c54f689f3b5e1e71d6f8adbc9dd9b1606ec0df9a68f0150e447614a39ca0"
+    },
+    "setup.csv": {
+      "bytes": 2485,
+      "role": "Nominal settings and geometry",
+      "sha256": "351dcecf09b269d4e442bcf836afe4739cdbee750fb2b550bbcd8286008db6b8"
+    },
+    "shaft_reference.csv": {
+      "bytes": 281,
+      "role": "Shaft timing coverage",
+      "sha256": "0c494e3005a489c70efe104309f469cbacd9dc700fd24ce5d885955ef5c64edb"
+    }
+  },
+  "inputs": {
+    "evidence/runs/P2_20261212T222439Z-68e1a25/manifest.json": {
+      "blob": "99cd616881a3bf7ded4ab340aa7042233771736a",
+      "bytes": 29852,
+      "sha256": "9ff68769909cb1cb4fe83ff5a126c567e919d2a34a47e314bf9bae458d5003ad"
+    },
+    "evidence/runs/P2_20261212T222439Z-68e1a25/rotation_gaps.md": {
+      "blob": "05e1f30bf7ac2348436f03d9855097f61a145ed0",
+      "bytes": 882,
+      "sha256": "4620628c5b8093abcbced7b76e7b8cf8336c2c92b97da46005de76d99eb2d968"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/manifest.json": {
+      "blob": "b648dbcb148ba312ce0e7e774c34430863afffdb",
+      "bytes": 3942,
+      "sha256": "32dc5fbed17ca3935b9a4990cf33949362adc57dd2c39264e320fda1d752e952"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/passes.csv": {
+      "blob": "e5dfaeedb80ba2e41ccc2c465ebc08946783376b",
+      "bytes": 161700,
+      "sha256": "a218abfd87fde7295ab4982d3d2debf31ec6a12446c00a596552c15658699c39"
+    },
+    "evidence/runs/P2_source_20261213T004257Z/README.md": {
+      "blob": "77275dd4a38f8c2f0035ee200156c20ff7f60448",
+      "bytes": 6279,
+      "sha256": "c2590a3b338dcbca77c9b618a82f1d16aa9bbf2bb5f0a6c8ace3b8fe23acebb1"
+    },
+    "evidence/runs/P2_source_20261213T004257Z/disputed.csv": {
+      "blob": "0842ac4e7bfe6e322afaa7f36cb069827e4cc008",
+      "bytes": 489,
+      "sha256": "4b65526905929179ea053479c3cf8cf4096b45c65894e1f3ce6b80b8ac3db9e1"
+    },
+    "evidence/runs/P2_source_20261213T004257Z/manifest.json": {
+      "blob": "7ee50c8f664790ea894c718e5fd30c5b970249de",
+      "bytes": 1810,
+      "sha256": "2a9caa8f5355a55a855c5c1a26d1cdf29252c42786e36cb19831db9177655593"
+    },
+    "research/handoffs/P2_MECHANICS_SERVER.md": {
+      "blob": "4b985366f6a841ffdd37af13678c7c3213f24a6d",
+      "bytes": 4090,
+      "sha256": "5c9ece8e3b70261c11e7c7e80331aa90b24ca6e31e242d604c04c1adef5ed325"
+    },
+    "research/handoffs/TASK_003_INPUTS.json": {
+      "blob": "84bc1eb2f27867adba6d24e5a9bb8f887493244b",
+      "bytes": 5776,
+      "sha256": "99ddd248ff0071303e31efa672cbe933e91ecdda5a6140c0811eeed111aa9653"
+    },
+    "research/handoffs/TASK_003_RECORDS.md": {
+      "blob": "83dbabb2c0f37a13941416d835a4c371cda1acdb",
+      "bytes": 3360,
+      "sha256": "642911ace172dcfec6a9a6a73a6561a88182d4bed9bdafd453e798402c43c931"
+    }
+  },
+  "job": "records",
+  "limitations": "See README.md for scope and exclusions.",
+  "missing_inputs": [],
+  "queue_sha256": "5828b534d06363a6f3eeb976b17973d01f3a7a17eccf73870d533223774be35e",
+  "reproduction": "See README.md for working directory and prerequisites. python3 -Bu check.py ROOT",
+  "request": "research/handoffs/TASK_003.md",
+  "request_commit": "a09139b205b5db4ef836ad5377352b5cfa07489b",
+  "request_sha256": "369e7cd98e5c97f15855de5b6c9403eaf0b5dd8d5d0ae8f295d0783c9304ab8c",
+  "run": "P2_records_20261213T105952Z",
+  "software": {
+    "PyMuPDF": "1.28.0",
+    "npTDMS": "1.10.0",
+    "openpyxl": "3.1.5",
+    "python": "3.11.11"
+  },
+  "status": "complete",
+  "task": "TASK-003"
+}

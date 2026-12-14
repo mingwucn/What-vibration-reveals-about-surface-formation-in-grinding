@@ -1,0 +1,84 @@
+{
+  "run": "P2_h3joint_20261213T100518Z",
+  "task": "TASK-002",
+  "project": "PRJ-001",
+  "hypothesis": "H3",
+  "status": "complete",
+  "failed_checks": [],
+  "missing_inputs": [],
+  "base_sha": "0381ee0ba82a688b593ac950b13a0d9645768f68",
+  "request_commit": "0381ee0ba82a688b593ac950b13a0d9645768f68",
+  "request": "research/handoffs/P2_HYPOTHESIS_TESTS.md",
+  "request_sha256": "6cff3abd1eaea973061bef3dded79b90871d499d2f3389f25638c1f21f8f87f4",
+  "queue_sha256": "a29dd08474cb1cb3a19861299bbcaf305365c84c05874e4ca7f11494539b4975",
+  "retained_revision": "9f57d70f80237d5ae0804d27d658b56ef13b632d",
+  "inputs": {
+    "evidence/runs/P2_bridge_20261213T005500Z/held.csv": {
+      "sha256": "4fc46138ac20fc5b91e237a4b59ae585cf0e9d29a8f9a80d75b95bd29b801a9a",
+      "bytes": 1970320,
+      "blob": "cfedf4eb76af9785cb9322a3cb70212a6399352f"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/observed.csv": {
+      "sha256": "f7cd35dbe4c39affa9691db146c4f7573ffd24f8e65c5594468c5af11d444295",
+      "bytes": 73046,
+      "blob": "669f48cb994d99b5f4313759a33a082fafe1d071"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/fits.csv": {
+      "sha256": "7d7583cc4165e6ae5c7c66918bae381e29a0e890d62555c598898bfc563408cf",
+      "bytes": 399296,
+      "blob": "7cfae25e14f4fbff5f920c28e57398ae3105e8b8"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/evaluate.py": {
+      "sha256": "3ee0877d911a95cb64ea523b0906ec8cdff8af6e58c0f0ba716246aa3895dd78",
+      "bytes": 5792,
+      "blob": "0afeaf4a7342fc68bfdd6102ac9a27a9b247d184"
+    }
+  },
+  "files": {
+    "README.md": {
+      "sha256": "184ad1a82f2fcbbe0d28bd0831431ea01999d5010c858b946055253310056fc7",
+      "bytes": 5854,
+      "role": "Study question, methods, controls, interpretation, limitations and reproduction"
+    },
+    "h3_scores.csv": {
+      "sha256": "c91e65227f5afda142c1be3f58e7f40acbe8de240922d4e0d8039425a07f248b",
+      "bytes": 16605,
+      "role": "Error contrasts and omission extrema with run identities",
+      "rows": 96
+    },
+    "joint.py": {
+      "sha256": "36ec99f041f5251f89c8fb2c8d1fd58ff8ee5c28d9d081ba2f19fde8a9136397",
+      "bytes": 6535,
+      "role": "Executable arithmetic and protocol checks on archived rows"
+    },
+    "joint_components.csv": {
+      "sha256": "c414cb41faf671f643a777c414ec2f7cbc3494ec1aa88f7f9bd186b77150e11b",
+      "bytes": 106870,
+      "role": "Equal-run error components, settings and selected slopes by outcome",
+      "rows": 464
+    },
+    "joint_wins.csv": {
+      "sha256": "f1a5ed2baae2c7852874677968266b853de95060c52dc62e2460d95b77b7f1f2",
+      "bytes": 65684,
+      "role": "Paired same-run gains and joint wins by reference and metric",
+      "rows": 696
+    },
+    "slope_strata.csv": {
+      "sha256": "393c134f93d5b624d8f4f40799ad657ee5ee9d6e91e121f26ca64d282f0f3ee8",
+      "bytes": 22222,
+      "role": "Descriptive zero and positive fitted vibration slope subsets",
+      "rows": 192
+    }
+  },
+  "units": "Ra nm, vibration natural log vector RMS, MSE in squared units",
+  "folds": "Original block and workpiece rpm holdouts separately. Equal scored block weights. Primary excludes 7–9, all includes 1–16. Each omission changes scoring only.",
+  "method": "Deterministic retrospective arithmetic only. No training, inference, waveform extraction, solver or acquisition. See README.md.",
+  "validation": "259 primary, 319 full paired passes. All 464 component rows independently verified including MAE and MSE identity. Selected zero-slope predictions checked against training mean. Clean script replay reproduced every CSV byte for byte.",
+  "software": {
+    "python": "3.11.11",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "system": "Linux"
+  },
+  "command": "Copy joint.py into fresh directory, then run python -B joint.py MANUSCRIPT_ROOT"
+}

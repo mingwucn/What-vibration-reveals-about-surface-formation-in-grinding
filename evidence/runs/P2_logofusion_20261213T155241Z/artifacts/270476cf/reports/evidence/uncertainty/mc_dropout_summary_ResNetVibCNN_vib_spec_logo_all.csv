@@ -1,0 +1,2 @@
+model,config,n_samples,coverage_95,mean_interval_width,median_interval_width,mean_abs_error,correlation_std_mae
+ResNetVibCNN,vib_spec,319,0.7429467084639498,0.10049409419298172,0.08989361673593521,0.04036708548665047,0.5833796302732646

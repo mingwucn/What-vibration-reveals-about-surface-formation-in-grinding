@@ -1,0 +1,396 @@
+{
+  "id": "20261212T223803Z",
+  "closed_utc": "2026-12-12T22:45:08.759705+00:00",
+  "server": "68e1a25a0396e04510e72b9acc5cceb089d62088",
+  "producer": "Uncommitted sources in producer/ and figures.py identified by actual hashes",
+  "snapshots": {
+    "paper/Paper_Grinding_XAI": {
+      "commit": "f1a2c58e76f678a61fdad2ec04f25c5e8e7cf14a",
+      "changes": "M research/STATUS.md\n M research/registry/decisions.json\n M research/registry/project.json\n?? research/plans/01B_SERVER_RUN.md"
+    },
+    "Manuscript_P1": {
+      "commit": "9baa2a97af24938fb5c29b81197ac77ba6cbaab1",
+      "changes": "?? hand-off/"
+    }
+  },
+  "environment": {
+    "python": "3.11.11",
+    "system": "Linux-5.15.0-204-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.15.2",
+      "scikit-learn": "1.6.1",
+      "nptdms": "1.10.0",
+      "matplotlib": "3.10.0",
+      "pymupdf": "1.28.0"
+    }
+  },
+  "protocol": "P2 nested grouped RF, descriptive path attribution, conditional envelope dynamics. See design.md, extension.md and mechanism_spec.json.",
+  "lineage": "P1 dependencies detailed in p1_sources.csv. Pilot inputs and original raw TDMS identities verified. cohort.csv cache and sha256 identify AE feature NPZ and TDMS by pass. No manuscript dependencies for rendering.",
+  "dependencies": {
+    "reports/evidence/p2_xai/pilot/20261212T222439Z-68e1a25/inputs.csv": {
+      "bytes": 115883,
+      "sha256": "c6a090011fb23540d4d7908864a831905d4dfa161d29d9ca29fa0989985d5575"
+    },
+    "reports/evidence/p2_xai/pilot/20261212T222439Z-68e1a25/signals.csv": {
+      "bytes": 188278,
+      "sha256": "34eaf42add8b9abd6683373733b8a8e5b44ff42c9bdb6e3353062d693a4c4a16"
+    },
+    "reports/evidence/p2_xai/pilot/20261212T222439Z-68e1a25/P2_20261212T222439Z-68e1a25/SHA256SUMS": {
+      "bytes": 26398,
+      "sha256": "f60c5be92731e05593188ea9014f5376b87201761335a748e084939c80b31483"
+    },
+    "Manuscript_P1/main/Methods.tex": {
+      "bytes": 34464,
+      "sha256": "5581d6d75061af80be2ac905b2e7c8038be61d07a898d186350ebfdb9de0f78a"
+    },
+    "paper/Paper_Grinding_XAI/evidence/runs.lock.json": {
+      "bytes": 58,
+      "sha256": "b0bbb2b0ed0d290cf286b2d7b9b444c88632ed4614dd6d0d54e1e72cab67a53c"
+    },
+    "paper/Paper_Grinding_XAI/evidence/figure_registry.json": {
+      "bytes": 43,
+      "sha256": "36d5da503f47a232301b639514e7acb265f79eb54260369ed6a82d332993b599"
+    },
+    "paper/Paper_Grinding_XAI/evidence/table_registry.json": {
+      "bytes": 42,
+      "sha256": "67b0bf18c5984830862b76233eea0ec79c3f6e6e96e54bc5fc341d9791817538"
+    },
+    "paper/Paper_Grinding_XAI/research/plans/00_MASTER_RESEARCH_PLAN.md": {
+      "bytes": 3338,
+      "sha256": "3d4e7b9a8b9a9e4c09f6df491e79ae3549ec632f1764d7a9d90b4f522b35e158"
+    },
+    "paper/Paper_Grinding_XAI/research/plans/01_EVIDENCE_HARVEST.md": {
+      "bytes": 5876,
+      "sha256": "d10094759da5389bebca88783ae8c29ef4dfcd02bf02918d4a85adf5b931e515"
+    },
+    "paper/Paper_Grinding_XAI/research/plans/02_COHORT_AND_SIGNALS.md": {
+      "bytes": 2463,
+      "sha256": "1e38dd1f170786bf943404cb641898213b740cb79e09a50e2ba12ecd6f56519a"
+    },
+    "paper/Paper_Grinding_XAI/research/plans/03_DUAL_PREDICTION.md": {
+      "bytes": 3910,
+      "sha256": "75c1819b57e82dc61d3315195aed54d8530a8af5db5451c59fa07317fcad9c33"
+    },
+    "paper/Paper_Grinding_XAI/research/plans/04_INTERPRETATION.md": {
+      "bytes": 3507,
+      "sha256": "2864b140cc296c61957b62360d0cfeab46e3c2d363d8ab66b9421e5afa243890"
+    },
+    "paper/Paper_Grinding_XAI/research/plans/05_MECHANISM_TEST.md": {
+      "bytes": 2645,
+      "sha256": "29cfd4dae66f2a5deb1d58c673f16ac24677c258b65827d7206f7fea0486b566"
+    },
+    "paper/Paper_Grinding_XAI/research/plans/06_VALIDATION_AND_HANDOFF.md": {
+      "bytes": 2710,
+      "sha256": "1ed40e053327ed65b00b1d4ecf9e916603053def8a4a3f16e71e7e74b0ef09fa"
+    },
+    "paper/Paper_Grinding_XAI/research/plans/01A_ROTATION_AND_POLAR_MAPS.md": {
+      "bytes": 8558,
+      "sha256": "cec32c337aed1b9d8ea6f2fca30996ed971eaf51c388dccca902250105d3a973"
+    },
+    "paper/Paper_Grinding_XAI/research/plans/01B_SERVER_RUN.md": {
+      "bytes": 1771,
+      "sha256": "4355edfa4778a0a8738c2b3c39e950b391a875b3616e31b91346f73a23827227"
+    }
+  },
+  "limitations": "Exposed campaign, nominal speed, row-order alignment, disputed settings, AE cache provenance, unknown calibration. See README.md.",
+  "checks": {
+    "p2xai_fullquery_1797115084": [],
+    "p2xai_cohort_1797115140": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.67",
+      "Maximum resident set size (kbytes): 288340",
+      "Exit status: 0"
+    ],
+    "p2xai_bench_1797115180": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.62",
+      "Maximum resident set size (kbytes): 198776",
+      "Exit status: 0"
+    ],
+    "p2xai_simulate_1797115224": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.74",
+      "Maximum resident set size (kbytes): 111756",
+      "Exit status: 0"
+    ],
+    "p2xai_nested_1797115189": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:50.95",
+      "Maximum resident set size (kbytes): 225764",
+      "Exit status: 0"
+    ],
+    "p2xai_interpret_1797115264": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.26",
+      "Maximum resident set size (kbytes): 184936",
+      "Exit status: 0"
+    ],
+    "p2xai_validate_1797115286": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.52",
+      "Maximum resident set size (kbytes): 116808",
+      "Exit status: 0"
+    ],
+    "p2xai_band_1797115316": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.86",
+      "Maximum resident set size (kbytes): 274704",
+      "Exit status: 0"
+    ],
+    "p2xai_drop_1797115316": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.68",
+      "Maximum resident set size (kbytes): 201036",
+      "Exit status: 0"
+    ],
+    "p2xai_second_1797115339": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.36",
+      "Maximum resident set size (kbytes): 177068",
+      "Exit status: 0"
+    ],
+    "p2xai_replay_1797115372": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.32",
+      "Maximum resident set size (kbytes): 202220",
+      "Exit status: 0"
+    ],
+    "p2xai_transfer_1797115468": [
+      "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.59",
+      "Maximum resident set size (kbytes): 156696",
+      "Exit status: 0"
+    ]
+  },
+  "tests": "OOF reconstruction <1e-10, target mutation replay at 1e-12, all cache hashes, simulation convergence and synthetic controls, PDF rendering passed.",
+  "proposals": {
+    "fig:p2-prediction": "prediction.pdf",
+    "fig:p2-association": "association.pdf",
+    "fig:p2-rival-validation": "validation.pdf"
+  },
+  "existing_labels_changed": [],
+  "status": "candidate only",
+  "files": {
+    "README.md": {
+      "bytes": 6082,
+      "sha256": "4cb5f74cd701c06fa503f3b0038ce0f38ec92e3e81079e541b4b9735fc17ff2f",
+      "role": "protocol and interpretation"
+    },
+    "association.pdf": {
+      "bytes": 15961,
+      "sha256": "f3e18799c88b00036364c3fc078fed65d7eaa9f5c69ce541c9068c6fa036d9b1",
+      "role": "candidate plot"
+    },
+    "attribution.csv": {
+      "bytes": 281326,
+      "sha256": "ff953a1369e0efdadee0b996288cb084d1c1005bbe0062662a367f465f79db16",
+      "role": "derived data or source inventory"
+    },
+    "band.npy": {
+      "bytes": 2041728,
+      "sha256": "e8e688202ab688e54486d0ead047b94ddd8a11e1a500311103b5ced07a90ffab",
+      "role": "derived envelope"
+    },
+    "bias.csv": {
+      "bytes": 20155,
+      "sha256": "aed2cd4bc183305976c537e8462c898268dfbad8c6ba51b3651cc85c5501f4b5",
+      "role": "derived data or source inventory"
+    },
+    "candidates.csv": {
+      "bytes": 6902,
+      "sha256": "787eae294b63494937af17e3dd9a7c57bfce8c3aa2be0ceaf285451ef54958e5",
+      "role": "derived data or source inventory"
+    },
+    "cohort.csv": {
+      "bytes": 238124,
+      "sha256": "795a29c9f3a46b256a95bd140b9be997f39e956bbdb72a276a6cae9c48c5be85",
+      "role": "derived data or source inventory"
+    },
+    "contributions.csv": {
+      "bytes": 2449150,
+      "sha256": "472320ad9c9c8c0c50f4911fa61958aee1771db2156b917c881dd517e80d4ec6",
+      "role": "derived data or source inventory"
+    },
+    "design.md": {
+      "bytes": 883,
+      "sha256": "8c4290ea6ef282520e0342f3b6feca8cdc1972431312df9ec68be51c7b49491d",
+      "role": "protocol and interpretation"
+    },
+    "drop_inner.csv": {
+      "bytes": 31611,
+      "sha256": "fe5bb269a4cfc14b5d5449d49c30ecf833689ebdcf9fc633b316afb6d5cbdd80",
+      "role": "derived data or source inventory"
+    },
+    "drop_mae.csv": {
+      "bytes": 6449,
+      "sha256": "ba0cc672213ac39fcd863b4b0c0305f4e1ca9b5994d78deeef69a203151e0a0d",
+      "role": "derived data or source inventory"
+    },
+    "drop_predictions.csv": {
+      "bytes": 112994,
+      "sha256": "b7c3208c9902bb3ad0d4b6d34cd80ed588186c50ac5d705074add26c6cfaa55c",
+      "role": "derived data or source inventory"
+    },
+    "effects.csv": {
+      "bytes": 1170690,
+      "sha256": "7f9d91fb1d93e365fd9f8990ddb47c8901d3a5092f8e5554c81cf2aa82377a62",
+      "role": "derived data or source inventory"
+    },
+    "envelopes.npy": {
+      "bytes": 2041728,
+      "sha256": "9d2344df439abfdd54665d3f82ae2f578888ca32f926ae2b37b29ab7ccb3d4d8",
+      "role": "derived envelope"
+    },
+    "extension.md": {
+      "bytes": 697,
+      "sha256": "27c877a9505edd1ddd35c1ba6d68bd10f14cc71901b5fb76285df93e4f9a5370",
+      "role": "protocol and interpretation"
+    },
+    "figures.py": {
+      "bytes": 2975,
+      "sha256": "097243217db36fb2d0363b6b4034c4e300a6c95647817fff7e685420a84e782b",
+      "role": "producer or renderer"
+    },
+    "folds.json": {
+      "bytes": 74446,
+      "sha256": "bb99c6d1b0ebbc295f718a57443683affaf46ae0f2915648d99f410cbdccd306",
+      "role": "specification or folds"
+    },
+    "harmonic.csv": {
+      "bytes": 19403,
+      "sha256": "3b3930aab77b412165ff994c61de0268c7f6968eb47bc754dc56175b5c1af585",
+      "role": "derived data or source inventory"
+    },
+    "harmonic_check.csv": {
+      "bytes": 7876,
+      "sha256": "d67b5c50ea8a69ec4b65750772f94d5b36a0d13ef03c65681a13f1d252f47237",
+      "role": "derived data or source inventory"
+    },
+    "harmonic_inputs.csv": {
+      "bytes": 17474,
+      "sha256": "bec2b0629bcf0e4f8477d277715baeb975f0eb002c7320bba93cb0ea2f07cef8",
+      "role": "derived data or source inventory"
+    },
+    "index_sensitivity.csv": {
+      "bytes": 1337,
+      "sha256": "ae746925b9fc847f631eb5dad0a1d46463fa770fc55fa5dd9abb1b18dab0dea1",
+      "role": "derived data or source inventory"
+    },
+    "inner.csv": {
+      "bytes": 176505,
+      "sha256": "85f3490a465f3693a98b5f03051842437870c1612837ca5cf0b6f3c3b42fd2b0",
+      "role": "derived data or source inventory"
+    },
+    "mae.csv": {
+      "bytes": 13409,
+      "sha256": "87c4c0a35d20acdd929a444e792ca27efd9e65086a386f776f9c75d50e3745f9",
+      "role": "derived data or source inventory"
+    },
+    "measured.csv": {
+      "bytes": 7506,
+      "sha256": "f173a11f0a04eab2c2053329425d3a0f699f91b976aaa977d746400fe4996468",
+      "role": "derived data or source inventory"
+    },
+    "mechanism_spec.json": {
+      "bytes": 2360,
+      "sha256": "f3fbd3be9bdf8311fe67ff6b7eb846bbd7642dd26ab570ab42ba751bd31e0403",
+      "role": "specification or folds"
+    },
+    "observations.csv": {
+      "bytes": 48959,
+      "sha256": "ed319f9e23674a8962cbaac7afc16ac1f22c4517ff9b16fb991288183ffe1f74",
+      "role": "derived data or source inventory"
+    },
+    "p1_sources.csv": {
+      "bytes": 7361,
+      "sha256": "bb7f65ca318823ff353d3209b1f74adec5d6932509f46209d96118f9725f9492",
+      "role": "derived data or source inventory"
+    },
+    "prediction.pdf": {
+      "bytes": 21453,
+      "sha256": "5e332e40bd8e009bb8df3846f6f60add00fbb924c53d14d0c68d5c44d1ac64ea",
+      "role": "candidate plot"
+    },
+    "predictions.csv": {
+      "bytes": 649903,
+      "sha256": "9228fed7383a0a3316df7d7d6b8fc106355356622308b1b9ea61fb89b49545ee",
+      "role": "derived data or source inventory"
+    },
+    "producer/ae_reference.py": {
+      "bytes": 5724,
+      "sha256": "8abd604473777c7a2b610f5d659ed09726d95dcce06fcfd4502a4ae06056c8a8",
+      "role": "producer or renderer"
+    },
+    "producer/band.py": {
+      "bytes": 692,
+      "sha256": "2e7f7178adad6aeccc2ee07461197d7dfe79e56085821d308a3451c184e5fc83",
+      "role": "producer or renderer"
+    },
+    "producer/cohort.py": {
+      "bytes": 2489,
+      "sha256": "7a3ebeb02770870cfa37a8124588253be5a307b389ac6c25048bc4bc16ddba24",
+      "role": "producer or renderer"
+    },
+    "producer/forward.py": {
+      "bytes": 569,
+      "sha256": "7651bd5731f869d2625b6864edbccef271a1a5c2e1070bafaacb76f6caf10398",
+      "role": "producer or renderer"
+    },
+    "producer/interpret.py": {
+      "bytes": 4435,
+      "sha256": "ab48f0e8051166d715626cfae23bb36d20000e8470ce3b0f7a5a40145c1bea97",
+      "role": "producer or renderer"
+    },
+    "producer/nested.py": {
+      "bytes": 3598,
+      "sha256": "2c736d2e80cc4150a5423ae8e50dd5c412db4aecbe7e7d0812dbaf07bba3362d",
+      "role": "producer or renderer"
+    },
+    "producer/observe.py": {
+      "bytes": 179,
+      "sha256": "96c008f67dfac985da5b189a13ae2994c6b1241415062a7857206ea887621219",
+      "role": "producer or renderer"
+    },
+    "producer/recheck.py": {
+      "bytes": 1938,
+      "sha256": "fac5f05d44d1275d77c68491230a3add133fe7277ef06188db192dd30be96784",
+      "role": "producer or renderer"
+    },
+    "producer/remove.py": {
+      "bytes": 1041,
+      "sha256": "fb54d805344e2aaf4e1f44e084ed60bca47fd07c208b0969b0d639e2feeaea64",
+      "role": "producer or renderer"
+    },
+    "producer/second.py": {
+      "bytes": 2289,
+      "sha256": "bbc5e2a74cae1271f40aabd33a080a06b76f36823b82deaa5ed5c3ed5d139555",
+      "role": "producer or renderer"
+    },
+    "producer/simulate.py": {
+      "bytes": 955,
+      "sha256": "3cdacf33677da0273b225884e82bbd1fe9753f9b2b6023e0706a9e955bd15865",
+      "role": "producer or renderer"
+    },
+    "producer/transfer.py": {
+      "bytes": 4395,
+      "sha256": "ac8e55068e9842aefebdb2c04793b72e7d71223913da436a6e591b3169d7cda1",
+      "role": "producer or renderer"
+    },
+    "producer/validate.py": {
+      "bytes": 1393,
+      "sha256": "a8399555aabf2b70a2cdbab857111bbc3ac5b2c369785e8804be84e2f478305d",
+      "role": "producer or renderer"
+    },
+    "simulation.csv": {
+      "bytes": 20908,
+      "sha256": "42afec14c3a7456f493db9cd9fd0d22fda2f19d6a7668cdc29f98d7cafbcf67a",
+      "role": "derived data or source inventory"
+    },
+    "summary.csv": {
+      "bytes": 10065,
+      "sha256": "560afe405025218527664b07c0efa7ff1d44ed35ff4883820756b97713e0640b",
+      "role": "derived data or source inventory"
+    },
+    "validation.csv": {
+      "bytes": 3997,
+      "sha256": "338fb705ca4d91a33d2fde60fb2f4fedcdd69aa096a8bf281cf1ef9cc53415f2",
+      "role": "derived data or source inventory"
+    },
+    "validation.pdf": {
+      "bytes": 18196,
+      "sha256": "8cf459d53be8b4e272f9a813d37edf76b867ad8bfe73c7a5d97da8efd8285d0f",
+      "role": "candidate plot"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "archive_commit": "2b2998f4fe537fb1b60b5fec59c299786076d2f2",
+  "base_sha": "a09139b205b5db4ef836ad5377352b5cfa07489b",
+  "checks": [
+    "Dispatch inputs matched archived Git blobs",
+    "CSV reproduction matched byte for byte",
+    "Independent coordinator audit passed"
+  ],
+  "failed_checks": [],
+  "files": {
+    "README.md": {
+      "bytes": 4020,
+      "role": "Methods, units, results and limitations",
+      "sha256": "996099beaf6ff90bc2a4dc913be0d6a9506cbc0ffe16bb5b044b841e911f8bce"
+    },
+    "block_mae.csv": {
+      "bytes": 18145,
+      "role": "Frozen held errors by block",
+      "sha256": "9ef955aa83ccb9115eb68ae785dc60c6ae721908a920938597bec2d05f81ecef"
+    },
+    "choices.csv": {
+      "bytes": 15731,
+      "role": "Constrained selections and tied alternatives",
+      "sha256": "9ea5827a4b5e333ff6d67e9e152330589752e942f57b54db6caab1fdf61b48d3"
+    },
+    "contact.py": {
+      "bytes": 8167,
+      "role": "Retrospective analysis or source audit",
+      "sha256": "1fc688a4dce5cb6758366236e97350ea0db2bea8a698150f06aa3a8235863e30"
+    },
+    "contrasts.csv": {
+      "bytes": 103040,
+      "role": "Equal-block gains and scoring omissions",
+      "sha256": "65af96bf96cd1c1b725c8203f7daff1c4be071bb15546fab9fb52ef89e5d62f1"
+    },
+    "training_losses.csv": {
+      "bytes": 30553,
+      "role": "Training-only loss components and equivalences",
+      "sha256": "a77d85fefb2a88cdaf065235657e492bd5b369164423773708b89f57e02dca22"
+    }
+  },
+  "inputs": {
+    "evidence/runs/P2_bridge_20261213T005500Z/block_errors.csv": {
+      "blob": "b587e4498e1b80e23b71bc9de91db22d02e600fd",
+      "bytes": 544380,
+      "sha256": "2cae382b5fc057dec42896b378279af0af21a19e3cdcc03a4803c562340345f9"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/evaluate.py": {
+      "blob": "0afeaf4a7342fc68bfdd6102ac9a27a9b247d184",
+      "bytes": 5792,
+      "sha256": "3ee0877d911a95cb64ea523b0906ec8cdff8af6e58c0f0ba716246aa3895dd78"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/fits.csv": {
+      "blob": "7cfae25e14f4fbff5f920c28e57398ae3105e8b8",
+      "bytes": 399296,
+      "sha256": "7d7583cc4165e6ae5c7c66918bae381e29a0e890d62555c598898bfc563408cf"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/grit.cpp": {
+      "blob": "ea205ca463979201f32856a719da7c07b300ecf6",
+      "bytes": 3395,
+      "sha256": "f96f67d24bd34ee02d0f4e5a82ec2ca4da326f54f7da84754238a5668a8773d1"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/manifest.json": {
+      "blob": "2ff8c5946bb8e134d617662c8852d0a92452177b",
+      "bytes": 3030,
+      "sha256": "f9aee0c1ad68494739fab3e8e4471a2cae2a3e85202eb18b6c7e09f3f0b1e660"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/observed.csv": {
+      "blob": "669f48cb994d99b5f4313759a33a082fafe1d071",
+      "bytes": 73046,
+      "sha256": "f7cd35dbe4c39affa9691db146c4f7573ffd24f8e65c5594468c5af11d444295"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/operators.npz": {
+      "blob": "5dfaa6257db3c0b24871758f2bad157cca59747c",
+      "bytes": 256602,
+      "sha256": "82853895cf8e7dd771bba7cc1fd93e12a655d21d2a8eb2f2841b77fa8d2989a4"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/scores.csv": {
+      "blob": "68a91a0e9e677657d370f420cdd683a68381e995",
+      "bytes": 103028,
+      "sha256": "cfade19c92595bcd3983357c0d05db47b06a7d66eb33d1b95b719aec7df0bae8"
+    },
+    "research/handoffs/TASK_003_CONTACT.md": {
+      "blob": "6206cd280c1923f85b816077679bec9397edf0d8",
+      "bytes": 2827,
+      "sha256": "45f8c522cc1b4064a5cd0dd581f85ecddfb44df43c13e0f80df6610f09376e31"
+    },
+    "research/handoffs/TASK_003_INPUTS.json": {
+      "blob": "84bc1eb2f27867adba6d24e5a9bb8f887493244b",
+      "bytes": 5776,
+      "sha256": "99ddd248ff0071303e31efa672cbe933e91ecdda5a6140c0811eeed111aa9653"
+    }
+  },
+  "job": "contactsplit",
+  "limitations": "See README.md for scope and exclusions.",
+  "missing_inputs": [],
+  "queue_sha256": "5828b534d06363a6f3eeb976b17973d01f3a7a17eccf73870d533223774be35e",
+  "reproduction": "See README.md for working directory and prerequisites. python3 -Bu contact.py ROOT",
+  "request": "research/handoffs/TASK_003.md",
+  "request_commit": "a09139b205b5db4ef836ad5377352b5cfa07489b",
+  "request_sha256": "369e7cd98e5c97f15855de5b6c9403eaf0b5dd8d5d0ae8f295d0783c9304ab8c",
+  "run": "P2_contactsplit_20261213T105952Z",
+  "software": {
+    "numpy": "2.1.3",
+    "python": "3.11.11"
+  },
+  "status": "complete",
+  "task": "TASK-003"
+}

@@ -1,0 +1,155 @@
+{
+  "run": "P2_pass5parts_20261213T081839Z",
+  "request_commit": "85adb05565c1d024f5ff32f522a9ae53add7626e",
+  "base_sha": "85adb05565c1d024f5ff32f522a9ae53add7626e",
+  "request": "research/handoffs/P2_PASS5_DECISION.md",
+  "request_sha256": "4f4acfda4d0997953c82a57cd8b72d276032df7735bda9e40bb541c3c27977a7",
+  "queue_sha256": "b917a32862461fc240afdb96e5b09d267947ef2df55735206349deecaea76fed",
+  "archive_commit": "45e94c8e62abc003683e086fff203e3a63588d28",
+  "inputs": {
+    "evidence/runs/P2_bridge_20261213T005500Z/observed.csv": {
+      "sha256": "f7cd35dbe4c39affa9691db146c4f7573ffd24f8e65c5594468c5af11d444295",
+      "bytes": 73046,
+      "blob": "669f48cb994d99b5f4313759a33a082fafe1d071"
+    },
+    "evidence/runs/P2_history_20261212T233438Z/clock.csv": {
+      "sha256": "de6e4d06156c81b3ff1fe1f344eed2a00d48b153eb59bcfbf903de63afdda9ed",
+      "bytes": 20235,
+      "blob": "eb3ed7e16d4e09d66ac9265cf7d7b4a38cbd2176"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/nested_held.csv": {
+      "sha256": "8bac535a5a60706521e0959277a88668cb625197ad33955f73c18f545e78c4e5",
+      "bytes": 1588713,
+      "blob": "06625db5af75b0fec2533fce28402c6767adc940"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/nested_scores.csv": {
+      "sha256": "4eff2b5adcc53aaac14b76afefaf483d08c593e78e1b3a14dc743e82cff19e3b",
+      "bytes": 3699,
+      "blob": "8016a7ec5bacaf141bbbc665fc2ad3b36cc2dbe1"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/forest_held.csv": {
+      "sha256": "60c7c4bef39846e9071c588500286861569f2835815a4288f7f92acbcdbbdefc",
+      "bytes": 201780,
+      "blob": "e5554c243c7323a1a90ccb2f936cf5152a575169"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/lowforest_held.csv": {
+      "sha256": "155a5fa858ae48f72a29c1cf0bbe687417658e8c8f31d8a5a54de36fb5c2ef6e",
+      "bytes": 201663,
+      "blob": "1853a0e0f2067c6bcc99a36feb2a80164c17f53a"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/forest_scores.csv": {
+      "sha256": "734e47103fa2b1c71a862d851c82f73798b1112d1904bd0829e0ffa9c346865b",
+      "bytes": 2821,
+      "blob": "31ea98348c91fafa76bca88b0bb7db5bb30ae2eb"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/lowforest_scores.csv": {
+      "sha256": "f4de0b71774882fd1da868c6d643d7ab4128415b74955d0f6b6ba919912f281d",
+      "bytes": 2838,
+      "blob": "f751e06d71e31f17d42d57fff55337f76eec2b43"
+    }
+  },
+  "units": "Ra errors nm, squared errors nm², bands Hz, timing minutes",
+  "folds": "core excludes 7-9, all includes 16. Block and rpm hold out whole groups. Forward scores after 6 eligible runs in acquisition order. Positions 6-20. Core only, archived forest block and rpm only.",
+  "parameters": {
+    "fitting": false,
+    "forest": "saved ensemble of 42 43 44",
+    "clocks": [
+      "earlyClock",
+      "index",
+      "time"
+    ],
+    "projection": "centered positions, population denominator 15"
+  },
+  "software": {
+    "python": "3.11.11",
+    "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3"
+    }
+  },
+  "commands": [
+    "python -B parts.py ROOT",
+    "python -B audit.py ROOT"
+  ],
+  "threads": "OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=MKL_NUM_THREADS=1",
+  "timing": {
+    "handparts": {
+      "start_utc": "2026-12-13T08:19:39+00:00",
+      "end_utc": "2026-12-13T08:19:43.038377+00:00",
+      "approx_wall_s": 4.04
+    },
+    "auditparts": {
+      "start_utc": "2026-12-13T08:22:22+00:00",
+      "end_utc": "2026-12-13T08:22:24.798401+00:00",
+      "approx_wall_s": 2.8
+    }
+  },
+  "counts": {
+    "ridge_cells": 36,
+    "ridge_block_rows": 396,
+    "forest_vectors": 260,
+    "missing": 0
+  },
+  "status": "complete",
+  "failed_checks": [],
+  "missing_inputs": [],
+  "validation": "Input hashes verified at both commits. Numerical assertions and audit.py passed. See README.md for adverse scientific outcomes.",
+  "files": {
+    "README.md": {
+      "bytes": 3561,
+      "sha256": "8c957cdea8d46a435967801c64c38fd3f1a4279227844e7200fd481e84c426bf",
+      "role": "methods and interpretation"
+    },
+    "audit.py": {
+      "bytes": 1078,
+      "sha256": "cc955baa5c7ef7b086f05fc4fd847ae2225b134467e8c5b93a7c4c981a6a2cc6",
+      "role": "producer or validation"
+    },
+    "common.py": {
+      "bytes": 2334,
+      "sha256": "41d8643327c7e558260cc5d42bffdd7604dee1cf0cafa71e2a7906b3e773f0d4",
+      "role": "producer or validation"
+    },
+    "inspection.csv": {
+      "bytes": 6249,
+      "sha256": "2dfde5d634becd40760cba003868f02ebf922e6ea1b42686d43edfcc4c0672a6",
+      "role": "retained numerical results"
+    },
+    "missing.csv": {
+      "bytes": 29,
+      "sha256": "efa41354a7781a06245d6a543ca76535590b193879c89fbb658a3515329a1ec9",
+      "role": "retained numerical results"
+    },
+    "parts.py": {
+      "bytes": 3274,
+      "sha256": "13971a5154f569f04166c2fb7cb2a8afa9fdf02e1c47dbd5197a41414cfe3048",
+      "role": "producer or validation"
+    },
+    "pass5_by_block.csv": {
+      "bytes": 99607,
+      "sha256": "f324c80a61923d8ca1ec62b14ce5dd09d977fc0e40bba6af46fbb72fa40ed1bc",
+      "role": "retained numerical results"
+    },
+    "pass5_summary.csv": {
+      "bytes": 40129,
+      "sha256": "2eb1e2540a68ea43bc6fa8ae2a69d6d7fba9631e766ad981585b717a4a39ca36",
+      "role": "retained numerical results"
+    },
+    "speed_deletions.csv": {
+      "bytes": 6186,
+      "sha256": "22d9bca005f43814b79d93637b8bc086b4c4849baa51fcd6ac143c587bb80fc6",
+      "role": "retained numerical results"
+    },
+    "trajectory_components.csv": {
+      "bytes": 45951,
+      "sha256": "7c6d4d81612dc1efb3c1e3953ee5a856a2cc300dc340b44900415e0360d3c222",
+      "role": "retained numerical results"
+    },
+    "trajectory_summary.csv": {
+      "bytes": 22728,
+      "sha256": "ff111997d67c2222abe796551756c3f38a38990a8af940e35fa121bd09bbcc71",
+      "role": "retained numerical results"
+    }
+  }
+}

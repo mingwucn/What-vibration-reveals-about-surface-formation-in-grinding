@@ -1,0 +1,5 @@
+contrast_id,all_conditions_mean_um,omit_c7_mean_um,omit_c8_mean_um,n_a_lower,n_b_lower,c7_contribution_to_net_sum_percent
+vib_minus_fusion,0.000526609,0.001330912,-0.000925267,9,7,
+nested_db_minus_dbz,-0.000312078,-0.003551123,0.002826829,8,8,
+nested_logmel_minus_dbz,-0.000122348,-0.004325776,0.003750189,7,9,
+high_band_removed_minus_full,0.005320419,0.002340419,0.004999260,8,8,58.76

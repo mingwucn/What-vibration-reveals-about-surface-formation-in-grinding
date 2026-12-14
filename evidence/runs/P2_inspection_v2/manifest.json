@@ -1,0 +1,15 @@
+{
+  "schema": "autocam-sealed-publication-v1",
+  "purpose": "Figure 25 following the second review. Clarify that the second row retains settings, position and position by speed while omitting clock inputs. Same P2 observations, transformations and scales.",
+  "source_revision": "45e94c8e62abc003683e086fff203e3a63588d28",
+  "myvis_revision": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+  "recipe_sha256": {
+    "images/scripts/render.py": "6621b6ce9047ed22f173c5194de05c20de4984ee60445828d3b0bd1b9d90e6a3",
+    "images/scripts/prediction_plates.py": "eb84f6ef498e76aed66c6efb13024eb81701941cd90ea301a6dfab3da8dc0662",
+    "images/scripts/visual_specs.json": "290c69ccc459952e240028eb59f041d7f6b7014f14aae355d0f85b4660cfc6fe"
+  },
+  "files": {
+    "images/p2_f25.pdf": "6b4fff9d1d095c20e4235300401ee211240f59375b107e361562c6bf1d78e7a8",
+    "receipts/p2_f25.json": "2a1bee7f613308e6080772b5a00866b7173a99099c0fcab237fcc5c7ed09cdfb"
+  }
+}

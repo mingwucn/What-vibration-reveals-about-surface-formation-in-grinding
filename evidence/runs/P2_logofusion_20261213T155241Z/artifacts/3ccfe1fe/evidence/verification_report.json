@@ -1,0 +1,29 @@
+{
+  "source_commit": "270476cfb3823f74bae18a57ce8df583df099256",
+  "verified_scope": {
+    "source_file_git_blobs_and_sha256": true,
+    "primary_summary_unique_rows": 9,
+    "complete_fold_sets_reaggregated": 4,
+    "folds_per_set": 16,
+    "test_pass_count_per_set": 319,
+    "xai_refit_fold_mae_matches": 16,
+    "frequency_summary_difference_arithmetic": true
+  },
+  "not_performed": [
+    "raw-to-cache reconstruction",
+    "model retraining",
+    "full sample-level prediction/target audit",
+    "checkpoint reload",
+    "latency rerun",
+    "leakage-free RF uncertainty regeneration"
+  ],
+  "statistics_convention": {
+    "primary_metric": "unweighted mean of condition MAEs",
+    "fold_sd_ddof": 1,
+    "trimmed_mean": "one smallest and one largest of 16 removed"
+  },
+  "blocked_primary_claims": [
+    "RF OOB/conformal interval coverage from the mismatched uncertainty protocol",
+    "primary-model latency from historical checkpoints"
+  ]
+}

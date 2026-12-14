@@ -1,0 +1,9 @@
+{
+"id":"G3","contrast":"Single tool force versus multiple independent tool and support disturbances at fixture ports. Test a necessary rank condition before any calibrated amplitude comparison.",
+"equation":"NGSolve plane stress curved P3, K*(1+i eta)-omega^2 M, H=B^T Z^-1 B. Interface reactions satisfy (I+diag(k)H)R=diag(k)H F. Tangent springs in series with dynamic support stiffness. R excludes tool for fixture projection.",
+"geometry":"As EVD-007 6 mm wall and 15 mm width, 107 mm radius, E 201000 MPa, nu .27, density 7850 kg/m3. Free ring coupled via 9 Gaussian radial ports only. No magnetic centering in carrier band. EVD-007 static reference mixed zero angle. No calibrated rotation.",
+"inputs":"5–9.975 kHz by 25 Hz. Illustrative loss .02 with .01 and .04 sensitivities, 0.1 and 0.5 kg supports, 10 kN/mm springs. Tool PSD one, each roller PSD zero or 0.01,0.1,1 relative. No outcome fitting. Dimensionless normalized spectral metrics only.",
+"operators":"Generalized fixture radial force sums projected onto cos, sin and uniform support patterns. Unknown transfer to XYZ. Only ideal single-source unity magnitude squared coherence invariant to independent nonzero linear channel filters with no noise. Mixed-case comparisons are sensitivity only.",
+"verification":"h=4,3,2 mm. Require maximum finest band median coherence change 0.01 absolute. Check reciprocity, linear equilibrium, limiting rank, compare up to two angular load cases and 50 vs 25 Hz quadrature. Flag indeterminate if grid or scenario sensitivity changes conclusion.",
+"calibration":[],"untouched":[],"tolerance":"Reject ideal noiseless common force as quantitative description if median coherence below .95 in all blocks for any pair. No source count claim without channel noise bounds. Retrospective only."
+}

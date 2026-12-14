@@ -1,0 +1,16 @@
+{
+ "candidate":"HYP-007, nominal ring modulation of Z amplitude",
+ "rationale":"pilot split-half agreement at 60 and 80 rpm. No independent shaft reference. All blocks exposed. Separate measurement hypothesis regardless of model performance.",
+ "equation":"q'' + 2 zeta wn q' + wn^2 q = wn^2 cos(2 pi f t + phase), wn=2 pi fn. q is dimensionless perturbation of vibration amplitude. Free initial response excluded using periodic steady state. No spatial boundary.",
+ "rivals":"A once per ring revolution f=rpm/60 versus B fixed 1 Hz disturbance, matched at 60 rpm. Same linear envelope transfer and no amplitude comparison. H shares nominal rpm, no learned inputs.",
+ "reference_blocks":[3,6,16],
+ "primary_comparison_blocks":[4,10,13],
+ "secondary_blocks":[1,2,5,11,12,14,15],
+ "excluded":[7,8,9],
+ "untouched_campaign":false,
+ "parameters":"No fitted coefficients. Illustrative envelope natural frequencies 2 and 5 Hz, damping .1 and .5, phases 0 and pi/2. For both drives test frequency ratios .95,1,1.05. These stress bounds are assumptions, not instrument tolerances.",
+ "measurement":"Recorded Z, central 8s, zero-phase Butterworth order 8 at 9500 Hz, nonoverlapping 10 ms RMS. Model approximates RMS as positive offset plus scaled q sampled at 100 Hz, neglects within-bin amplitude change. Both demeaned, Hann, strongest FFT bin 0.25 to 2 Hz inclusive, 0.125 Hz spacing. Also compare full 0.25 to 5 Hz search. No phase inference.",
+ "validation":"Use per-block median peak and 95 percent pass-resampling percentile interval (2000 draws seed 42, conditional iid only). Signed observed minus simulated. Require entire observed interval within 0.125 Hz of all scenario peaks and entirely outside rival tolerance at every primary block, reference matches both. Secondary low rpm only descriptive. Require same conclusion wider search. No confirmation from exposed data.",
+ "numerics":"RK4 steps .01,.005,.0025 seconds. All three peaks identical, finest q max error <0.0001 against analytic steady state. Test zero forcing, reference recovery and deliberately fixed vs tracking cases. 24 scenarios per distinct drive, three levels.",
+ "limitations":"No measured speed, response function, independent campaign, noise calibration or exact cut boundaries. Frequency agreement cannot establish causal contact, reject all other orders or connect to roughness."
+}

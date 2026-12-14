@@ -1,0 +1,90 @@
+{
+  "source_commit": "270476cfb3823f74bae18a57ce8df583df099256",
+  "experiments": [
+    {
+      "experiment_id": "rf-logo15-fixed-dbz-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.02013921440627843,
+      "sample_weighted_mae": 0.02018556500212502
+    },
+    {
+      "experiment_id": "rf-logo15-nested-dbz-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.019736637846452344,
+      "sample_weighted_mae": 0.019781726446813586
+    },
+    {
+      "experiment_id": "rf-logo15-nested-logmel-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.019614290231492876,
+      "sample_weighted_mae": 0.019659817622308798
+    },
+    {
+      "experiment_id": "rf-logo15-nested-db-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.01942455980391437,
+      "sample_weighted_mae": 0.01946950793536931
+    },
+    {
+      "experiment_id": "rf-logo15-modality-ae-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.02952246051777273,
+      "sample_weighted_mae": 0.029560033796668425
+    },
+    {
+      "experiment_id": "rf-logo15-modality-vib-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.02066582341256084,
+      "sample_weighted_mae": 0.020712633328288817
+    },
+    {
+      "experiment_id": "rf-logo15-modality-fusion-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.02013921440627843,
+      "sample_weighted_mae": 0.02018556500212502
+    },
+    {
+      "experiment_id": "rf-logo15-repr-db-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.02021128885190575,
+      "sample_weighted_mae": 0.020259006161970437
+    },
+    {
+      "experiment_id": "rf-logo15-repr-logmel-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.019539367645519282,
+      "sample_weighted_mae": 0.01958496929478052
+    },
+    {
+      "experiment_id": "rf-logo15-freq-full-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.020054882293229905,
+      "sample_weighted_mae": 0.02010094982386361
+    },
+    {
+      "experiment_id": "rf-logo15-freq-rm-gt15khz-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.02537530179381262,
+      "sample_weighted_mae": 0.025425220901157612
+    },
+    {
+      "experiment_id": "rf-logo15-freq-rm-16-24khz-v1",
+      "samples": 319,
+      "conditions": 16,
+      "condition_mean_mae": 0.024518622845324235,
+      "sample_weighted_mae": 0.02457653532938016
+    }
+  ],
+  "status": "PASS: sample-level arithmetic and target identity"
+}

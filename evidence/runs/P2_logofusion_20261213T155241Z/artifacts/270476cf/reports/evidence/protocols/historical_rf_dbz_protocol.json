@@ -1,0 +1,29 @@
+{
+  "experiment_id": "historical-rf-dbz",
+  "evidence_class": "HISTORICAL",
+  "evidence_version": "historical",
+  "git_commit": "7446310571510fd615da7a86a0fb31ebe0ffd31d",
+  "target_manifest_sha256": "bb38470120d61894a7f5b83a800e343eb6edbc3529a4fc88fc21b0e636a221d4",
+  "model": "RandomForestRegressor",
+  "representation": "AE-dB-z + Vib-dB-z",
+  "cache_files": [
+    "data/intermediate/cached_specs/alternative_reps.npz"
+  ],
+  "cache_sha256": {
+    "ae_logspec": "33e9bade3f4b8eeb234e0b952a77f15eaacf024fc4b3446bd72b88547bbc05ed",
+    "vib_logspec": "eaf5bd9e879ffe0d00ef9008093d248f6c02d3503a9d98f4f687110d936843ae"
+  },
+  "outer_split": "canonical 14/1/1 LOGO",
+  "n_outer_folds": 16,
+  "n_training_conditions": 14,
+  "n_validation_conditions": 1,
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 8,
+    "min_samples_leaf": 1,
+    "random_state": 42
+  },
+  "random_seed": 42,
+  "software_environment": "historical archived environment",
+  "script": "scripts/train_and_evaluate.py"
+}

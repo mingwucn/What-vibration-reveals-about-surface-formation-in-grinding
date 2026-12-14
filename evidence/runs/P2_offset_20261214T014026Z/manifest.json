@@ -1,0 +1,189 @@
+{
+  "archive_commit": "046726d57944436ebd21369fa613b28fda8bc2ad",
+  "base_sha": "b0db780326c72b9987ca514f62da3381462fcfad",
+  "checks": {
+    "checks_rows": 70,
+    "components": 2436,
+    "details": "checks.csv",
+    "held_runs": 406,
+    "pinned_files": 18,
+    "replay": "passed",
+    "summaries": 168
+  },
+  "environment": {
+    "machine": "x86_64",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "python": "3.11.11",
+    "system": "Linux",
+    "threads": 1
+  },
+  "failed_checks": [],
+  "files": {
+    "README.md": {
+      "bytes": 5868,
+      "role": "Reproduction, findings and qualifications",
+      "sha256": "6a66ff61d3dccfc4221d69e7650c36d224c9c5e1d5fb1e86796c90619db5b2df"
+    },
+    "analyze.py": {
+      "bytes": 14260,
+      "role": "Reproducible archived-array arithmetic and validation",
+      "sha256": "3139d69b46685e9c391688c23823267ee193311ba52622b27bbeae1f481bef88"
+    },
+    "checks.csv": {
+      "bytes": 3451,
+      "role": "Replay diagnostics, power floors and identities",
+      "sha256": "14afc2454c39af5e05f378c5c4476176869f946c77a33281ef5510ca7d78972f"
+    },
+    "components.csv": {
+      "bytes": 604521,
+      "role": "Per-run RMS and pattern decomposition under both conventions",
+      "sha256": "7c43e77cbe044d4b84cbcc52095e44708bf90ca3ecc2a7034978f84091e3252c"
+    },
+    "offsets.csv": {
+      "bytes": 373286,
+      "role": "Per-run offsets, changes and identity residuals",
+      "sha256": "5c153ce550cb803844b8ffc336f241e9b8822570aa30d4c24b7684a6681abaef"
+    },
+    "omissions.csv": {
+      "bytes": 1753336,
+      "role": "Influence when each scored run is omitted",
+      "sha256": "70ae40ad03c08a53c12c8e94c2735189dd8a670272dfe1a8a8ab5ca7ae15240a"
+    },
+    "paired_effects.csv": {
+      "bytes": 2180623,
+      "role": "Run and aggregate paired comparisons with ranking changes",
+      "sha256": "c2014ca2868ce3066cf5959d65a6149aaa2106e888273a118e3dd030fb2b0e56"
+    },
+    "summary.csv": {
+      "bytes": 32059,
+      "role": "Equal-run candidate summaries under both conventions",
+      "sha256": "1a33633ac474d15f0836fdb3bb2e7b8ab030d07298f87d43675015ad4a7738a4"
+    }
+  },
+  "inputs": {
+    "evidence/runs/P2_h2shape_20261213T100518Z/README.md": {
+      "blob": "c69119b3c38ab58069c12b485511d8da6f057ec9",
+      "bytes": 4480,
+      "sha256": "2530ce5d04f42f94209ae42d0fb6227875bae0c8ca49bfa6cc6030c0e8db553d"
+    },
+    "evidence/runs/P2_h2shape_20261213T100518Z/h2.py": {
+      "blob": "ac5eeabd00d3b0d143e2ffad485c3fd66a298f8f",
+      "bytes": 5959,
+      "sha256": "6803d512837b4b97ba41a95e44becf4152789ff9783133802b61efd74b4ba4ff"
+    },
+    "evidence/runs/P2_h2shape_20261213T100518Z/h2_scores.csv": {
+      "blob": "4562af042cef86f9bda5077cfaaf681389673bd6",
+      "bytes": 89019,
+      "sha256": "fa84ea8e55f80e2507789376d5f40468ffecd76536474570187396ff93013477"
+    },
+    "evidence/runs/P2_h2shape_20261213T100518Z/manifest.json": {
+      "blob": "c5321ac0dc1e2c206d70d112cc010c7ac7648ce4",
+      "bytes": 3477,
+      "sha256": "5132e24375cdf4d97e93dc85c5d95199ebdbd24af8a414806cb2bb8957867ea5"
+    },
+    "evidence/runs/P2_h2shape_20261213T100518Z/spectral_differences.csv": {
+      "blob": "a6b12555957018b0ec702b3f682871464331d65d",
+      "bytes": 10671723,
+      "sha256": "ad0efcdba53084a8373e1009b2c8d3c21fb34bae82a59051089dd1b1cd82b2db"
+    },
+    "evidence/runs/P2_h2shape_20261213T100518Z/summary.csv": {
+      "blob": "bfda5b879085fbe0686509311bcd31d334403500",
+      "bytes": 15242,
+      "sha256": "0ce834303431eed684da178e1d0f1e9c5c533c972a10423239e8f6f419093041"
+    },
+    "evidence/runs/P2_lowfrf_20261213T081839Z/README.md": {
+      "blob": "26613df5d52102eb6e681d7357b11c182ce06b42",
+      "bytes": 3632,
+      "sha256": "76cc107f4eb9e2c6365b194c109774d4a374fc24924a017341b073c98de15841"
+    },
+    "evidence/runs/P2_lowfrf_20261213T081839Z/manifest.json": {
+      "blob": "55a0daf339c2864382409a01c18058565f787819",
+      "bytes": 7614,
+      "sha256": "008ab2848f12c6ff399955fb16d2e0f31ac168dbf54a4067902106a5f86a8b93"
+    },
+    "evidence/runs/P2_lowfrf_20261213T081839Z/scores.csv": {
+      "blob": "1291a145ac7eec1503a3fc32d089f576c49af9fa",
+      "bytes": 100132,
+      "sha256": "70fe39eec52064089992ccb17f2da7fbb6fdac406a56bea6b0a67d63e716f0df"
+    },
+    "evidence/runs/P2_lowfrf_20261213T081839Z/spectra.csv": {
+      "blob": "fcc2bd859f6cd11491449e3054a7311313499eff",
+      "bytes": 34106690,
+      "sha256": "a3a666eba4e86eae736b456944abfd081a661e9eb8b2550a2909655b9b2e8322"
+    },
+    "evidence/runs/P2_structuralpattern_20261213T145226Z/README.md": {
+      "blob": "5dc98c1cd37e412ed93b27fc76107beff29a5d78",
+      "bytes": 5379,
+      "sha256": "6f25f5c834c71c8228c0234921f11b77b578610087e4dc4dd44f6695b30de37c"
+    },
+    "evidence/runs/P2_structuralpattern_20261213T145226Z/identity_checks.csv": {
+      "blob": "408d64908221776c46e4d63bc7038ab3d8a4c4a9",
+      "bytes": 130122,
+      "sha256": "ab3ab79124ddfe2192800dd7006c7fa241b0d6cc634c1ee53be5d2cbc3585e87"
+    },
+    "evidence/runs/P2_structuralpattern_20261213T145226Z/manifest.json": {
+      "blob": "414298cc4082814114c15d5324df21d2254f437e",
+      "bytes": 5279,
+      "sha256": "a4b590e623d40c9ac0396b58ae7a3088ffd57c8ced437e1d93254daaf87cd135"
+    },
+    "evidence/runs/P2_structuralpattern_20261213T145226Z/spectral_alignment.csv": {
+      "blob": "22634b679a7f8eef924eacbea0eb9507ffe72607",
+      "bytes": 15511,
+      "sha256": "b713d80a265cec4c6b98e8dc54a40530b1596a75509c3f358ae401ca1faba8f2"
+    },
+    "evidence/runs/P2_structuralpattern_20261213T145226Z/spectral_components.csv": {
+      "blob": "ba46dda18009a4ca9c73b599613095e6c45adae9",
+      "bytes": 277393,
+      "sha256": "17d593ebc273088fa32922083c4a72ff7d2e05cf4743a29dacf189249b2fd1ab"
+    },
+    "evidence/runs/P2_structuralpattern_20261213T145226Z/spectral_contrasts.csv": {
+      "blob": "283f36441196255e641419c8fc45852caca7b9d2",
+      "bytes": 772532,
+      "sha256": "5f8b26eb8deb34feeba510155b51535784cf09d147d1b34db0edeec80bb4b7a7"
+    },
+    "evidence/runs/P2_structuralpattern_20261213T145226Z/structural_scenarios.csv": {
+      "blob": "6e2f959b6e2cd8e072c5037eaa360a5824cc99d0",
+      "bytes": 63363,
+      "sha256": "381ffba654f90b1a5375f628b57b5ea19afc948fb777f5c3b7c043870b670587"
+    },
+    "evidence/runs/P2_structuralpattern_20261213T145226Z/structure.py": {
+      "blob": "ca1bfd587421939906fdbffe178f2ee59aa4f6a0",
+      "bytes": 10715,
+      "sha256": "7d3ce414c0a2ff0477301a3c8f0c2e5f5a0271a5c9ba759d32f8efc79e5ed6a6"
+    },
+    "research/handoffs/README.md": {
+      "blob": "6879fca512f7d9ffda51a98fa0552d223e297858",
+      "bytes": 3447,
+      "sha256": "1093d810c6c8af5e0d410e2208d24e2b8689a2a8df8544220d9b5133f1bfb554"
+    },
+    "research/handoffs/TASK_006.md": {
+      "blob": "248b6d7c23b10fe5d672f0582df2de17e354779c",
+      "bytes": 6988,
+      "sha256": "a7a02d8204beefe27a67df8f40ec0344303179f627b21f83ec102d38366932bd"
+    },
+    "research/handoffs/TASK_006_INPUTS.json": {
+      "blob": "adcbafa9b5ee84df94b89b8ace12997925950621",
+      "bytes": 10113,
+      "sha256": "b16f9a32b3741c43e837ead2731c72574a236852d67cb77f060aa30ff2c71028"
+    },
+    "research/handoffs/TASK_006_OFFSET.md": {
+      "blob": "b4b9c236c9aee82b9c9e5f64a9c67c92399926c5",
+      "bytes": 4464,
+      "sha256": "55f92d29d88c106022631a83db8f0ab6018bb3c867189fe4d02c6ea1c83f6029"
+    }
+  },
+  "job": "offset",
+  "missing_inputs": [],
+  "project": "PRJ-001",
+  "queue_sha256": "1093d810c6c8af5e0d410e2208d24e2b8689a2a8df8544220d9b5133f1bfb554",
+  "repository": "mingwucn/Paper_Grinding_XAI",
+  "request": "research/handoffs/TASK_006.md",
+  "request_commit": "b0db780326c72b9987ca514f62da3381462fcfad",
+  "request_sha256": "a7a02d8204beefe27a67df8f40ec0344303179f627b21f83ec102d38366932bd",
+  "result": "Newly calculated frequency centring and replay of archived contrasts",
+  "run": "P2_offset_20261214T014026Z",
+  "scope": "Archived 1000-3000 Hz spectra only, all 7 scenarios, core and all, block and rpm",
+  "status": "complete",
+  "task": "TASK-006"
+}

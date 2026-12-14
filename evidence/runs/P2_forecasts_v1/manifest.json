@@ -1,0 +1,36 @@
+{
+  "schema": "autocam-sealed-publication-v1",
+  "purpose": "Comparison of retained pass-5 models under matched inputs and splits.",
+  "source_revision": "a519604549a4cb48f5b7c866c68631d51a8847f9",
+  "myvis_revision": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+  "sources": {
+    "matched": {
+      "source": "evidence/runs/P2_pass5ml_20261213T081839Z/summary.csv",
+      "sha256": "f3482bf7fd1e4269cc394ce59de84295b37dc9f05f3f39f836b643fb3b7e68db",
+      "commit": "a519604549a4cb48f5b7c866c68631d51a8847f9",
+      "blob": "0b73b16704f6c38b612e478d9ea81f3699f86275"
+    },
+    "ridge": {
+      "source": "evidence/runs/P2_pass5parts_20261213T081839Z/pass5_summary.csv",
+      "sha256": "2eb1e2540a68ea43bc6fa8ae2a69d6d7fba9631e766ad981585b717a4a39ca36",
+      "commit": "a519604549a4cb48f5b7c866c68631d51a8847f9",
+      "blob": "fbfc6a5c264b22a798eae5985cf651e8c2526c12"
+    },
+    "individual": {
+      "source": "evidence/runs/P2_pass5parts_20261213T081839Z/pass5_by_block.csv",
+      "sha256": "f324c80a61923d8ca1ec62b14ce5dd09d977fc0e40bba6af46fbb72fa40ed1bc",
+      "commit": "a519604549a4cb48f5b7c866c68631d51a8847f9",
+      "blob": "d2f85b12316ea38ea4fcc891b03befcba7acf48b"
+    }
+  },
+  "recipe_sha256": {
+    "images/scripts/pass5_models.py": "2c78188dad4d8b5a5ebca7ed3c2257ef73aaa47b11c6eca8546f3abc037f68e0",
+    "images/scripts/prediction_plates.py": "eb84f6ef498e76aed66c6efb13024eb81701941cd90ea301a6dfab3da8dc0662",
+    "images/scripts/render.py": "6621b6ce9047ed22f173c5194de05c20de4984ee60445828d3b0bd1b9d90e6a3",
+    "images/scripts/visual_specs.json": "290c69ccc459952e240028eb59f041d7f6b7014f14aae355d0f85b4660cfc6fe"
+  },
+  "files": {
+    "images/p2_pass5_models.pdf": "e251a3797c0fb69849430cc9be6ff6142eefce66937b29ba036fab90a0630a90",
+    "receipts/p2_pass5_models.json": "f02b96e4b599556d95739ee8440730fddf7731d6a312a1c6e7a6f3766951f78a"
+  }
+}

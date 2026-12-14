@@ -1,0 +1,2 @@
+experiment_id,model,representation,n_conditions,n_samples,mean_mae,median_condition_mae,std_condition_mae,min_condition_mae,max_condition_mae,max_condition,trimmed_mean_10
+rf-logo15-nested-logmel-v1,RandomForestRegressor,AE implemented-log-mel + Vib implemented-log-mel,16,319,0.019614290231492873,0.008386830297219133,0.046933025639885134,0.0034278990738093847,0.19521536797155342,7,0.008227526904180226

@@ -1,0 +1,190 @@
+{
+  "id": "P2_source_20261213T004257Z",
+  "utc": "2026-12-13T00:46:53.662903+00:00",
+  "server": "68e1a25a0396e04510e72b9acc5cceb089d62088",
+  "manuscript": "6d484be88ee8861bf542dc88438ab81a5c704bfe",
+  "protocol": "P2 G6.2 design.md and README.md",
+  "lineage": "EVD-005 plus source workbook, target rows and Table 5-3. 320 TDMS hashes in EVD-005 passes.csv. New speed diagnostics.",
+  "limitations": "No shaft index or independent target linkage. See README.md.",
+  "environment": {
+    "python": "3.11.11",
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.0",
+      "nptdms": "1.10.0",
+      "openpyxl": "3.1.5",
+      "pymupdf": "1.28.0"
+    }
+  },
+  "dependencies": {
+    "evidence/runs/P2_20261212T222439Z-68e1a25/manifest.json": {
+      "bytes": 29852,
+      "sha256": "9ff68769909cb1cb4fe83ff5a126c567e919d2a34a47e314bf9bae458d5003ad"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/manifest.json": {
+      "bytes": 4592,
+      "sha256": "fb7fdd864ea9a53eddd3d7a24b738e30e21549524e056e55b3514fda2860811a"
+    },
+    "evidence/runs/P2_axes_20261212T225832Z/manifest.json": {
+      "bytes": 1010,
+      "sha256": "732f86143a88c215245328739ff2f4b8f0b145df146e978e4e31cb76f4bfde18"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/manifest.json": {
+      "bytes": 3942,
+      "sha256": "32dc5fbed17ca3935b9a4990cf33949362adc57dd2c39264e320fda1d752e952"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/README.md": {
+      "bytes": 9307,
+      "sha256": "e57c9980f772082f7d25d7215992a499e9fd92cd03728d6505e6914b4b1b1c6b"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/block_medians.csv": {
+      "bytes": 7210,
+      "sha256": "18b355fbd86289dfaac45e5395e75e39621b8d568a8072411f94d80593334ece"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/envelopes.npy": {
+      "bytes": 6144128,
+      "sha256": "0b360c33df244753e144197b04254e63e5239374985e23a81af67cdd2ec764c7"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/passes.csv": {
+      "bytes": 161700,
+      "sha256": "a218abfd87fde7295ab4982d3d2debf31ec6a12446c00a596552c15658699c39"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/protocol.md": {
+      "bytes": 3350,
+      "sha256": "62ea46ce4a9caa0e4b828394346c18a830ddc68ced1f484fef3aedc6a0178a90"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/settings.csv": {
+      "bytes": 604,
+      "sha256": "97db1d4d10566700dfec276359bea2cc5d75b7a49c1c8e5e7707ee5abe992821"
+    },
+    "evidence/runs/P2_history_20261212T233438Z/manifest.json": {
+      "bytes": 3122,
+      "sha256": "9f23d05344cc98a3c257d428b61fd5e1d50dec4816641ab12d03ea5d46474453"
+    },
+    "evidence/runs/P2_state_20261212T235052Z/manifest.json": {
+      "bytes": 3321,
+      "sha256": "4e320b18702aebeaaae5b8410681b8b610d8b2d1b3f1a4277d0dfef8c165d59a"
+    },
+    "evidence/runs/P2_dynamic_20261213T001213Z/manifest.json": {
+      "bytes": 2688,
+      "sha256": "f14a93854640c14427a3dc29d1c0040fb773ced3e623edb85d9c1ce3cfccb07a"
+    },
+    "evidence/runs/P2_carrier_20261213T002233Z/manifest.json": {
+      "bytes": 1619,
+      "sha256": "c191aa840862357f0c7b926a8f42a87d071f2b375e8e2e1afb79b5b6e664c691"
+    },
+    "evidence/runs/P2_closure_20261213T003217Z/manifest.json": {
+      "bytes": 3864,
+      "sha256": "d44712147b7768352eba590d104e4a37847d82b178d5ca37420bca5ee9a53d9b"
+    }
+  },
+  "validation": "Parent and raw hashes, 16 workbook entries, five affected examples and prior standardized slopes.",
+  "proposals": {
+    "fig:p2-speed-audit": "source.pdf page 1",
+    "fig:p2-cycle-audit": "source.pdf page 2"
+  },
+  "existing_changes": [],
+  "status": "lead only",
+  "files": {
+    "source.py": {
+      "bytes": 821,
+      "sha256": "88dd04f78ae95569f34621449c73ec71e5ac832bd41158e8c0346477caf0e652",
+      "role": "producer, verification or renderer"
+    },
+    "design.md": {
+      "bytes": 2052,
+      "sha256": "114833dafa5db985db61721bbd60cf313a8c9adc50731771b44df2c40c00b933",
+      "role": "protocol or interpretation"
+    },
+    "signatures.py": {
+      "bytes": 1244,
+      "sha256": "3aa3997f017273b71d77d0138ccbdd4c7c3a2ffca283e2bf152930b1184caa88",
+      "role": "producer, verification or renderer"
+    },
+    "power.npz": {
+      "bytes": 5581303,
+      "sha256": "d0c59fcd1ce162f7712fb6d0b5c4eb35ccd408d994749981cdb46c25237d4806",
+      "role": "array collection"
+    },
+    "compare.py": {
+      "bytes": 3136,
+      "sha256": "1a0de3511da865b7f3594c14db8faf6451cbda265949610048c1312a28fc999b",
+      "role": "producer, verification or renderer"
+    },
+    "votes.csv": {
+      "bytes": 660426,
+      "sha256": "3e62ace1591a63f7a0086cf1522a453f5c15bea162ab36e1243a5b911a57ca7c",
+      "role": "numerical table"
+    },
+    "block_votes.csv": {
+      "bytes": 32263,
+      "sha256": "c1b9a717dd214bdcdc69a5977bd60983372843c66bdde87d5bb41e42c6773aae",
+      "role": "numerical table"
+    },
+    "checks.csv": {
+      "bytes": 543,
+      "sha256": "d1ed0866ed48f2b928380c20442450b0c46cc4e713f4c4bd8a2487ee24fd73a5",
+      "role": "numerical table"
+    },
+    "disputed.csv": {
+      "bytes": 489,
+      "sha256": "4b65526905929179ea053479c3cf8cf4096b45c65894e1f3ce6b80b8ac3db9e1",
+      "role": "numerical table"
+    },
+    "mapping.csv": {
+      "bytes": 446,
+      "sha256": "9388accfce2a09983acc8f30e4f44dbcd8d7682d2a31080ba8d4b44f23a3a119",
+      "role": "numerical table"
+    },
+    "cycle.py": {
+      "bytes": 2501,
+      "sha256": "d8d707c8eb68153104b06776eefdb48fbf82e390e12711cb4b43eb06501acae4",
+      "role": "producer, verification or renderer"
+    },
+    "cycles.csv": {
+      "bytes": 47632,
+      "sha256": "12c56e8818ec4f550b12eee70b9637588d46543c88fc09bf0f59ad0588779b4d",
+      "role": "numerical table"
+    },
+    "cycle_blocks.csv": {
+      "bytes": 772,
+      "sha256": "b9d3c41007b54f8cb3f3eee67a11e1c7c418d291320d4c0b2925733368d7483e",
+      "role": "numerical table"
+    },
+    "agreement.csv": {
+      "bytes": 110,
+      "sha256": "39d25249ce63dda891186354b5078765e50457c9f6ef1b508ed3efbc43be7633",
+      "role": "numerical table"
+    },
+    "render.py": {
+      "bytes": 2581,
+      "sha256": "06dab85f337f03dd8ab76a25aa422aaa543d91920b792936b341a044e147ce7e",
+      "role": "producer, verification or renderer"
+    },
+    "source.pdf": {
+      "bytes": 29285,
+      "sha256": "8be9917cbcea99c55fde50060f60f4d724dd30f80bd5e417434c9779f049f4fa",
+      "role": "candidate plot"
+    },
+    "README.md": {
+      "bytes": 6279,
+      "sha256": "c2590a3b338dcbca77c9b618a82f1d16aa9bbf2bb5f0a6c8ace3b8fe23acebb1",
+      "role": "protocol or interpretation"
+    }
+  },
+  "source_documents": {
+    "data/西安交通大学硕士学位论文-最终版-陈勃昊-5.24.pdf": {
+      "bytes": 87078055,
+      "sha256": "4da32a80eafe0dcc479347059342be8586f342f80fe07e45ec106329f525cabc"
+    },
+    "data/parameters.xlsx": {
+      "bytes": 9462,
+      "sha256": "4ee575295b17502f8e6f04459b0f37db17e26e18690f6f85e017422d8d8892d2"
+    },
+    "data/surface roughness.csv": {
+      "bytes": 2497,
+      "sha256": "2559ba01e788e019cdc35e454d542bebbb196ff6d9266496e04bf6af11606b12"
+    }
+  }
+}

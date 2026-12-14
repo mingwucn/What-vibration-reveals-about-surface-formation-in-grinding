@@ -1,0 +1,77 @@
+{
+  "status": "PASS: target snapshot and C7-only prediction audit",
+  "sources": {
+    "source_commit": "270476cfb3823f74bae18a57ce8df583df099256",
+    "files": [
+      {
+        "path": "evidence/source/final_evaluation_targets.csv",
+        "copy_kind": "complete",
+        "sha256": "bb38470120d61894a7f5b83a800e343eb6edbc3529a4fc88fc21b0e636a221d4"
+      },
+      {
+        "path": "evidence/source/final_evaluation_targets_manifest.json",
+        "copy_kind": "complete",
+        "sha256": "a918131085ee4fbda88c4568ee0917709cc17b307f6026a9eebde2dfb9666a00"
+      },
+      {
+        "path": "evidence/source/rf_logo15_fixed_dbz_condition7_excerpt.csv",
+        "copy_kind": "excerpt",
+        "sha256": "0abe5e979036de7288754e4b27c77a2e0678e7e93957000945be8a2d6c8e371a"
+      },
+      {
+        "path": "evidence/source/rf_logo15_fixed_dbz_fold_metrics.csv",
+        "copy_kind": "complete",
+        "sha256": "bcc69d35bc52c2f367fb257ce21b23b0f2d6fe66d8552842f2e39bcb258aac45"
+      }
+    ]
+  },
+  "n_targets": 319,
+  "n_conditions": 16,
+  "excluded_pass": "C01_S01",
+  "condition_7_predictions": {
+    "experiment_id": "rf-logo15-fixed-dbz-v1",
+    "condition_id": 7,
+    "n_audited_predictions": 20,
+    "n_underpredicted": 20,
+    "mean_measured_um": 0.3539699986577034,
+    "mean_predicted_um": 0.21670158621041405,
+    "min_predicted_um": 0.19724826370969062,
+    "max_predicted_um": 0.22846081337967936,
+    "mae_um": 0.13726841244728935,
+    "mean_signed_error_um": -0.13726841244728935,
+    "scope": "All 20 C7 predictions only; other primary passes and other experiment predictions remain unaudited here."
+  },
+  "condition_7_target_support": {
+    "condition_id": 7,
+    "n_test": 20,
+    "n_train": 299,
+    "test_min_um": 0.33559999,
+    "test_mean_um": 0.353969999,
+    "test_max_um": 0.38060001,
+    "test_population_sd_um": 0.013149947784690587,
+    "train_min_um": 0.066,
+    "train_max_um": 0.25940001,
+    "n_test_outside_training_target_range": 20,
+    "constant_leaf_rf_mae_lower_bound_um": 0.094569989
+  },
+  "condition_10_target_support": {
+    "condition_id": 10,
+    "n_test": 20,
+    "n_train": 299,
+    "test_min_um": 0.066,
+    "test_mean_um": 0.07826,
+    "test_max_um": 0.0978,
+    "test_population_sd_um": 0.007768938151382078,
+    "train_min_um": 0.0726,
+    "train_max_um": 0.38060001,
+    "n_test_outside_training_target_range": 2,
+    "constant_leaf_rf_mae_lower_bound_um": 0.0004599999999999993
+  },
+  "interpretation": "The bound applies to constant-leaf RF predictions constrained to the training-response range. It is not an error floor for extrapolating models, a physical explanation, or a target-blind alarm.",
+  "not_performed": [
+    "full 12-experiment samplewise audit",
+    "raw-cache identity audit",
+    "model retraining",
+    "primary uncertainty validation"
+  ]
+}

@@ -1,0 +1,21 @@
+# Does the 1–3 kHz spectrum move with speed?
+
+[Measured comparison](lowband.pdf) · Exploratory EVD-014 · proposed fig:p2-lowband
+
+The early spectral shape aligned more closely at fixed frequencies for every eligible primary block pair. Mean fixed versus scaled correlations were 0.862 versus −0.110 across 62 wheel-speed pairs and 0.872 versus −0.236 across 45 workpiece-speed pairs. After removing a local median envelope they were 0.351 versus −0.002 and 0.315 versus −0.002 respectively, again favoring fixed frequency in every pair after averaging axes. Pairs reuse blocks and the two sets overlap. No independent-pair significance test applies.
+
+The highest bins of the primary mean early PSD were X 1456, Y 1955 and Z 1349 Hz. These are descriptive maxima. A single frequency proportional to rotation cannot explain the shared shape. The comparison allows speed-dependent excitation of a fixed response, mixed orders, fixed forcing and sensor or mounting effects. Wheel surface speed is a proxy for angular speed assuming unchanged diameter. There is no tachometer phase correction. No particular structural mode or grinding source is identified.
+
+Clipping power above a moving 101-bin median removed 16.8% of early band power on average but changed held-block MAE from 4.600 to 4.641 nm. The 11 and 51 bin results were 4.599 and 4.628 nm. The settings and progression baseline gave 7.425 nm. These local excesses are dispensable for similar aggregate accuracy here. The test does not remove all lines or show that the shared spectral shape predicts roughness. The predictor uses integrated XYZ levels and balances. A common response can persist while its directional amplitudes change between blocks.
+
+Use EVD-013 for nested selection performance and limitations. These exposed fixed-band estimates use rectangular PSD integration in place of Butterworth RMS. Timing, historical assignment and setting confounding remain. EVD-010 covers higher frequencies. A direct modal attribution here requires separately measured excitation and response or calibrated transfer data. No simulation was used.
+
+## Reproduction
+
+Run python -B render.py OUTPUT offline using plot_pairs.csv and plot_mae.csv. They contain equal-axis mean correlations by pair and mean absolute errors in nm by model and window, in plotted order. Each point is a pair. No intervals estimated. Raw means unclipped PSD. Base omits vibration.
+
+For deterministic scientific replay in a disposable copy run python -B test.py PATH_TO_P2_bridge_20261213T005500Z. Optionally regenerate power.npz from the server root with python -B PATH_TO_spectra.py PATH_TO_P2_mechanics_20261212T230418Z using request-only data/Vibration/PASS/Test_Data.tdms. Four workers, single BLAS thread. All 320 hashes, timestamps across channels, sample intervals and IDs checked. power.npz holds string id, int64 hz and float64 power [320,3,2001] ordered by passes.csv, XYZ and 1000 through 3000 Hz inclusive in recorded units squared per Hz. Central 8 s at 51200 Hz, Welch one-sided density, one-second Hann segments, half overlap, constant detrend and mean averaging.
+
+Exclude blocks 7–9. Average first five spectra per block then take natural log. Detail subtracts 51-bin median of log shape. For speed ratio r above one sample 1500 log-spaced g from 1000 to 3000/r Hz where span is at least 500 Hz. Interpolate linearly. Pearson correlation compares slow at g with fast at rg. Fixed control averages same-frequency correlations on g and on rg. pairs.csv retains axis values. This compares entire patterns, not individual peak trajectories.
+
+For each pass cap each axis PSD at its local median (reflected edges) or retain it. Sum bins at 1 Hz spacing and take square root. Follow EVD-013 analysis.py for early log norm and two log balances averaged over five passes. Train on 12 blocks at a time using wheel m/s, workpiece rpm, depth µm, position, position times rpm and elapsed minutes for passes 6–20 plus optional early features. Standardize by training population SD, ridge penalty one and free intercept. Predictions verified against independent SVD implementation. errors.csv preserves 195 rows per variant with Ra in nm and early fraction removed per block repeated for both models. See receipt for versions, hashes and dependencies.

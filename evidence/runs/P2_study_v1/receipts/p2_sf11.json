@@ -1,0 +1,71 @@
+{
+  "spec": {
+    "stem": "p2_sf11",
+    "width_mm": 164.6,
+    "height_mm": 63
+  },
+  "profile": {
+    "journal": "nature",
+    "use_tex": false,
+    "render_dpi": 100.0,
+    "raster_export_dpi": 900,
+    "font_candidates": [
+      "Arial"
+    ],
+    "explicit_fallback_font": null
+  },
+  "display_sha256": "b37a30704918b4df5511c4431bd29b46bd0af497505fe322bf191799599df8da",
+  "evidence": {
+    "inputs": [],
+    "description": "Analytical displacement comparison and dynamic minus static relative second harmonic.",
+    "files": {
+      "evidence/runs/P2_state_20261212T235052Z/mesh_verified.csv": "1ab2b83957ddb0798002a26eda5a18899c2fb5aa23129381964c1d8ac2e69236",
+      "evidence/runs/P2_dynamic_20261213T001213Z/response.csv": "2a73e067e98771aa315919340d102cfd36510cee9609affd42ae48774eaf8b1a",
+      "evidence/runs/P2_dynamic_20261213T001213Z/fine60_2048.csv": "2d60fea4bd3972835efd6ef38f082ce6776b03083163e1fbc25a4d0b11b2baba",
+      "evidence/runs/P2_dynamic_20261213T001213Z/fine60_4096.csv": "999264da70f8df2966dddefdec0a1d65a41b3b61af7b6d04a56c682f43e34e7c",
+      "evidence/runs/P2_dynamic_20261213T001213Z/fine80_2048.csv": "cd7e30d4e985c1e8832a57e183b3425fa577870db5697e35fd3bfb76248ce9d9",
+      "evidence/runs/P2_dynamic_20261213T001213Z/fine80_4096.csv": "9f1033452140ca730cf82d119cbd0cfca2f68bf82cd162b465f4c798457c4578"
+    }
+  },
+  "myvis_source_sha256": {
+    "src/visualization/figure_contract.py": "c030d1e35d6a6d2303fa923f46196932cd2bb6685649435e8ae0d94ece81c36f",
+    "src/visualization/plot_engine.py": "eab80cd57ac12a38c6903f5bb347baeb111e81aa76562666ac41d575f4f2aa1d",
+    "src/abstract/figure_interface.py": "e2ff0c83c0b6515cb134aef4172aa9f78274fcafb472e58d726c2b20c62126f0",
+    "src/visualization/nature_tokens.json": "d9ef530b032a347bbc02def005fe607c8d85f073c2885d4593e936a6884670ab",
+    "references/nature_figure_guidelines.md": "d7521e9a0ff3c55267141ebc97f771155f3b6a98cf65797a06cea99c858f9ea2"
+  },
+  "validation": {
+    "compliant": true,
+    "issues": [],
+    "warnings": [],
+    "summary": "0 issues, 0 warnings",
+    "checked_text_count": 31,
+    "overlap_count": 0
+  },
+  "outputs": {
+    "pdf": {
+      "path": "images/p2_sf11.pdf",
+      "sha256": "618a9e27579a552c2c69ac399950c913ff1a039ef216de6ee16428ab9d77a668",
+      "pdf_audit": {
+        "pages": 1,
+        "width_mm": 164.59999821980793,
+        "height_mm": 62.999998219807935,
+        "fonts": [
+          {
+            "name": "HIQOUK+ArialMT",
+            "type": "Type0",
+            "extension": "ttf"
+          },
+          {
+            "name": "HIQOUK+Arial-BoldMT",
+            "type": "Type0",
+            "extension": "ttf"
+          }
+        ],
+        "editable_text_spans": 32,
+        "embedded_images": 0
+      }
+    }
+  },
+  "myvis_revision": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880"
+}

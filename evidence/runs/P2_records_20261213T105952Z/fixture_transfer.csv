@@ -1,0 +1,2 @@
+source_ids,assembly,input_location,input_direction,sensor_location,sensor_axes,grid,magnitude,phase,units,calibration_id
+PDF TDMS,electromagnetic centerless fixture,unknown,unknown,fixture near ring,XYZ labels only,unknown,unknown,unknown,unknown,unknown

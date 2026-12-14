@@ -1,0 +1,29 @@
+{
+  "schema": "autocam-sealed-publication-v1",
+  "purpose": "Extended quantitative plates with retained parent vector panels and Blender schematic",
+  "source_revision": "29070dcd3199b5cbcc60839c62fca51bfb13a90b",
+  "myvis_revision": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+  "recipe_sha256": {
+    "images/scripts/synthesis.py": "043fd40ad09ca6c037149489471f615fda80b21a4efbdd416452dc326564a3fa",
+    "images/scripts/two_scales.py": "f94c0502353d262838a6efa3915d0517289a8cff28dfc33a21a792ade3fba050",
+    "images/scripts/prediction_plates.py": "eb84f6ef498e76aed66c6efb13024eb81701941cd90ea301a6dfab3da8dc0662",
+    "images/scripts/render.py": "6621b6ce9047ed22f173c5194de05c20de4984ee60445828d3b0bd1b9d90e6a3",
+    "images/scripts/visual_specs.json": "290c69ccc459952e240028eb59f041d7f6b7014f14aae355d0f85b4660cfc6fe",
+    "images/blender/Two_scales.blend": "8b6cce6f0ab10c18bf5c043106d720a045932ba2030e28285d7984d28124dd86"
+  },
+  "files": {
+    "extensions/p2_early.pdf": "d7ffa2d6a95062abfa71191c9fb4aeaac705a3b9cf68a1de7df67da22b079e60",
+    "extensions/p2_f21.pdf": "10bdda53321d5532f111d39a9e2321dd2e68e3f9f2aa1daf681a3d1d17afcbf6",
+    "extensions/p2_f22.pdf": "c1aa7fe1eaf9ea95414c9ed4238b55f92ea03ad6ea66619f4f80abf3dfaa1d31",
+    "extensions/p2_mechanics.pdf": "710f4ca6f68e97c41e375164fb6d290f3e47c5f662a3c4799f4d96c50840eba7",
+    "images/p2_early.pdf": "1f380afc8308926ef18e2bad4900ef815d98e6a371483ad5b99bda625113b791",
+    "images/p2_f21.pdf": "ffc7c240fad3b5cc49f9bd8d1188ed40cf7d837a7cf37d4c79ea0da7f412e31b",
+    "images/p2_f22.pdf": "6126514889556ca57bf46acebadb2c7ea2f6417f7efab285120de11602c2bccd",
+    "images/p2_mechanics.pdf": "673067a4be4597e30a6182498207cdf3e1ffdccecb6790d5ca13e9b28642e934",
+    "receipts/p2_early.json": "5cd0835962089601e5b06e838a0773fe01b0e3e775b68b908eeca8ca4dd5f576",
+    "receipts/p2_f21.json": "f31b4941a2cc596defe3ee80dd2e03ae3cdcadde1e17b73aff4186f1677b6807",
+    "receipts/p2_f22.json": "1122a69a9c9acfe6393a6c128b456615bb2fce7888429de00ab425c84ce7dd6f",
+    "receipts/p2_mechanics.json": "4108af07b04ba72c0430c29192ee368e19453d48cd6128c47e630c0b789c98e4",
+    "renders/two_scales.png": "87fc87ae604a8d1547eb38691593eed9547f01959658e244267cc6911e74f89a"
+  }
+}

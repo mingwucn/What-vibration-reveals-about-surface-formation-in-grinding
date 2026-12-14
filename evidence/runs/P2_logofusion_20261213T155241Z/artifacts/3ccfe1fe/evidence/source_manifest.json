@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "source_repository": "mingwucn/VibeGrinding",
+  "source_commit": "270476cfb3823f74bae18a57ce8df583df099256",
+  "manuscript_base_commit": "1706eca841c9eee0a92e17042d22db3a5b27d82f",
+  "files": [
+    {
+      "local_path": "evidence/source/primary_results_logo15.csv",
+      "source_path": "reports/evidence/tables/primary_results_logo15.csv",
+      "source_git_blob_sha": "6309b59d0e50c8c77c9adfb1d54a03062fcf37c3",
+      "sha256": "c3770e5701ba0b7711f384b176b86584b90ec74e5551efab5e8ff41ea570e014",
+      "bytes": 2459
+    },
+    {
+      "local_path": "evidence/source/rf_logo15_fixed_dbz_fold_metrics.csv",
+      "source_path": "reports/evidence/metrics/rf_logo15_fixed_dbz_fold_metrics.csv",
+      "source_git_blob_sha": "16499982f3e3cb0786be50ceacc1fd393ce841e4",
+      "sha256": "bcc69d35bc52c2f367fb257ce21b23b0f2d6fe66d8552842f2e39bcb258aac45",
+      "bytes": 915
+    },
+    {
+      "local_path": "evidence/source/rf_logo15_freq_ablation.csv",
+      "source_path": "reports/evidence/tables/rf_logo15_freq_ablation.csv",
+      "source_git_blob_sha": "7fdacfc44268537b3ae817480e2d2165b63e3257",
+      "sha256": "c81f4581f8119c73fe921e54aef5d17c2bdabd298aca8d125490eb6d85620cec",
+      "bytes": 905
+    },
+    {
+      "local_path": "evidence/source/rf_logo15_oof_shap_band_mass.csv",
+      "source_path": "reports/evidence/xai/rf_logo15_oof_shap_band_mass.csv",
+      "source_git_blob_sha": "92220978b6356951940e61c856c07636ee2a898d",
+      "sha256": "c92281414f4909a66f43a71912352a51aa2661dc9240dd94714629ed5ce83cd5",
+      "bytes": 184
+    },
+    {
+      "local_path": "evidence/source/rf_logo15_oof_shap_per_fold.csv",
+      "source_path": "reports/evidence/xai/rf_logo15_oof_shap_per_fold.csv",
+      "source_git_blob_sha": "97c51290b3ea4312157ece1c356c6c3dbfa5db62",
+      "sha256": "01c67d49240ef0cfee48f260be86e1e213f8542c7c8da9571f1dd7dda3d7f6da",
+      "bytes": 1047
+    },
+    {
+      "local_path": "evidence/source/nested_logo15_dbz_fold_metrics.csv",
+      "source_path": "reports/evidence/metrics/nested_logo15_dbz_fold_metrics.csv",
+      "source_git_blob_sha": "c25f7307eeeffd6232f1804fe28e0c40beed1e86",
+      "sha256": "6b980acea09721808c016ba29f32711cce1c3c1a0a438c17cf9e154476d91211",
+      "bytes": 2248
+    },
+    {
+      "local_path": "evidence/source/nested_logo15_logmel_fold_metrics.csv",
+      "source_path": "reports/evidence/metrics/nested_logo15_logmel_fold_metrics.csv",
+      "source_git_blob_sha": "69bca42a146099c68a062215c7bfac22e2342ace",
+      "sha256": "99b263fb68f7535038d6bc1b380ad004f21fe9d291d0103c3be936e41537e4e2",
+      "bytes": 2268
+    },
+    {
+      "local_path": "evidence/source/nested_logo15_db_fold_metrics.csv",
+      "source_path": "reports/evidence/metrics/nested_logo15_db_fold_metrics.csv",
+      "source_git_blob_sha": "8f5e2a83013cdaf77545ccdd4e173b08b9642be6",
+      "sha256": "918864d4701575593b6319ae8255d69ddccfd94dc4132b0ce2999dc4a9ed25cf",
+      "bytes": 2260
+    }
+  ]
+}

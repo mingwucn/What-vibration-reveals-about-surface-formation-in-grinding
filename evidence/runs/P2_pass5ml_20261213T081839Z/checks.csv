@@ -1,0 +1,18 @@
+test,rows,max_abs_difference,status
+inner,648,5.684341886080802e-14,pass
+predicted,13500,1.7053025658242404e-13,pass
+measured,13500,5.684341886080802e-14,pass
+outer MAE,900,1.1368683772161603e-13,pass
+chosen bands,150,0.0,pass
+all/block/earlyClock,6,1.4210854715202004e-14,pass
+all/block/index,6,1.4210854715202004e-14,pass
+all/forward/earlyClock,6,2.842170943040401e-14,pass
+all/forward/index,6,1.4210854715202004e-14,pass
+all/rpm/earlyClock,6,2.842170943040401e-14,pass
+all/rpm/index,6,1.4210854715202004e-14,pass
+core/block/earlyClock,6,1.7763568394002505e-15,pass
+core/block/index,6,1.7763568394002505e-15,pass
+core/forward/earlyClock,6,2.6645352591003757e-15,pass
+core/forward/index,6,1.7763568394002505e-15,pass
+core/rpm/earlyClock,6,1.7763568394002505e-15,pass
+core/rpm/index,6,1.7763568394002505e-15,pass

@@ -1,0 +1,209 @@
+\section{Materials and methods}\label{materials-and-methods}
+
+The analysis separates the primary spectral RF study from matched-budget learner comparisons and the broader historical inventory. Figure~\ref{fig:study-overview} locates the representation and model families within these distinct evidence streams; a shared response and held-out condition do not imply identical fitting or selection procedures.
+
+\begin{figure}[htbp]
+\centering
+\input{images/tikz/methods_study_overview}
+\caption{Study organisation and model families. Recorded AE, vibration and nominal process settings support alternative representations and predictors of measured pass-level roughness. Primary fixed and nested RF analyses use all 15 non-test conditions for final fitting; matched RF/neural comparisons use 14 fitting conditions, one validation condition and one test condition. The broader historical inventory retains model-dependent selection and fitting procedures. Process-derived indicators are engineered covariates, not calibrated force or temperature measurements.}\label{fig:study-overview}
+\end{figure}
+
+\subsection{Experimental campaign and sensing}\label{dataset-and-experimental-setup}
+This study retrospectively analyses an archived bearing-outer-ring grinding dataset. Acquisition details are reconstructed from Chen's 2024 thesis, whose setting matrix and displayed roughness values correspond to the local parameter workbook and target spreadsheet \cite{Chen2024Thesis}. The thesis reports a KELLENBERGER UR225/1500 internal/external cylindrical grinding machine, a 400~mm cubic boron nitride wheel and GCr15 bearing-steel rings of type 719-182B with 214~mm outside diameter. Grinding was dry, with 20 passes per programmed setting and approximately 10~s of grinding per pass. These are source-reported acquisition details, not a newly observed or independently replicated campaign; wheel bond/grade, workpiece hardness and acquisition dates are not established by the inspected records.
+
+Two AE channels were acquired at 4.0~MHz according to the thesis. The raw metadata identify the first physical acquisition column as narrowband AE and the second as broadband AE; these columns correspond to planes 1 and 2 of the cached spectrograms. Both planes are retained in the AE-dB and AE-dB-z configurations. The thesis identifies SR150M and Fuji 1045S sensors, with nominal working ranges of 60--400~kHz and 200--1300~kHz, respectively, and PXPA5 preamplifiers \cite{Chen2024Thesis}. These source-reported ranges do not constitute calibration of the retained signals. Actual gains, coupling records and channel transfer functions are unavailable.
+
+The thesis identifies a PCB 356A44 tri-axial accelerometer with a nominal working range of 0.4--10,000~Hz and describes mounting the vibration and AE sensors on the bearing fixture \cite{Chen2024Thesis}. Vibration sampling at 51.2~kHz is also supported by inspected TDMS metadata. All three axes are retained in the model inputs; the Z-axis is used for illustrative representation panels. The vibration Nyquist frequency is 25.6~kHz, while the AE Nyquist frequency is 2~MHz. Digital sampling limits do not extend a sensor's calibrated working range: the vibration band above 15~kHz lies beyond the thesis-reported 10~kHz upper working limit. Filter cut-offs, orders, sensitivities and mounting transfer functions are not established. The inputs therefore represent the recorded process/acquisition-chain response, not calibrated mechanical spectra throughout the digital band.
+
+Figure~\ref{fig:experimental-setup} combines photographs of the grinding work zone, cell and ring specimen with an overview of the primary spectral RF workflow. Companion sensor and acquisition-device photographs are provided in Supplementary Section~\ref{supp-extended-methods}.
+
+\begin{figure}[htbp]
+\centering
+\input{images/tikz/experimental_setup_photos}
+\caption{Archival grinding setup and primary method overview. \textbf{a}, Mounted outer ring, wheel and fixture; \textbf{b}, grinding cell and recording workstations; \textbf{c}, outer-ring specimen and source-reported stylus reference; \textbf{d}, signal acquisition, pass descriptors, condition-held-out RF fitting and roughness evaluation. Markers in \textbf{a} identify the ring (1), wheel (2) and fixture (3). The waveform illustrations are synthetic schematics, and the stacked matrices depict descriptor construction rather than measured spectral values. Each small square in the RF split represents an archived condition group: 15 fit and one test (T). The TR200 reference is the mean of five surface positions per pass and enters evaluation independently of the signal descriptors. The fixed RF path is shown; nested selection and matched RF/neural comparisons retain their separate fitting protocols. The photographs illustrate the source-reported apparatus \cite{Chen2024Thesis}.}\label{fig:experimental-setup}
+\end{figure}
+
+The nominal dataset comprised 20 passes at each of 16 settings. The archive contains all 320 nominal AE files and 320 corresponding vibration folders. Condition~1/sample~1 has no corresponding spectral/physics intermediate data in the retained pipeline and was excluded, leaving 319 cached evaluation passes: 19 in Condition~1 and 20 in every other condition. Its raw records exist; raw-file invalidity has not been established. The 319 targets equal rows 2--320 of the original 320-row roughness spreadsheet after the retained float32 conversion. Condition/sample identifiers follow the archived row-order convention, rather than identifiers stored in that one-column spreadsheet. The design uses four levels each of wheel speed, workpiece speed and depth, as listed in Table~\ref{tab:condition-design}. It is a 16-run fractional design, not the full \(4\times4\times4\) factorial. Wheel speed is fully crossed pairwise with each of the other factors, whereas some workpiece-speed/depth pairs are repeated and others absent. The resulting design supports prediction across its archived condition blocks but does not independently identify every interaction among the three factors.
+
+\begin{table}[htbp]
+\centering
+\caption{Archived workbook settings and retained evaluation passes. The physical assignment of some blocks is subject to the published-label discrepancy discussed in the text. Workpiece speed is recorded in r/min; the source-reported workpiece diameter is 214~mm.}\label{tab:condition-design}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Condition & Wheel speed (m/s) & Workpiece speed (r/min) & Depth (\(\upmu\)m) & Passes \\
+\midrule
+1 & 25 & 20 & 20 & 19 \\
+2 & 25 & 40 & 30 & 20 \\
+3 & 25 & 60 & 40 & 20 \\
+4 & 25 & 80 & 50 & 20 \\
+5 & 30 & 40 & 40 & 20 \\
+6 & 30 & 60 & 50 & 20 \\
+7 & 30 & 80 & 20 & 20 \\
+8 & 30 & 20 & 30 & 20 \\
+9 & 35 & 60 & 50 & 20 \\
+10 & 35 & 80 & 20 & 20 \\
+11 & 35 & 20 & 30 & 20 \\
+12 & 35 & 40 & 40 & 20 \\
+13 & 40 & 80 & 30 & 20 \\
+14 & 40 & 20 & 40 & 20 \\
+15 & 40 & 40 & 50 & 20 \\
+16 & 40 & 60 & 20 & 20 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The provenance evidence extends beyond a shared setting matrix. All 14 roughness examples displayed in the thesis's Table~5-3 match the local 320-row target spreadsheet at their stated global row indices. The thesis describes an 80-record small-sample dataset formed from the first five passes of each setting. Shi et al.\ report the same 16 setting triples and several identical roughness examples; Chen et al.\ report the related multisource bearing-grinding study \cite{Chen2024Thesis,Shi2025FeatureExtraction,Chen2025PrecisionGrinding}. These correspondences support a common research lineage and partial target correspondence, not an independent acquisition. Complete measurement-vector and raw-signal identity across the publications is not established; neither published result is independent external validation of this reanalysis.
+
+Physical setting assignment remains qualified. In thesis Table~5-3, global rows 158--160 carry the settings listed here as Condition~7, whereas the archived workbook/20-pass row ordering assigns those target rows to Condition~8; rows 161--162 similarly carry Condition~8 settings but map to Condition~9 in the archive. The original target spreadsheet contains averages without sample identifiers or individual traces. These inconsistencies are retained as unresolved source-label discrepancies, not repaired by relabelling observations. The analyses preserve the archived condition blocks, targets and predictions. Interpreting a held-out block as a wholly unseen physical setting, as well as any condition-specific kinematic interpretation, is conditional on the correctness of that grouping and setting map.
+
+The archive is treated as one campaign, not independently repeated condition blocks. Acquisition order, campaign randomisation, wheel-dressing history and contemporaneous machine-state records are not established by the inspected sources. Possible wheel-state or thermal-history changes therefore cannot be separated from programmed-condition effects. For kinematic calculations, the rotational workpiece speeds 20, 40, 60 and 80~r/min correspond to approximately 0.224, 0.448, 0.672 and 0.896~m/s at the source-reported diameter. This conversion is kept separate from empirical feature formulas that use the archived numerical parameters directly. Additional design and sensor-provenance details are provided in Supplementary Section~\ref{supp-extended-methods}.
+
+\subsection{Target measurement and interpretation}\label{target-metrology}
+The thesis identifies a TR200 stylus roughness instrument and describes measuring perpendicular to the grinding direction at five randomly selected positions on each ground surface. Their mean was used as the pass-level \(R_a\), with a 0.8~mm sampling length and a 4~mm evaluation length \cite{Chen2024Thesis}. Random position selection does not establish randomised campaign order. Only the averaged targets survive in the local roughness spreadsheet; individual traces, stylus-tip specifications, filter implementation and session calibration records are not available. The recorded roughness range is approximately 0.066--0.381~\(\upmu\)m.
+
+The thesis reports an instrument display resolution of 0.001~\(\upmu\)m; resolution is not repeatability, calibration accuracy or expanded measurement uncertainty. No study-specific uncertainty budget, repeatability estimate or gauge R\&R analysis is supported by the retained records. Accordingly, the response being predicted is the archived averaged measured \(R_a\), not an independently observed latent surface roughness. Errors from the predictive model and target measurement cannot be separated with these data.
+
+This distinction is relevant to close model comparisons. Shared target errors can affect paired prediction differences differently from absolute prediction error. Neither a small MAE gap nor a manufacturer's uncertainty value alone establishes practical equivalence. The paper therefore reports the numerical differences and their condition-wise distribution without defining a retrospective 0.005--0.010~\(\upmu\)m significance threshold. A process tolerance and an experiment-specific uncertainty budget would be required to translate those differences into a production acceptance criterion \cite{JCGM2008}.
+
+\subsection{Signal construction and pass-level aggregation}\label{signal-representations}
+Rather than learning directly from the full raw recordings, the investigated pipelines use cached representations of AE and vibration. The same cache is reused by models within a given input configuration. This keeps the input transformation fixed when learners are compared and allows controlled comparisons between transformations with otherwise unchanged RF settings. Figure~\ref{fig:preprocessing-pipeline} shows the principal spectral branches.
+
+\begin{figure}[htbp]
+\centering
+\input{images/tikz/methods_preprocessing_integrated}
+\caption{Spectral preprocessing and the additional scattering branch. Local Hann-window STFT magnitudes are converted to dB and averaged over the pass. Per-pass, per-channel standardisation produces dB-z. Implemented log-mel converts the pass-mean dB map back to power before mel filtering and reconversion to dB; it is not an arithmetic mean of local power-mel maps. Two-dimensional Morlet scattering uses cascaded filtering, modulus and spatial averaging and is evaluated separately from the primary RF representations.}\label{fig:preprocessing-pipeline}
+\end{figure}
+
+\subsubsection{Local STFT maps and the observation horizon}
+STFTs use Hann windows with an AE transform length of 598 samples and a vibration transform length of 512 samples; the hop length is 426 samples in both cases. The local AE maps have 300 frequency bins and 47 time frames, while the vibration maps have 257 bins and 13 frames. The corresponding frequency spacings are approximately 6.69~kHz for AE and 100~Hz for vibration. Because the sampling frequencies differ substantially, equal hop lengths in samples do not imply equal physical durations: transform windows are approximately 150~\(\upmu\)s for AE and 10~ms for vibration, and the local segments span approximately 5 and 110~ms, respectively.
+
+The STFT magnitudes are converted to a dB scale with a recorded \(-80\)~dB clipping level. For pass \(p\), channel \(c\), frequency index \(f\) and within-map time index \(t\), the retained descriptor is the arithmetic mean over \(N_p=2910\) local maps:
+\begin{equation}
+D_{p,c,f,t}=\frac{1}{N_p}\sum_{j=1}^{N_p}S_{p,j,c,f,t}.
+\label{eq:pass-mean}
+\end{equation}
+This is averaging in dB, not averaging linear spectral power. The final arrays have shapes \((319,2,300,47)\) for AE and \((319,3,257,13)\) for vibration. Their dimensions and notation are summarised in Table~\ref{tab:representation-dimensions}.
+
+The maps are assigned to the same archived pass, but the upstream map-placement rule, terminal-window treatment and cross-modality timestamp correspondence are not fully retained. Thus, the fusion unit is a pass rather than a synchronised contact event. One inspected vibration record contains 747,520 samples at 51.2~kHz, spanning 14.6~s; this does not establish the duration of every AE recording or the cutting interval, which the thesis describes as approximately 10~s. Averaging over local maps removes their sequence order and localises neither an early-pass event nor a transient at the end of the pass. The remaining time axis describes structure within an averaged local STFT map; it is not the chronology of the complete grinding pass. This distinction also governs the interpretation of the CNN inputs and the deployment horizon.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Principal cached spectral representations per pass. \(C\), \(F\) and \(T\) denote retained channels, frequency bins and within-map time frames. The dB-z arrays retain full spectral resolution; implemented log-mel uses 64 filters.}\label{tab:representation-dimensions}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Representation & \(N_{\rm FFT}\) & Hop & \(C\) & \(F\) & \(T\) \\
+\midrule
+AE-dB / AE-dB-z & 598 & 426 & 2 & 300 & 47 \\
+Vib-dB / Vib-dB-z & 512 & 426 & 3 & 257 & 13 \\
+AE implemented log-mel & -- & -- & 2 & 64 & 47 \\
+Vib implemented log-mel & -- & -- & 3 & 64 & 13 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Ordinary dB, per-pass dB-z and implemented log-mel}
+The ordinary dB representation uses \(D\) directly. For the dB-z representation, each pass and channel is standardised over its frequency--time plane,
+\begin{equation}
+Z_{p,c,f,t}=\frac{D_{p,c,f,t}-\mu_{p,c}}{s_{p,c}+10^{-8}},
+\label{eq:dbz}
+\end{equation}
+where \(\mu_{p,c}\) and \(s_{p,c}\) are the mean and population standard deviation for that pass and channel. This transformation is applied separately to each pass and therefore does not pool test and training observations. No additional fold-wise spectral scaler is fitted in the primary RF pipeline.
+
+Within-pass standardisation shifts emphasis from absolute level to relative spectral structure. It also couples the retained bins through their shared mean and standard deviation. Consequently, removing a frequency band after standardisation is not equivalent to removing it before standardisation: the remaining values can still depend on the excluded band through the normalisation statistics. This motivates the pre-normalisation removal experiment described below.
+
+The implemented log-mel representation is defined by the actual cache operations:
+\begin{equation}
+P=\max(10^{D/10},10^{-10}),\qquad
+L=10\log_{10}\!\left[\max(MP,10^{-10})\right],
+\label{eq:implemented-mel}
+\end{equation}
+where the maxima are applied element-wise and \(M\) is a 64-band mel filter bank with the Slaney frequency scale and normalisation, defined for the corresponding sampling rate and STFT length. As \(D\) already averages dB maps, the inverse conversion in Equation~\eqref{eq:implemented-mel} recovers a geometric-mean power quantity, subject to flooring. Filtering this quantity differs from filtering each local power map before pass averaging.
+
+The mel bank is used as an empirical frequency-compression scheme rather than a psychoacoustic model of grinding. Its comparison with dB-z jointly changes frequency binning, dimensionality and amplitude treatment; mel maps do not receive the same per-pass z-standardisation. Inputs to the RF are flattened into a single vector, with AE coordinates preceding vibration coordinates. Full-resolution fusion has \(2\times300\times47+3\times257\times13=38{,}223\) coordinates, compared with 8,512 for fused implemented log-mel. Figure~\ref{fig:representations} illustrates the transformations using representative measured spectra.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.94\linewidth,height=0.78\textheight,keepaspectratio]{methods_signal_representations.png}
+\caption{Representative spectral maps from Condition~10, sample~1: \textbf{a}, AE dB; \textbf{b}, AE implemented log-mel; \textbf{c}, vibration dB; \textbf{d}, vibration implemented log-mel. The vibration panels show the Z-axis; all three axes are used for model fitting. Mel-filter index is not a linear physical-frequency axis. The panels describe averaged local spectra rather than synchronised acquisition events.}\label{fig:representations}
+\end{figure}
+
+\subsection{Additional representation families}\label{additional-representations}
+\subsubsection{Wavelet scattering and compact signal features}
+The broader inventory includes second-order two-dimensional scattering computed from the STFT maps, not from raw one-dimensional waveforms. Second-order two-dimensional scattering is computed using Morlet wavelets with three scales and eight orientations. Coefficients are averaged over the frequency--time dimensions to form a compact descriptor per channel \cite{mallat2012group,Anden2014}. Figure~\ref{fig:preprocessing-pipeline} shows this fixed-filter sequence alongside the primary spectral branches. For the short vibration map, with only 13 time frames, the largest spatial scales occupy a substantial part of the available extent. Boundary handling and averaging may therefore influence what variation remains, although the reported ranking does not isolate these operations experimentally.
+
+Hand-crafted AE and vibration vectors include mean, standard deviation, skewness, kurtosis, RMS, peak, crest factor and band-energy descriptors. These summarise distribution, amplitude and selected frequency content without preserving every spectral coordinate. The raw process-setting vector comprises wheel speed, workpiece speed and depth. Such low-dimensional inputs provide useful comparisons with high-dimensional spectral maps, but the unique parameter combination associated with each condition means that their evaluation is also a test of interpolation across a sparse factorial design.
+
+\subsubsection{Process-derived indicators and trajectory inputs}
+The archived process-derived feature family contains AE wavelet energies, relative burst-rate descriptors, normalised depth, an empirical energy-related proxy, a temperature-related severity indicator, vibration-envelope kurtoses and overall vibration magnitude. Eleven indicators are aggregated by mean, standard deviation, minimum and maximum to produce a nominal 44-coordinate vector. Five of the 44 aggregate descriptors were constant across the recorded passes and were mapped to zero during training-fold standardisation. These descriptors should not be interpreted as 44 independent physical measurements.
+
+The indicators retain the archive's empirical formulas and units. In particular, the energy-related feature uses recorded process parameters and a workpiece-diameter constant, while the temperature indicator is generated by an implemented heating heuristic rather than a measured thermal record. Their definitions and treatment are described in Supplementary Section~\ref{supp-extended-methods}. They are evaluated as engineered covariates, not as a physics-constrained loss or a calibrated force/temperature model.
+
+Trajectory representations retain coarse within-pass variation for sequence models, whereas attention-based models can combine features from multiple modalities. These analyses are presented separately from the primary RF comparison because their representations and fitting procedures differ.
+
+\subsection{Predictive model families}\label{predictive-models}
+The study compares linear regressors, tree ensembles and neural encoders using signal representations and validation protocols appropriate to each analysis. Figure~\ref{fig:study-overview} summarises the investigated model families. Although the same measured targets and condition groups were used, differences in input representation, training data and model selection must be considered when interpreting the broader comparisons.
+
+\subsubsection{Linear, tree and shallow-neural baselines}
+Ridge regression supplies a regularised linear baseline with inspectable fitted coefficients. The archived setting uses \(\alpha=1\) with training-only scaling for the designated tabular inputs. The primary fixed RF uses 200 trees, maximum depth 8, minimum leaf size 1 and random seed 42. Unlike a neural encoder, it operates directly on the flattened input coordinates. In the fixed-RF representation comparison, model settings and condition splits are held fixed while the spectral inputs change. The separate nested analyses select settings independently within each representation.
+
+The broader tree inventory also contains LightGBM and XGBoost. Their archived reference settings use 200 estimators, maximum depth 5, learning rate 0.05 and the recorded subsampling options. The original shallow MLP uses two hidden layers of 128 and 64 units, Adam optimisation, L2 regularisation and an internal random validation fraction. A separate grouped-validation MLP sensitivity corrects that validation arrangement by reserving an entire condition and using training-only input and target scaling. These shallow and boosted models retain their own experimental identities rather than inheriting the primary RF protocol.
+
+\subsubsection{Spectral encoders and multimodal networks}
+Single-modality ResNetAECNN and ResNetVibCNN use residual convolutional encoders for AE and vibration spectrograms. ChannelAttentionCNN applies attention to AE features. ResNetFusion combines separate AE and vibration encoders, whereas BilinearFusionNetwork models interactions between encoded modalities. TrajectoryCNN uses temporally ordered descriptors. Other exploratory models included multiscale convolution and graph- or tabular-attention mechanisms. The input modalities and main architectural characteristics are summarised in Supplementary Section~\ref{supp-restored-models}.
+
+Figure~\ref{fig:resnetvibcnn-arch} illustrates how a vibration encoder transforms its spectral input into a roughness estimate. It explains the representative architectural operations without assigning one illustrated design to all retained checkpoints.
+
+\begin{figure}[htbp]
+\centering
+\input{images/tikz/methods_vibcnn_architecture}
+\caption{Representative ResNetVibCNN architecture for three-axis vibration spectrogram regression: stem convolution, two stride-two squeeze-and-excitation residual blocks, global average pooling and a dense regression head. The final output estimates the recorded measured \(R_a\). This is the illustrated design, not a recovered architecture or hyperparameter configuration for every historical checkpoint.}\label{fig:resnetvibcnn-arch}
+\end{figure}
+
+For the current matched repetitions, the six principal neural architectures are trained with their fixed recorded settings using five seeds, 42--46. The main schedule allows up to 200 epochs with patience 20 and the canonical complete-condition validation assignment. Architecture, preprocessing and validation selection remain fixed within a repeated model; varying the seed measures training stochasticity under that setup. A distinct two-model validation-rotation diagnostic uses a shorter 100-epoch schedule with patience 15. Its values are therefore not interchangeable with the five-seed experiment. Supplementary Section~\ref{supp-restored-diagnostics} documents the distinction.
+
+\subsection{Condition-held-out evaluation protocols}\label{validation-protocol}
+\subsubsection{Primary fixed LOGO and inner-grouped selection}
+Each of the 16 conditions is held out once. In the primary fixed analysis, all passes from the other 15 conditions are used for fitting; no additional condition is withheld for validation. The training set contains 300 passes when Condition~1 is tested and 299 otherwise. The test set contains 19 or 20 passes, respectively. Fixed RF modality and representation ablations follow this same rule. The fused modality row and the fixed primary dB-z row are the same configuration, not independent repetitions.
+
+For nested RF analyses, five-fold \texttt{GroupKFold} is applied exclusively within the 15 outer-training conditions. The four candidates are 100 or 200 trees with unlimited depth, 100 trees with maximum depth 10, and 200 trees with maximum depth 8. The candidate with the smallest mean of the five inner validation MAEs is then refitted on all 15 non-test conditions. Inner MAE is calculated across the passes in each validation fold. The held-out outer target does not enter candidate selection. This procedure is repeated independently for ordinary dB, dB-z and implemented log-mel; the selected settings are listed in Supplementary Table~\ref{tab:supp-logo15-selections}.
+
+\subsubsection{Matched 14/1/1 comparisons and historical analyses}
+Early-stopped neural comparisons use 14 training conditions, one complete validation condition and one complete test condition. The canonical validation assignments are successive draws from the remaining conditions using seed 42 in ascending test-condition order. The matched RF excludes the same validation condition even though it does not require early stopping. This common fitting budget permits a direct comparison of the recorded RF and neural pipelines without treating a 15-condition RF as an equal-data learner comparison.
+
+The exploratory model comparisons used model-dependent preprocessing, training budgets and selection procedures; their results therefore do not isolate the effects of architecture or representation. The repeated fixed-setting comparisons and earlier grouped tree analyses also reserved an additional validation condition, in contrast to the primary 15-condition RF fits. These protocol differences are considered when comparing model families.
+
+\begin{figure}[htbp]
+\centering
+\input{images/tikz/methods_paired_evaluation}
+\caption{Condition-held-out protocols and paired evaluation. Fixed RF fitting uses 15 conditions; nested RF selection takes place within those 15 before final refitting; matched neural/RF comparisons reserve a further complete condition for validation. Each condition is tested once. Primary comparisons report the 16 condition-paired effects descriptively, including the retained band-removal bootstrap summaries in panel b. Panel c's historical Wilcoxon/Holm tests and bootstrap summaries belong to their separate exploratory comparison family and do not supply significance for the primary analyses.}\label{fig:logo15-protocols}
+\end{figure}
+
+The representations and model families were chosen after earlier examination of this campaign. Nesting the RF hyperparameter search within each representation therefore isolates that search from its outer test fold, but does not make the entire retrospective research programme confirmatory \cite{varma2006bias,Roberts2017}. The primary estimand is performance on the 16 withheld archived condition blocks under the retained grouping, not independently certified transfer to unseen physical settings, another machine or another campaign.
+
+\subsection{Controls, metrics and paired sensitivities}\label{metrics-and-sensitivities}
+Two no-signal controls predict a constant equal to the mean or median of the 15 training conditions' pass-level targets. The constants are recalculated for every outer fold without using the withheld targets. They use the same retained 319 passes as the primary RF and establish how much prediction improves over the central training-response distribution.
+
+The principal metric gives equal weight to every held-out condition:
+\begin{equation}
+e_c=\frac{1}{n_c}\sum_{i\in c}|y_i-\hat y_i|,\qquad
+\overline e=\frac{1}{16}\sum_{c=1}^{16}e_c.
+\label{eq:condition-mae}
+\end{equation}
+The condition-balanced mean differs slightly from sample-pooled MAE because Condition~1 contains one fewer pass. Median, sample standard deviation of the 16 condition errors (denominator 15) and maximum are reported with the mean. A descriptive trimmed summary removes one smallest and one largest condition error, but no difficult condition is removed from the principal results. 
+
+For pipelines \(A\) and \(B\), condition-paired effects are \(\Delta_c=e_{A,c}-e_{B,c}\); negative values favour \(A\). The mean, median and number of conditions favouring either pipeline are reported. In seed repetitions, per-condition errors are averaged over seeds before condition-level comparison. Seeds are not counted as additional experimental conditions. Exploratory Wilcoxon comparisons are reported separately and are not used to infer significance for the primary RF comparisons.
+
+Strict frequency ablation deletes vibration bins above 15~kHz, or within 16--24~kHz inclusive, from the ordinary dB cache before standardisation and RF refitting. The ablation implementation uses float32 moments and divides by \(\max(s,10^{-8})\), whereas the stored dB-z cache follows Equation~\eqref{eq:dbz}. A separately recomputed full-spectrum baseline is therefore used for each contrast. Its intervals are percentile summaries from 20,000 resamples of the 16 paired condition differences, with seed 42. These are descriptive within-campaign intervals: the outer fits share training conditions and are not independent campaign replications.
+
+\subsection{Attribution and complementary reliability diagnostics}\label{attribution-methods}
+\subsubsection{Out-of-fold RF attribution and explanatory comparisons}
+An RF with the primary dB-z settings is refitted in each outer fold using the 15 non-test conditions, and only the withheld condition is explained. Approximate tree-path-dependent TreeSHAP values were calculated for the held-out predictions. All 16 refit fold MAEs match the primary fixed-RF fold errors, but saved-checkpoint identity and passwise equality have not been established; this is an approximate refit diagnostic. Absolute attributions are aggregated over passes, channels and within-map time frames to obtain frequency profiles. Sample-pooled aggregation is distinguished from within-condition normalisation followed by equal-condition averaging. AE and vibration are normalised separately, so their percentages do not measure the relative information supplied by the two modalities.
+
+Flattened coordinates are mapped back to the original layout using \(k=((cF)+f)T+t\), with physical frequency \(f f_s/N_{\rm FFT}\). The vibration block follows the \(2\times300\times47\) AE coordinates. This mapping allows frequency-band summaries without attributing a flattened index to an arbitrary physical frequency.  Attribution describes the fitted response; retraining after feature removal answers the different question of whether a pipeline without that information can achieve similar prediction.
+
+Complementary explanatory analyses include ridge coefficients, LightGBM TreeSHAP and ResNetVibCNN Grad-CAM. The LightGBM example uses its own background and explanatory passes rather than the primary RF's out-of-fold models. Grad-CAM is formed at the final convolutional layer and interpolated to the vibration STFT grid; the display resolution does not make it an isolated-bin explanation. These methods describe different fitted models and are not combined into a common attribution score or interpreted as a causal description of grinding mechanisms.
+
+\subsubsection{Neural dispersion and computational measurements}\label{uncertainty-scope}
+Monte Carlo dropout was evaluated for a ResNetVibCNN model trained with seed 42 using complete-condition holdouts. Fifty stochastic forward passes are made with dropout active and batch-normalisation layers fixed in evaluation mode. Their mean and standard deviation define the descriptive band \(\hat y\pm1.96\sigma_{\rm MC}\). The neural model belongs to the fixed-setting 14/1/1 neural experiment, whose deterministic mean condition error is approximately 0.0404~\(\upmu\)m, not to the historical tuned 0.0268~\(\upmu\)m result. The construction measures dropout dispersion and does not add a separately calibrated residual-noise component. Its per-condition outcomes are retained as secondary neural evidence in Supplementary Section~\ref{supp-restored-diagnostics}.
+
+Historical computation measurements concern model calls on precomputed features and their specific saved model instances. They exclude acquisition, local-map construction, pass aggregation and communication. They are not assigned to the newly fitted primary RF. Calibrated prediction intervals could not be established for the primary RF and are therefore not reported. The scientific questions of interval reliability and end-to-end computation are discussed separately from the established point-prediction results.

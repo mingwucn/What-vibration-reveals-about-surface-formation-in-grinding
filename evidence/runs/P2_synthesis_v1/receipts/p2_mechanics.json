@@ -1,0 +1,66 @@
+{
+  "spec": {
+    "stem": "p2_mechanics",
+    "width_mm": 164.6,
+    "height_mm": 62
+  },
+  "profile": {
+    "journal": "nature",
+    "use_tex": false,
+    "render_dpi": 100.0,
+    "raster_export_dpi": 900,
+    "font_candidates": [
+      "Arial"
+    ],
+    "explicit_fallback_font": null
+  },
+  "display_sha256": "5b5a0d4c88cabaf463b03ccb61277338f1e2f0ea9e238d351ef77c9b0ed66062",
+  "evidence": {
+    "sources": {
+      "evidence/runs/P2_displays_v1/images/p2_mechanics.pdf": "ffe7f491d4d488a0feede3a255c6b1e4cebb1c22462810228a51528912dc7d3b",
+      "evidence/runs/P2_synthesis_v1/renders/two_scales.png": "87fc87ae604a8d1547eb38691593eed9547f01959658e244267cc6911e74f89a"
+    },
+    "profile": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+    "message": "Two scales of contact. All geometry is illustrative."
+  },
+  "myvis_source_sha256": {
+    "src/visualization/figure_contract.py": "c030d1e35d6a6d2303fa923f46196932cd2bb6685649435e8ae0d94ece81c36f",
+    "src/visualization/plot_engine.py": "eab80cd57ac12a38c6903f5bb347baeb111e81aa76562666ac41d575f4f2aa1d",
+    "src/abstract/figure_interface.py": "e2ff0c83c0b6515cb134aef4172aa9f78274fcafb472e58d726c2b20c62126f0",
+    "src/visualization/nature_tokens.json": "d9ef530b032a347bbc02def005fe607c8d85f073c2885d4593e936a6884670ab",
+    "references/nature_figure_guidelines.md": "d7521e9a0ff3c55267141ebc97f771155f3b6a98cf65797a06cea99c858f9ea2"
+  },
+  "validation": {
+    "compliant": true,
+    "issues": [],
+    "warnings": [],
+    "summary": "0 issues, 0 warnings",
+    "checked_text_count": 8,
+    "overlap_count": 0
+  },
+  "outputs": {
+    "pdf": {
+      "path": "extensions/p2_mechanics.pdf",
+      "sha256": "710f4ca6f68e97c41e375164fb6d290f3e47c5f662a3c4799f4d96c50840eba7",
+      "pdf_audit": {
+        "pages": 1,
+        "width_mm": 164.59999821980793,
+        "height_mm": 62.00000004238552,
+        "fonts": [
+          {
+            "name": "HIQOUK+ArialMT",
+            "type": "Type0",
+            "extension": "ttf"
+          },
+          {
+            "name": "HIQOUK+Arial-BoldMT",
+            "type": "Type0",
+            "extension": "ttf"
+          }
+        ],
+        "editable_text_spans": 8,
+        "embedded_images": 1
+      }
+    }
+  }
+}

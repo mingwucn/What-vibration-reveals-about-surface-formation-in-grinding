@@ -1,0 +1,21 @@
+study,task,requested_item,status,archive_searched,reason,affected_inference,suggested_recovery
+NC,campaign,independent run and specimen keys,absent,EVD-005 EVD-011 EVD-025 and campaign index,Row order and recording hashes lack independent stylus identifiers,Pairing and continuity,Seek keyed metrology and setup logs
+NC,campaign,setting assignments,conflicting,EVD-011 disputed.csv and EVD-025 linkage.csv,Printed rows 158–162 differ from archive groups across runs 8 and 9,Attribution and cohort sensitivity,Seek original acquisition ledger without relabelling
+NC,campaign,off-site instrument records,inaccessible,EVD-025 EXT,No external instrument or laboratory archive supplied,Chronology and physical identity,Obtain authorized holdings from custodian
+NC,campaign,raw recordings and original lab documents,restricted,EVD-025 availability and data,Recording hashes and extracts only for handoff,Independent signal and identity audit,Request controlled source access
+NC,campaign,angular and timing verification,unverified,EVD-006 EVD-025,Header order lacks external clock and either shaft index,Physical rotation and prediction-time availability,Seek synchronized triggers and measurement timestamps
+NC,forecast,individual inner predictions and fitted transformations,absent,EVD-013 EVD-018 and 85adb055/ml,Aggregate inner losses and code only for inner boundary and scaling,Independent execution trace,Seek retained fit logs and scaler snapshots
+NC,forecast,learner-specific nested selection,absent,EVD-018 manifest and benchmark.py,Shared ridge selection and fixed tree budgets,Comparative tuning claims,Seek separate learner-specific returns
+NC,forecast,pure settings or acquisition-state and matched negative controls,absent,EVD-006 EVD-012 EVD-013 EVD-018 EVD-024,Index keeps progression and older controls use different windows,Incremental acquisition effects,Seek matched forecast controls
+NC,forecast,interior versus boundary and equal-speed scores,absent,EVD-017 EVD-018 EVD-027,Per-block rpm and later-time speed deletions do not give pooled strata,Speed interpolation versus extrapolation,Seek saved stratified score tables
+NC,forecast,single-training-group refits and learning curves,absent,EVD-013 EVD-017 EVD-018 EVD-027,Cohort refits change multiple runs and scored omissions hold predictions fixed,Training influence and data sufficiency,Seek separately retained controlled refits
+NC,forecast,chronological generality,adverse,EVD-017 EVD-018 EVD-027,Core forward ridge omission gains span zero and both tree MAEs rise,Prospective transfer,Keep chronological results separate
+NC,forecast,robustness to disputed runs,adverse,EVD-027,All-cohort ridge reversal persists on common block tests,Unconditional transfer,Report both cohorts and common tests
+NC,forecast,true scoring map,unverified,EVD-026,Adjacent maps keep training and predictions fixed,Training-label robustness,Obtain original measurement keys
+NC,inspection,miss reduction,adverse,EVD-024 EVD-026,Core forward primary strategies miss all three high positions,Inspection benefit,Report sparse events and undefined delays
+NC,spectral,flat reference quote,conflicting,EVD-019 EVD-021 EVD-028,2.3334982903152497 dB versus quoted 2.334,Display precision only,Retain historical incomplete flag and 2.333 direct rounding
+NC,spectral,independent loaded transfer,absent,EVD-025 fixture_transfer.csv,No measured loaded fixture FRF,Attribution of peaks,Seek calibrated transfer records
+NC,spectral,structural advantage,adverse,EVD-019 EVD-021 EVD-028,Primary structural error exceeds both controls even for contrasts,Structural explanation,Retain scenario and omission evidence
+NC,contact,alternative per-position predictions,absent,EVD-012 held.csv EVD-023 EVD-029,Joint and controls survive but individual FE candidates have aggregate errors,Alternative trajectory claims,Seek original casewise held vectors
+NC,contact,stock history,unverified,EVD-023 EVD-025 EVD-029,Zero slopes and ties plus no retained stock measurement,Mechanistic identification,Seek process and stock records
+NC,contact,superiority on both outcomes,adverse,EVD-022 EVD-023 EVD-029,Progression beats joint on both primary MAEs in both splits,Joint physical prediction,Keep split and outcome reversals visible

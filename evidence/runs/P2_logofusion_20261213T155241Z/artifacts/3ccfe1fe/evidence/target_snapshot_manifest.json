@@ -1,0 +1,36 @@
+{
+  "source_repository": "mingwucn/VibeGrinding",
+  "source_commit": "270476cfb3823f74bae18a57ce8df583df099256",
+  "files": [
+    {
+      "local_path": "evidence/source/final_evaluation_targets.csv",
+      "source_path": "reports/evidence/tables/final_evaluation_targets.csv",
+      "source_git_blob": "58c6df7cd68024b10d82060963ec8c2e7d82a4ca",
+      "copy_kind": "complete",
+      "sha256": "bb38470120d61894a7f5b83a800e343eb6edbc3529a4fc88fc21b0e636a221d4"
+    },
+    {
+      "local_path": "evidence/source/final_evaluation_targets_manifest.json",
+      "source_path": "reports/evidence/tables/final_evaluation_targets_manifest.json",
+      "source_git_blob": "be28771cd4ec7ddeffef96dc2a99cb12f3f9fbbe",
+      "copy_kind": "complete",
+      "sha256": "a918131085ee4fbda88c4568ee0917709cc17b307f6026a9eebde2dfb9666a00"
+    },
+    {
+      "local_path": "evidence/source/rf_logo15_fixed_dbz_condition7_excerpt.csv",
+      "source_path": "reports/evidence/predictions/rf_logo15_fixed_dbz_predictions.csv",
+      "source_git_blob": "320449ec03969899da57c0dd4b7e3a93ec1e0ac4",
+      "copy_kind": "excerpt",
+      "sha256": "0abe5e979036de7288754e4b27c77a2e0678e7e93957000945be8a2d6c8e371a",
+      "source_lines_inclusive": [[1, 1], [121, 140]],
+      "scope": "Header and the 20 Condition 7 rows only; not a full prediction-file copy or full-file hash verification."
+    },
+    {
+      "local_path": "evidence/source/rf_logo15_fixed_dbz_fold_metrics.csv",
+      "source_path": "reports/evidence/metrics/rf_logo15_fixed_dbz_fold_metrics.csv",
+      "source_git_blob": "16499982f3e3cb0786be50ceacc1fd393ce841e4",
+      "copy_kind": "complete",
+      "sha256": "bcc69d35bc52c2f367fb257ce21b23b0f2d6fe66d8552842f2e39bcb258aac45"
+    }
+  ]
+}

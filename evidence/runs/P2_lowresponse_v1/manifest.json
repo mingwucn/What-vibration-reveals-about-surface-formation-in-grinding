@@ -1,0 +1,50 @@
+{
+  "schema": "autocam-sealed-publication-v1",
+  "source_revision": "a519604549a4cb48f5b7c866c68631d51a8847f9",
+  "purpose": "Measured acceleration spectra and predicted support responses at 1–3 kHz.",
+  "myvis_revision": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+  "sources": {
+    "source_revision": "a519604549a4cb48f5b7c866c68631d51a8847f9",
+    "source_run": "P2_lowfrf_20261213T081839Z",
+    "source_manifest": "008ab2848f12c6ff399955fb16d2e0f31ac168dbf54a4067902106a5f86a8b93",
+    "manifest_blob": "55a0daf339c2864382409a01c18058565f787819",
+    "sources": {
+      "spectra.csv": "a3a666eba4e86eae736b456944abfd081a661e9eb8b2550a2909655b9b2e8322",
+      "empirical_db.npz": "b194b999274356177790b58b0aefdadd7b801f6d1215211520dffcb449516838",
+      "per_block.csv": "a14102ade76e5f96b2b9bc70bd45bbe1684423ec206694ce6929f61081c5a44d",
+      "summary.csv": "24b24b00e20eeda3eb07fbbe0ad4dc76a29b69417755acb30952dc14b3249169",
+      "diagnostics.csv": "82398bcdd41e817a4d8cf06027638a8e46f8a0c1bd1a8280fe731856814130fb"
+    },
+    "myvis_revision": "17c9a7e1a0ca126a2c3f92d0eaebc3d52561a880",
+    "claim": "The prescribed support transmission increased the spectral shape error in every primary run.",
+    "population": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "sample": "Run 3, first five passes. Sum of mean XYZ powers.",
+    "aggregation": "Mean absolute error over 2,001 frequency bins, then equal runs. Lower is better.",
+    "reference": "The empirical curve averages the other training runs in dB.",
+    "units": "dB relative to arithmetic band-mean power, kHz"
+  },
+  "recipe_sha256": {
+    "images/scripts/low_response.py": "76f3f9c4f2e5775ddf1fc36dbf59e29013a3d3fc6de05bbdb5b59d8f42dcb95e",
+    "images/scripts/prediction_plates.py": "eb84f6ef498e76aed66c6efb13024eb81701941cd90ea301a6dfab3da8dc0662",
+    "images/scripts/render.py": "6621b6ce9047ed22f173c5194de05c20de4984ee60445828d3b0bd1b9d90e6a3",
+    "images/scripts/visual_specs.json": "290c69ccc459952e240028eb59f041d7f6b7014f14aae355d0f85b4660cfc6fe"
+  },
+  "files": {
+    "images/p2_low_response.pdf": "ec351b6c9f7d754add2c6a144b1f93f59a2faff2269507295d2d1e52623513fc",
+    "receipts/p2_low_response.json": "9b088b3e7376cce0f6088ce3b9bdcb255b30b8689331c53b46460211a6fb4470"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "run": "P2_pass5ml_20261213T081839Z",
+  "request_commit": "85adb05565c1d024f5ff32f522a9ae53add7626e",
+  "base_sha": "85adb05565c1d024f5ff32f522a9ae53add7626e",
+  "request": "research/handoffs/P2_ML_BENCHMARKS.md",
+  "request_sha256": "5046ebcbd3b1f7a4d669a26e5c61b34429e60d1f13ca3eb408624ad46e07fe8d",
+  "queue_sha256": "b917a32862461fc240afdb96e5b09d267947ef2df55735206349deecaea76fed",
+  "archive_commit": "45e94c8e62abc003683e086fff203e3a63588d28",
+  "inputs": {
+    "evidence/runs/P2_bridge_20261213T005500Z/observed.csv": {
+      "sha256": "f7cd35dbe4c39affa9691db146c4f7573ffd24f8e65c5594468c5af11d444295",
+      "bytes": 73046,
+      "blob": "669f48cb994d99b5f4313759a33a082fafe1d071"
+    },
+    "evidence/runs/P2_history_20261212T233438Z/clock.csv": {
+      "sha256": "de6e4d06156c81b3ff1fe1f344eed2a00d48b153eb59bcfbf903de63afdda9ed",
+      "bytes": 20235,
+      "blob": "eb3ed7e16d4e09d66ac9265cf7d7b4a38cbd2176"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/bands.csv": {
+      "sha256": "0aaed081a5699d8a290285d966d0a2f9c77523279218668dd1fb5383b5ac7dda",
+      "bytes": 144363,
+      "blob": "d7912c2067d661b45a0231d8b4cfeddae66623ca"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/nested.py": {
+      "sha256": "1e0303f74810153c155c26a3a9fc8de2644c06a7ded0f8526b05d9ac332df6a1",
+      "bytes": 3500,
+      "blob": "55a5fe99564c40eab00aa97f4e9d58c98dfd8db1"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/forest.py": {
+      "sha256": "a6124f8746198aa9bca8788ac6e551caaf8f8de9ee1678005e7cd85883b00822",
+      "bytes": 1767,
+      "blob": "a9a1d2141d383f57cc6ef5e3b2cfb765c29b6673"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/inner.csv": {
+      "sha256": "5817ccf8d2771c190a232ddc05e3074c0f47dff822e7b83e8b211ad853c317cd",
+      "bytes": 66765,
+      "blob": "32109e3ad774261534fa67e68ea937da366f0f84"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/outer.csv": {
+      "sha256": "a9b30c154cbd2ffb082b0350a0878c46b46ec6490b866937b2f949d3028cd8df",
+      "bytes": 166277,
+      "blob": "d35e8fb8eb77c8c1bb5ffd8efca6b0997b3c8fce"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/nested_held.csv": {
+      "sha256": "8bac535a5a60706521e0959277a88668cb625197ad33955f73c18f545e78c4e5",
+      "bytes": 1588713,
+      "blob": "06625db5af75b0fec2533fce28402c6767adc940"
+    },
+    "evidence/runs/P2_mssp_20261213T010500Z/nested_scores.csv": {
+      "sha256": "4eff2b5adcc53aaac14b76afefaf483d08c593e78e1b3a14dc743e82cff19e3b",
+      "bytes": 3699,
+      "blob": "8016a7ec5bacaf141bbbc665fc2ad3b36cc2dbe1"
+    }
+  },
+  "units": "Ra errors nm, squared errors nm², bands Hz, timing minutes",
+  "folds": "core excludes 7-9, all includes 16. Block and rpm hold out whole groups. Forward scores after 6 eligible runs in acquisition order. Positions 6-20. Both cohorts.",
+  "parameters": {
+    "clocks": [
+      "earlyClock",
+      "index"
+    ],
+    "ridge": 1,
+    "forest_seeds": [
+      42,
+      43,
+      44
+    ],
+    "lightgbm_seed": 42,
+    "threads_per_fit": 1,
+    "workers": 10,
+    "band_rule": "inner ridge equal-block MAE ascending numeric edges",
+    "settings": "benchmark.py"
+  },
+  "software": {
+    "python": "3.11.11",
+    "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "lightgbm": "4.6.0",
+      "cffi": "2.1.1",
+      "scipy": "1.15.2"
+    }
+  },
+  "commands": [
+    "python -B benchmark.py ROOT",
+    "python -B audit.py"
+  ],
+  "threads": "OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=MKL_NUM_THREADS=1",
+  "timing": {
+    "handml": {
+      "start_utc": "2026-12-13T08:20:38+00:00",
+      "end_utc": "2026-12-13T08:21:15.460605+00:00",
+      "approx_wall_s": 37.46
+    },
+    "auditml": {
+      "start_utc": "2026-12-13T08:22:22+00:00",
+      "end_utc": "2026-12-13T08:22:24.912400+00:00",
+      "approx_wall_s": 2.91
+    }
+  },
+  "counts": {
+    "predictions": 81000,
+    "scored_block_rows": 5400,
+    "selection_rows": 648,
+    "archive_prediction_checks": 13500
+  },
+  "status": "complete",
+  "failed_checks": [],
+  "missing_inputs": [],
+  "validation": "Input hashes verified at both commits. Numerical assertions and audit.py passed. See README.md for adverse scientific outcomes.",
+  "files": {
+    "README.md": {
+      "bytes": 4015,
+      "sha256": "075cb4e2cf2a1c6727fcb71e11c10219d53865ee14be467ca69239e9b9276961",
+      "role": "methods and interpretation"
+    },
+    "audit.py": {
+      "bytes": 1586,
+      "sha256": "2b69e6190cb68b7fba42be090ac45941135a5f7186e7abcafeb4c4552f475b98",
+      "role": "producer or validation"
+    },
+    "benchmark.py": {
+      "bytes": 6357,
+      "sha256": "05af31f9832a78f3abd5a0707825d1b3726ba2c71992549e6ab2634d773f2939",
+      "role": "producer or validation"
+    },
+    "by_block.csv": {
+      "bytes": 1007354,
+      "sha256": "cd7c59427bb53261320b19e6d2b2e887ddc48a415803cba90f51398423d8909d",
+      "role": "retained numerical results"
+    },
+    "checks.csv": {
+      "bytes": 813,
+      "sha256": "043cfa17c59b3024434ddd2c5ce35b147188d7f5ed370f6f2d83bcd9c0fa9136",
+      "role": "retained numerical results"
+    },
+    "common.py": {
+      "bytes": 2334,
+      "sha256": "41d8643327c7e558260cc5d42bffdd7604dee1cf0cafa71e2a7906b3e773f0d4",
+      "role": "producer or validation"
+    },
+    "predictions.csv": {
+      "bytes": 6900496,
+      "sha256": "e51baa03a218852eacfecffa50dd5f8d790bf2ca6db7a9034508effe4816e3f2",
+      "role": "retained numerical results"
+    },
+    "selection.csv": {
+      "bytes": 62810,
+      "sha256": "972c8ab6f7871b588b6dc819e6c704bc94e1ab6883f5dea963ab73349372dc92",
+      "role": "retained numerical results"
+    },
+    "summary.csv": {
+      "bytes": 463120,
+      "sha256": "f3482bf7fd1e4269cc394ce59de84295b37dc9f05f3f39f836b643fb3b7e68db",
+      "role": "retained numerical results"
+    }
+  }
+}

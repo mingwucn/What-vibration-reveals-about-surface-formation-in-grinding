@@ -1,0 +1,96 @@
+{
+  "run": "P2_h1trajectory_20261213T100518Z",
+  "task": "TASK-002",
+  "project": "PRJ-001",
+  "hypothesis": "H1",
+  "status": "complete",
+  "failed_checks": [],
+  "missing_inputs": [],
+  "base_sha": "0381ee0ba82a688b593ac950b13a0d9645768f68",
+  "request_commit": "0381ee0ba82a688b593ac950b13a0d9645768f68",
+  "request": "research/handoffs/P2_HYPOTHESIS_TESTS.md",
+  "request_sha256": "6cff3abd1eaea973061bef3dded79b90871d499d2f3389f25638c1f21f8f87f4",
+  "queue_sha256": "a29dd08474cb1cb3a19861299bbcaf305365c84c05874e4ca7f11494539b4975",
+  "retained_revision": "9f57d70f80237d5ae0804d27d658b56ef13b632d",
+  "inputs": {
+    "evidence/runs/P2_pass5ml_20261213T081839Z/predictions.csv": {
+      "sha256": "e51baa03a218852eacfecffa50dd5f8d790bf2ca6db7a9034508effe4816e3f2",
+      "bytes": 6900496,
+      "blob": "5e3001c707a75629677ee135f6f99e4f23fa45f7"
+    },
+    "evidence/runs/P2_pass5ml_20261213T081839Z/README.md": {
+      "sha256": "075cb4e2cf2a1c6727fcb71e11c10219d53865ee14be467ca69239e9b9276961",
+      "bytes": 4015,
+      "blob": "33ca867822688c16e40043cc60b7cbf098054254"
+    },
+    "evidence/runs/P2_state_20261212T235052Z/state_oof.csv": {
+      "sha256": "e4192a9f5892159de0868301685dab88dc5e0b77571d95622b8cbd642a6dabe1",
+      "bytes": 2486764,
+      "blob": "7381cb9dde1c322216f98c7c4796a53ef450dcb6"
+    },
+    "evidence/runs/P2_state_20261212T235052Z/README.md": {
+      "sha256": "e69ae330c4b9bae4654653e293de6a10ff6ccae0047bc60b2e9d8b1db0c2323e",
+      "bytes": 7629,
+      "blob": "294e00d4e3f15a22a2588d166460790c0f375ff3"
+    }
+  },
+  "files": {
+    "README.md": {
+      "sha256": "2c9617ec19b09c5c18ad5093846e7fa7cef32a2958b4d4a9d883addb01ab3b7c",
+      "bytes": 5364,
+      "role": "Study question, methods, controls, interpretation, limitations and reproduction"
+    },
+    "alignment.csv": {
+      "sha256": "7df493059efa3f8be45b6747b44fcb2fbe3b14e47714f7464e2ffc30430598a8",
+      "bytes": 3290,
+      "role": "Pass alignment and observed change offset checks",
+      "rows": 58
+    },
+    "forecast_blocks.csv": {
+      "sha256": "d5d38a245d9a64a290acfe0c1f8467aaabcd236dd3726f6fe2a9fb7e63be8617",
+      "bytes": 48025,
+      "role": "Original absolute forecast errors by block and learner",
+      "rows": 348
+    },
+    "forecast_scores.csv": {
+      "sha256": "122f04ce340fd25d6ffeb3a09cec3e2beb9967d2a5d416ad1a8046cfc72e07ad",
+      "bytes": 10696,
+      "role": "Absolute forecast comparisons and omission diagnostics",
+      "rows": 48
+    },
+    "h1.py": {
+      "sha256": "0d3bf5c36dfe75b4a5fe88f7e984ef749989c4477c92fcce68a5408f6562bb79",
+      "bytes": 6740,
+      "role": "Executable arithmetic and protocol checks on archived rows"
+    },
+    "h1_blocks.csv": {
+      "sha256": "8847d9b532d00402e75ee8f9de5c08d0cf72ebaf43466275e3573d27b18eecc3",
+      "bytes": 39464,
+      "role": "Centred run-level MSE by predictor and timing",
+      "rows": 638
+    },
+    "h1_scores.csv": {
+      "sha256": "e943b72ad9fc726b85084fc72b0cbe76024da103cc65215bd2a6142ac00ae8bc",
+      "bytes": 32560,
+      "role": "Paired comparisons with baselines and physical histories",
+      "rows": 148
+    },
+    "trajectories.csv": {
+      "sha256": "d575035c90b7eef0a7529ec3e261778f3e6d5e655425b85c59bb2363f639a008",
+      "bytes": 814188,
+      "role": "Matched centred measurements and predictions for plotting",
+      "rows": 9570
+    }
+  },
+  "units": "Centred roughness nm, MSE nm², raw forecast MAE nm",
+  "folds": "Original block and workpiece rpm holdouts separately. Equal scored block weights. Primary excludes 7–9, all includes 1–16. Each omission changes scoring only.",
+  "method": "Deterministic retrospective arithmetic only. No training, inference, waveform extraction, solver or acquisition. See README.md.",
+  "validation": "195 primary, 240 full positions 6–20 per split. Matched offsets, ridge MAEs, LightGBM centred gain and 638 method-block scores checked. Clean script replay reproduced every CSV byte for byte.",
+  "software": {
+    "python": "3.11.11",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "system": "Linux"
+  },
+  "command": "Copy h1.py into fresh directory, then run python -B h1.py MANUSCRIPT_ROOT"
+}

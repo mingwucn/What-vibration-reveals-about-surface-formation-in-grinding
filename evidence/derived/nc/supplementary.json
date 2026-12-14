@@ -1,0 +1,142 @@
+{
+  "source_revision": "765a7c97e148514049eeb6e811ad46766405130f",
+  "recipe": "nature_review.py:crosswalk",
+  "recipe_blob": "baf9e1146951fbca8868af34ddae28ac04b85b7c",
+  "derived_table": "SupplementaryData4.csv",
+  "inputs": {
+    "linkage.csv": {
+      "evidence_id": "EVD-025",
+      "path": "evidence/runs/P2_records_20261213T105952Z/linkage.csv",
+      "blob": "8c295c69914efe21c8ab5b1f1b0677f959c9d3a0",
+      "sha256": "5754c54f689f3b5e1e71d6f8adbc9dd9b1606ec0df9a68f0150e447614a39ca0"
+    },
+    "passes.csv": {
+      "evidence_id": "EVD-005",
+      "path": "evidence/runs/P2_mechanics_20261212T230418Z/passes.csv",
+      "blob": "e5dfaeedb80ba2e41ccc2c465ebc08946783376b",
+      "sha256": "a218abfd87fde7295ab4982d3d2debf31ec6a12446c00a596552c15658699c39"
+    },
+    "clock.csv": {
+      "evidence_id": "EVD-006",
+      "path": "evidence/runs/P2_history_20261212T233438Z/clock.csv",
+      "blob": "eb3ed7e16d4e09d66ac9265cf7d7b4a38cbd2176",
+      "sha256": "de6e4d06156c81b3ff1fe1f344eed2a00d48b153eb59bcfbf903de63afdda9ed"
+    }
+  },
+  "tables": {
+    "SupplementaryData1.csv": {
+      "evidence_id": "EVD-025",
+      "path": "evidence/runs/P2_records_20261213T105952Z/linkage.csv",
+      "blob": "8c295c69914efe21c8ab5b1f1b0677f959c9d3a0",
+      "sha256": "5754c54f689f3b5e1e71d6f8adbc9dd9b1606ec0df9a68f0150e447614a39ca0"
+    },
+    "SupplementaryData2.csv": {
+      "evidence_id": "EVD-012",
+      "path": "evidence/runs/P2_bridge_20261213T005500Z/fits.csv",
+      "blob": "7cfae25e14f4fbff5f920c28e57398ae3105e8b8",
+      "sha256": "7d7583cc4165e6ae5c7c66918bae381e29a0e890d62555c598898bfc563408cf"
+    },
+    "SupplementaryData3.csv": {
+      "evidence_id": "EVD-023",
+      "path": "evidence/runs/P2_contactsplit_20261213T105952Z/training_losses.csv",
+      "blob": "6dc482117a39af5cb365ab7289a354af4356f962",
+      "sha256": "a77d85fefb2a88cdaf065235657e492bd5b369164423773708b89f57e02dca22"
+    },
+    "SupplementaryData4.csv": {
+      "evidence_id": "EVD-030",
+      "path": "evidence/derived/nc/recording_crosswalk.csv",
+      "blob": "4190f620718815a57bbb7848337359e9d0e660dc",
+      "sha256": "26d36435fd529145cf40a944c47fd6430d9bd346633b978aecbb642f1dc8d78a"
+    },
+    "SupplementaryData5.csv": {
+      "evidence_id": "EVD-018",
+      "path": "evidence/runs/P2_pass5ml_20261213T081839Z/selection.csv",
+      "blob": "6a83fde8f8812289d70d33086ddf934b781eb44c",
+      "sha256": "972c8ab6f7871b588b6dc819e6c704bc94e1ab6883f5dea963ab73349372dc92"
+    },
+    "SupplementaryData6.csv": {
+      "evidence_id": "EVD-018",
+      "path": "evidence/runs/P2_pass5ml_20261213T081839Z/by_block.csv",
+      "blob": "54cfd115cddf2ae3e7195926da7594f5521bdf36",
+      "sha256": "cd7c59427bb53261320b19e6d2b2e887ddc48a415803cba90f51398423d8909d"
+    },
+    "SupplementaryData7.csv": {
+      "evidence_id": "EVD-018",
+      "path": "evidence/runs/P2_pass5ml_20261213T081839Z/summary.csv",
+      "blob": "0b73b16704f6c38b612e478d9ea81f3699f86275",
+      "sha256": "f3482bf7fd1e4269cc394ce59de84295b37dc9f05f3f39f836b643fb3b7e68db"
+    },
+    "SupplementaryData8.csv": {
+      "evidence_id": "EVD-026",
+      "path": "evidence/runs/P2_alignment_20261213T145226Z/alignment_bounds.csv",
+      "blob": "9b4b14bae2ba340725120441bb886138be8290d1",
+      "sha256": "b46208b2bc30d4493f61418916a347f48aafa56cb40ea61c689e866290d39ec7"
+    },
+    "SupplementaryData9.csv": {
+      "evidence_id": "EVD-027",
+      "path": "evidence/runs/P2_generalization_20261213T145226Z/cohort_decomposition.csv",
+      "blob": "f69ca71345b537d37466dc5ab07d7ae5731a56fc",
+      "sha256": "41e9c108f87539296234a65897df87787cd64a0dfeb87774f4136cc2bf96908d"
+    },
+    "SupplementaryData10.csv": {
+      "evidence_id": "EVD-027",
+      "path": "evidence/runs/P2_generalization_20261213T145226Z/common_run_comparison.csv",
+      "blob": "7c25883b1a1a168418052756ea1bb9c333818ec6",
+      "sha256": "28d165a1e8c98ab5990b0067ce4756cc9c4802dbe179d7687e7206a2e7627ef5"
+    },
+    "SupplementaryData11.csv": {
+      "evidence_id": "EVD-028",
+      "path": "evidence/runs/P2_structuralpattern_20261213T145226Z/spectral_alignment.csv",
+      "blob": "22634b679a7f8eef924eacbea0eb9507ffe72607",
+      "sha256": "b713d80a265cec4c6b98e8dc54a40530b1596a75509c3f358ae401ca1faba8f2"
+    },
+    "SupplementaryData12.csv": {
+      "evidence_id": "EVD-029",
+      "path": "evidence/runs/P2_contactpattern_20261213T145226Z/physical_alignment.csv",
+      "blob": "b1ae6455f05de53eac34564c90d116c82b878227",
+      "sha256": "44dd2544de20a2464463c89e7f4f204d24c96b349afb7c3a58e27dc30584afe5"
+    },
+    "SupplementaryData13.csv": {
+      "evidence_id": "EVD-024",
+      "path": "evidence/runs/P2_inspection_20261213T105952Z/inspection_runs.csv",
+      "blob": "a979928e940c8d615a689678d41a748595f30d89",
+      "sha256": "2f22eb477af7ea7ffbce700b053b50389f72e9592e002ef348879deb64a4c269"
+    },
+    "SupplementaryData14.csv": {
+      "evidence_id": "EVD-015",
+      "path": "evidence/neutral/polar.csv",
+      "blob": "9f5fec31e63d9e2f88c119edb3cdafe5aebc1ea2",
+      "sha256": "510e6a40c4301d469876e120aeb17bdc0a4fa38c578c6a691532093947342538"
+    },
+    "SupplementaryData15.csv": {
+      "evidence_id": "EVD-015",
+      "path": "evidence/neutral/angular_controls.csv",
+      "blob": "a0997e5497b5386283c5d5c625c3acf026a32b8a",
+      "sha256": "53ab5605f08544372e4a8baded9e5dd5f35a1a36e68bfb79c0e352b88a6bc9cf"
+    },
+    "SupplementaryData16.csv": {
+      "evidence_id": "EVD-032",
+      "path": "evidence/runs/P2_progression_20261214T014026Z/run_scores.csv",
+      "blob": "05ad929054084f7995853db64647fb1e38bf5dbc",
+      "sha256": "3bab10325886c2b2736d4d0cf212301de713e39498341bd26ddc35e5363bf0e7"
+    },
+    "SupplementaryData17.csv": {
+      "evidence_id": "EVD-032",
+      "path": "evidence/runs/P2_progression_20261214T014026Z/summary.csv",
+      "blob": "b8c668e8e955b14e155d5515db284c2b156a1da5",
+      "sha256": "499b3e324daa2f225a0b13e88a540233f0d01a5181d24cc0edda9e657b634956"
+    },
+    "SupplementaryData18.csv": {
+      "evidence_id": "EVD-033",
+      "path": "evidence/runs/P2_offset_20261214T014026Z/components.csv",
+      "blob": "8af320e957b954efcc33f46f95cdafb7997af60d",
+      "sha256": "7c43e77cbe044d4b84cbcc52095e44708bf90ca3ecc2a7034978f84091e3252c"
+    },
+    "SupplementaryData19.csv": {
+      "evidence_id": "EVD-033",
+      "path": "evidence/runs/P2_offset_20261214T014026Z/summary.csv",
+      "blob": "8b55e338d11eaf3f8fb0445345d3b3c900758f11",
+      "sha256": "1a33633ac474d15f0836fdb3bb2e7b8ab030d07298f87d43675015ad4a7738a4"
+    }
+  }
+}

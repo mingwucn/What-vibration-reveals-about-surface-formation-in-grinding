@@ -1,0 +1,42 @@
+{
+  "source_repository": "mingwucn/VibeGrinding",
+  "source_commit": "270476cfb3823f74bae18a57ce8df583df099256",
+  "role": "restored archived context, not new primary LOGO15 experiments",
+  "files": [
+    {
+      "file": "fixed_input_representation_comparison.csv",
+      "source_path": "reports/evidence/tables/fixed_input_representation_comparison.csv",
+      "git_blob": "ccb05471dc6f7a54c8043b1b7b56546375d90ac4",
+      "sha256": "46aa030f46f65aaaf4d35ade63ce0ddd84c345f630ef64fd0c6aea175a4959af",
+      "bytes": 2009
+    },
+    {
+      "file": "condition7_condition10_band_contrast.csv",
+      "source_path": "reports/evidence/tables/condition7_condition10_band_contrast.csv",
+      "git_blob": "cbf942af1f3070142f6531e34594adb05aa5dc7e",
+      "sha256": "ec23d8427a44a1cda74b274563121c2f8f105457cd862e4893f5a6e31617588f",
+      "bytes": 1140
+    },
+    {
+      "file": "deep_validation_rotation_sensitivity.csv",
+      "source_path": "reports/evidence/tables/deep_validation_rotation_sensitivity.csv",
+      "git_blob": "3b715031d4777995421bf4a5379a7281ec4f27f9",
+      "sha256": "dec3d9d71ee8d9af7e688d52d057516c4694e59e73a53b87a40b63fdb660c7f1",
+      "bytes": 391
+    },
+    {
+      "file": "pass_position_sensitivity.csv",
+      "source_path": "reports/evidence/tables/pass_position_sensitivity.csv",
+      "git_blob": "fa864af9793d0d7f45ce19f5f43ef548db9cf333",
+      "sha256": "f15142dbc1d2ff9f78f1e900127407b83309c90309e50b5793bf813c5bae78fc",
+      "bytes": 222
+    },
+    {
+      "file": "edge_latency_benchmark.csv",
+      "source_path": "reports/evidence/tables/edge_latency_benchmark.csv",
+      "git_blob": "dcdff6d762d5e16bae1fc300e05f16cc413ccd8f",
+      "sha256": "a8d250c61842ced044a56672ae3049b908bdd99b44e846cc1ceb23758a9f4042",
+      "bytes": 2253
+    }
+  ]
+}

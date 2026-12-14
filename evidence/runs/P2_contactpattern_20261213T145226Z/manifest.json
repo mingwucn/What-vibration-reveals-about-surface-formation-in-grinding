@@ -1,0 +1,145 @@
+{
+  "archive_commit": "fa9a5114b3b6845fa5ee85f8094492a2d88d5003",
+  "base_sha": "20239c3b414fc46dbf486774276b7beacfee8dc0",
+  "failed_checks": [],
+  "files": {
+    "README.md": {
+      "bytes": 4043,
+      "role": "Protocol, verification, limitations and scientific findings",
+      "sha256": "5234b0cc69c7e902c2165312183e69122f08fc7b4f22ab2e28add7d915799ff9"
+    },
+    "calibration_strata.csv": {
+      "bytes": 20925,
+      "role": "Derived results for calibration strata",
+      "sha256": "eccd4dcfcac781917ffe255dbcc9c00743855909d8c2357839975c30bee2e146"
+    },
+    "contact.py": {
+      "bytes": 7490,
+      "role": "Deterministic scoring of archived inputs",
+      "sha256": "7afd0c2f6f7cf89c87b1920179fd22d9a5d91b1dd3a6704cc154756cd8a910fd"
+    },
+    "identity_checks.csv": {
+      "bytes": 73303,
+      "role": "Derived results for identity checks",
+      "sha256": "92e8e7c112762f6b807af3c7a030fe9a2984ecd500b336ba597fe7b1efaa1225"
+    },
+    "joint_outcomes.csv": {
+      "bytes": 93454,
+      "role": "Derived results for joint outcomes",
+      "sha256": "9996576a6f5b56a55a6c89f74158bf4fba03d040f2ad78a3703d51c53248981b"
+    },
+    "physical_alignment.csv": {
+      "bytes": 5951,
+      "role": "Derived results for physical alignment",
+      "sha256": "44dd2544de20a2464463c89e7f4f204d24c96b349afb7c3a58e27dc30584afe5"
+    },
+    "physical_contrasts.csv": {
+      "bytes": 363477,
+      "role": "Derived results for physical contrasts",
+      "sha256": "4c0cbb16446887f5d6aa29b34cccf6c44cd6dc2ccfcdb76529a2df15c1bb57fc"
+    },
+    "physical_trajectory_components.csv": {
+      "bytes": 127763,
+      "role": "Derived results for physical trajectory components",
+      "sha256": "4e50af0e55669ccac98f9921f8f5bf9d38acfa554e3c08afb7cbbb5f9fdb11eb"
+    }
+  },
+  "inputs": {
+    "evidence/runs/P2_bridge_20261213T005500Z/README.md": {
+      "blob": "904168d696e29aa1fd565964b889e38f1e1507dd",
+      "bytes": 4416,
+      "sha256": "a153ac2857d0321ef74ea0290a72030f6aaa2b72b3709e3eee9b412e8a611ef7"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/fits.csv": {
+      "blob": "7cfae25e14f4fbff5f920c28e57398ae3105e8b8",
+      "bytes": 399296,
+      "sha256": "7d7583cc4165e6ae5c7c66918bae381e29a0e890d62555c598898bfc563408cf"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/held.csv": {
+      "blob": "cfedf4eb76af9785cb9322a3cb70212a6399352f",
+      "bytes": 1970320,
+      "sha256": "4fc46138ac20fc5b91e237a4b59ae585cf0e9d29a8f9a80d75b95bd29b801a9a"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/manifest.json": {
+      "blob": "2ff8c5946bb8e134d617662c8852d0a92452177b",
+      "bytes": 3030,
+      "sha256": "f9aee0c1ad68494739fab3e8e4471a2cae2a3e85202eb18b6c7e09f3f0b1e660"
+    },
+    "evidence/runs/P2_bridge_20261213T005500Z/observed.csv": {
+      "blob": "669f48cb994d99b5f4313759a33a082fafe1d071",
+      "bytes": 73046,
+      "sha256": "f7cd35dbe4c39affa9691db146c4f7573ffd24f8e65c5594468c5af11d444295"
+    },
+    "evidence/runs/P2_contactsplit_20261213T105952Z/README.md": {
+      "blob": "699c5bbb047464d5ae966701f2429f0f9e07fdef",
+      "bytes": 4020,
+      "sha256": "996099beaf6ff90bc2a4dc913be0d6a9506cbc0ffe16bb5b044b841e911f8bce"
+    },
+    "evidence/runs/P2_contactsplit_20261213T105952Z/choices.csv": {
+      "blob": "9ee9d1c40b998ca93074b7dde87d4baf478bbe03",
+      "bytes": 15731,
+      "sha256": "9ea5827a4b5e333ff6d67e9e152330589752e942f57b54db6caab1fdf61b48d3"
+    },
+    "evidence/runs/P2_contactsplit_20261213T105952Z/manifest.json": {
+      "blob": "a49b5d35a786b9663bb32b3d10d93166e4b49bc3",
+      "bytes": 4436,
+      "sha256": "67b7ef593e3c422763d178d7a39b43da01bdd0bbd658f9f62f7908cd09831236"
+    },
+    "evidence/runs/P2_contactsplit_20261213T105952Z/training_losses.csv": {
+      "blob": "6dc482117a39af5cb365ab7289a354af4356f962",
+      "bytes": 30553,
+      "sha256": "a77d85fefb2a88cdaf065235657e492bd5b369164423773708b89f57e02dca22"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/README.md": {
+      "blob": "9d236a5df9b71f57728b2fcbadb781821d0f588b",
+      "bytes": 5854,
+      "sha256": "184ad1a82f2fcbbe0d28bd0831431ea01999d5010c858b946055253310056fc7"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/h3_scores.csv": {
+      "blob": "e6a9537b0be222b9381317a2823f83aa731869dc",
+      "bytes": 16605,
+      "sha256": "c91e65227f5afda142c1be3f58e7f40acbe8de240922d4e0d8039425a07f248b"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/joint.py": {
+      "blob": "6f1e9a10f197d26bfd75cf1fa6e7f05cbca058e0",
+      "bytes": 6535,
+      "sha256": "36ec99f041f5251f89c8fb2c8d1fd58ff8ee5c28d9d081ba2f19fde8a9136397"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/joint_components.csv": {
+      "blob": "eb431b0d89526ce56a547f7b8428cd75e31dfc3f",
+      "bytes": 106870,
+      "sha256": "c414cb41faf671f643a777c414ec2f7cbc3494ec1aa88f7f9bd186b77150e11b"
+    },
+    "evidence/runs/P2_h3joint_20261213T100518Z/manifest.json": {
+      "blob": "a34d01ed47007d41a843f1098a963d09c526010e",
+      "bytes": 3794,
+      "sha256": "33c434ce5d6690d6c9edf02852b177726fda2689c1ae6a31d6a2ac76c49ab1ab"
+    },
+    "research/handoffs/TASK_004_CONTACT.md": {
+      "blob": "ba38d1be66b4f91404583ddad826d1060a23da18",
+      "bytes": 2394,
+      "sha256": "46d315175b7a3e9de1c9a4f87bc8dde07d4e2470c277c56cf97e283dffc6afad"
+    },
+    "research/handoffs/TASK_004_INPUTS.json": {
+      "blob": "a17b0769680ac72f07dae80edbe20b4c38b15837",
+      "bytes": 17905,
+      "sha256": "e4318ee92d16710d4a80d4925ca7af9076eac72bd30a6971c9e0f2fe07ba049f"
+    }
+  },
+  "job": "contact",
+  "missing_inputs": [],
+  "queue_sha256": "94e598e04b2905cd83adff8ce2b4af1908ae8dfeb3588c297ac013f947503dff",
+  "replay": "Copy contact.py to an empty directory and run python3 -Bu contact.py ROOT there. ROOT is the dispatch checkout.",
+  "request": "research/handoffs/TASK_004.md",
+  "request_commit": "20239c3b414fc46dbf486774276b7beacfee8dc0",
+  "request_sha256": "c94eac796163d060127b507ac6bda8b74633804cd56250401ff42e997a25e85f",
+  "run": "P2_contactpattern_20261213T145226Z",
+  "software": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "python": "3.11.11"
+  },
+  "status": "complete",
+  "task": "TASK-004",
+  "verification": "All CSVs reproduced byte-for-byte. See README.md for checks, adverse findings and claim limits."
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "local audit extracts",
+  "task": "TASK-004",
+  "dispatch": "20239c3b414fc46dbf486774276b7beacfee8dc0",
+  "server_return": "ea1d18c50b32a86da9c6547fa9a09922fc590908",
+  "audit_of": "EVD-019 and EVD-028",
+  "scope": "C_reference.csv selects the reference scenario, core cohort and block holdout. Each of the 13 rows matches the original scores.csv and spectral_components.csv. Units are dB, dB squared and dimensionless cosine. The 94 source_index.csv entries match their stated Git revisions, paths, byte counts, blob IDs and SHA-256 values. The original Job C discrepancy remains recorded.",
+  "files": {
+    "C_reference.csv": {
+      "rows": 13,
+      "sha256": "71c2a1cd5112467020eb12006f1c9d88f10d8b9dad4539b9aec6d3472040e2c0",
+      "blob": "d2201b646a3b8edda01d7500243e505491b5679d"
+    },
+    "source_index.csv": {
+      "rows": 94,
+      "sha256": "5c4d47871b0299a568cb13c13e80e89cf67c8e5a248b1509226793ac03e6db03",
+      "blob": "54a839fc96b3c5bf27915ef035f347512c52b0de"
+    }
+  }
+}

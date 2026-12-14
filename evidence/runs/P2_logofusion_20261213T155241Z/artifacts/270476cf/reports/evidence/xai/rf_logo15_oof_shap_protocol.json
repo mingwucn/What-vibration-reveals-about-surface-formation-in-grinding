@@ -1,0 +1,13 @@
+{
+  "experiment_id": "rf-logo15-oof-shap-v1",
+  "parent_experiment_id": "rf-logo15-fixed-dbz-v1",
+  "evidence_class": "PRIMARY",
+  "evidence_version": "review-v4",
+  "git_commit": "a40f185354d1f7e87ca4026a461d8b1db1d1b9c1",
+  "method": "TreeSHAP (tree_path_dependent, approximate=True)",
+  "aggregation": "Out-of-fold leave-one-condition-out (15 training conditions per fold)",
+  "n_outer_folds": 16,
+  "n_training_conditions": 15,
+  "n_samples": 319,
+  "role": "primary explainability"
+}

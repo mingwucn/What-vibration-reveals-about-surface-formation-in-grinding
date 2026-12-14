@@ -1,0 +1,2 @@
+model,config,mean_mae,std_mae,n_folds
+RandomForestModel,ae_mel+vib_mel,0.009418489786728355,0.0,1

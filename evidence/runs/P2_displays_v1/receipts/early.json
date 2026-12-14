@@ -1,0 +1,71 @@
+{
+  "spec": {
+    "stem": "p2_early",
+    "width_mm": 164.6,
+    "height_mm": 81
+  },
+  "profile": {
+    "journal": "nature",
+    "use_tex": false,
+    "render_dpi": 100.0,
+    "raster_export_dpi": 900,
+    "font_candidates": [
+      "Arial"
+    ],
+    "explicit_fallback_font": null
+  },
+  "display_sha256": "b9e3c731d181a1a61f1eb162b5fde48975bda25f37437219dd6ef54eb472bf65",
+  "evidence": {
+    "height_mm": 81,
+    "inputs": [
+      "block_errors",
+      "error_components"
+    ],
+    "goal": "Distinguish the block mean from pass deviations",
+    "encoding": "Paired held-block MAE in nm and equal-block MSE components in nm². Lower is better. Display in archive order with no intervals.",
+    "files": {
+      "evidence/neutral/block_errors.csv": "2b3728a9745db76b73fc65733fe4582decb0e0d8155d01eac5f472705cd2a0ca",
+      "evidence/neutral/error_components.csv": "adb0a8a8d6a79bd73619dd0d0cb2f8bb68aa12d65ab0f84a60aa2e711b642707"
+    }
+  },
+  "myvis_source_sha256": {
+    "src/visualization/figure_contract.py": "c030d1e35d6a6d2303fa923f46196932cd2bb6685649435e8ae0d94ece81c36f",
+    "src/visualization/plot_engine.py": "eab80cd57ac12a38c6903f5bb347baeb111e81aa76562666ac41d575f4f2aa1d",
+    "src/abstract/figure_interface.py": "e2ff0c83c0b6515cb134aef4172aa9f78274fcafb472e58d726c2b20c62126f0",
+    "src/visualization/nature_tokens.json": "d9ef530b032a347bbc02def005fe607c8d85f073c2885d4593e936a6884670ab",
+    "references/nature_figure_guidelines.md": "d7521e9a0ff3c55267141ebc97f771155f3b6a98cf65797a06cea99c858f9ea2"
+  },
+  "validation": {
+    "compliant": true,
+    "issues": [],
+    "warnings": [],
+    "summary": "0 issues, 0 warnings",
+    "checked_text_count": 37,
+    "overlap_count": 0
+  },
+  "outputs": {
+    "pdf": {
+      "path": "images/p2_early.pdf",
+      "sha256": "3d87ec76ab83ac4cd9eff0929178f4a071f39db94cedc4e6ebf6a662310b544a",
+      "pdf_audit": {
+        "pages": 1,
+        "width_mm": 164.59999821980793,
+        "height_mm": 80.99999771118163,
+        "fonts": [
+          {
+            "name": "HIQOUK+ArialMT",
+            "type": "Type0",
+            "extension": "ttf"
+          },
+          {
+            "name": "HIQOUK+Arial-BoldMT",
+            "type": "Type0",
+            "extension": "ttf"
+          }
+        ],
+        "editable_text_spans": 37,
+        "embedded_images": 0
+      }
+    }
+  }
+}

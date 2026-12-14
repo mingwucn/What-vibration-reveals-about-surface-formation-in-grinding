@@ -1,0 +1,248 @@
+{
+  "id": "P2_state_20261212T235052Z",
+  "utc": "2026-12-13T00:05:38.031106+00:00",
+  "server": "68e1a25a0396e04510e72b9acc5cceb089d62088",
+  "manuscript": "b96947d86eafab16ea5070651b4ad863750aa6eb",
+  "protocol": "P2 S1-S4, mechanism_spec.json and multiscale.md",
+  "lineage": "EVD-005 and EVD-006. 320 passes and 319 labels. Derived inputs.csv and new scenario simulations. Mesh CSV normalized to LF.",
+  "limitations": "Uncalibrated fixture, stock and thermal parameters. See README.md.",
+  "environment": {
+    "python": "3.11.11",
+    "packages": {
+      "numpy": "2.1.3",
+      "scipy": "1.15.2",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.0",
+      "numba": "0.61.0",
+      "pymupdf": "1.28.0"
+    },
+    "solver": "see README.md"
+  },
+  "dependencies": {
+    "evidence/runs/P2_20261212T222439Z-68e1a25/manifest.json": {
+      "bytes": 29852,
+      "sha256": "9ff68769909cb1cb4fe83ff5a126c567e919d2a34a47e314bf9bae458d5003ad"
+    },
+    "evidence/runs/P2_full_20261212T223803Z_r2/manifest.json": {
+      "bytes": 4592,
+      "sha256": "fb7fdd864ea9a53eddd3d7a24b738e30e21549524e056e55b3514fda2860811a"
+    },
+    "evidence/runs/P2_axes_20261212T225832Z/manifest.json": {
+      "bytes": 1010,
+      "sha256": "732f86143a88c215245328739ff2f4b8f0b145df146e978e4e31cb76f4bfde18"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/manifest.json": {
+      "bytes": 3942,
+      "sha256": "32dc5fbed17ca3935b9a4990cf33949362adc57dd2c39264e320fda1d752e952"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/block_medians.csv": {
+      "bytes": 7210,
+      "sha256": "18b355fbd86289dfaac45e5395e75e39621b8d568a8072411f94d80593334ece"
+    },
+    "evidence/runs/P2_mechanics_20261212T230418Z/passes.csv": {
+      "bytes": 161700,
+      "sha256": "a218abfd87fde7295ab4982d3d2debf31ec6a12446c00a596552c15658699c39"
+    },
+    "evidence/runs/P2_history_20261212T233438Z/manifest.json": {
+      "bytes": 3122,
+      "sha256": "9f23d05344cc98a3c257d428b61fd5e1d50dec4816641ab12d03ea5d46474453"
+    },
+    "evidence/runs/P2_history_20261212T233438Z/clock.csv": {
+      "bytes": 20235,
+      "sha256": "de6e4d06156c81b3ff1fe1f344eed2a00d48b153eb59bcfbf903de63afdda9ed"
+    },
+    "evidence/runs/P2_history_20261212T233438Z/dose_blocks.csv": {
+      "bytes": 13052,
+      "sha256": "25e84d0173154e617d1e40762d1b6ad0ce2ca0ad168c90097b684ed1a310d5d3"
+    },
+    "evidence/runs/P2_history_20261212T233438Z/sequence.csv": {
+      "bytes": 44427,
+      "sha256": "ab2294fe708ae0fe9ed3278b88b44a39707b517931731c37421fda143477d96f"
+    }
+  },
+  "validation": "Parent hashes, chronology, mesh refinement, nonlinear equilibrium, thermal checks and held prediction comparisons. Results in README.md.",
+  "proposals": {
+    "fig:p2-ring-compliance": "simulation.pdf page 1",
+    "fig:p2-surface-memory": "simulation.pdf page 2"
+  },
+  "existing_changes": [],
+  "status": "lead only",
+  "files": {
+    "mechanism_spec.json": {
+      "bytes": 2833,
+      "sha256": "7c4c835bb03cdd0c0609f059f2943ca86e5f5f9a389ef30db4c8e25561b15efa",
+      "role": "pins or model specification"
+    },
+    "inputs.py": {
+      "bytes": 995,
+      "sha256": "9fd1509dd05766831f6052671ad195272f293cede5d9870187df8b70409a3fbc",
+      "role": "producer, verification or renderer"
+    },
+    "inputs.csv": {
+      "bytes": 13808,
+      "sha256": "81f6b1a73d6aa3d158b03df3973a1a5121ec0b496247147bc7aa98236b60b16b",
+      "role": "numerical table"
+    },
+    "multiscale.md": {
+      "bytes": 4623,
+      "sha256": "7499343377b31c5784d8e8d6f2a31eaf2842691e6c0b3a910e7d2336c7f99616",
+      "role": "protocol or interpretation"
+    },
+    "states.py": {
+      "bytes": 3651,
+      "sha256": "b559c6163d85b971193a8dabf152a295528f9924adccfaef1eb006642dfd8df5",
+      "role": "producer, verification or renderer"
+    },
+    "heat_checks.csv": {
+      "bytes": 1969,
+      "sha256": "d5b818ba7efc63a0286269427d582ad34aacd21190d894785e38973f9a95bc3c",
+      "role": "numerical table"
+    },
+    "states.csv": {
+      "bytes": 1910889,
+      "sha256": "562b7944a107f029da97cfbe67926c4f9a29198dce357738e36609175275b3a7",
+      "role": "numerical table"
+    },
+    "state_oof.csv": {
+      "bytes": 2486764,
+      "sha256": "e4192a9f5892159de0868301685dab88dc5e0b77571d95622b8cbd642a6dabe1",
+      "role": "numerical table"
+    },
+    "tuning.csv": {
+      "bytes": 125449,
+      "sha256": "750d58dd9334897fafb923ddcc051169790debd68ed0f1fbeef0706ecbca308f",
+      "role": "numerical table"
+    },
+    "state_errors.csv": {
+      "bytes": 28067,
+      "sha256": "3bb2d307db519cc057011a68dae18bd0f6562e0c6b17962c09fe212d5183a0f1",
+      "role": "numerical table"
+    },
+    "ports.py": {
+      "bytes": 3823,
+      "sha256": "7ce386be7afd90e593a5adfd9986c633b7d2d58ee4b731df4bc4af1c56b9c464",
+      "role": "producer, verification or renderer"
+    },
+    "mesh_verified.csv": {
+      "bytes": 434,
+      "sha256": "1ab2b83957ddb0798002a26eda5a18899c2fb5aa23129381964c1d8ac2e69236",
+      "role": "numerical table"
+    },
+    "ports.npz": {
+      "bytes": 4462,
+      "sha256": "b8e6f96c7570b5137757425ed5f8954deab369a501bade4ea9009f6bab8c96c9",
+      "role": "array collection"
+    },
+    "contact.py": {
+      "bytes": 2607,
+      "sha256": "6c4b0da4838d9bf9bb0a7df9d233c926598f6398d3214912e499c96dfc70be69",
+      "role": "producer, verification or renderer"
+    },
+    "forces.csv": {
+      "bytes": 35232,
+      "sha256": "673e3e21db309a1e29645edec5163f289d4cba823f6625cb2d44162dac2cccac",
+      "role": "numerical table"
+    },
+    "loads.npz": {
+      "bytes": 655688,
+      "sha256": "dc6257d527f89c97f84c70b69f59c5fcb717345851aa76a7b2a7a4e1c9f4cc4a",
+      "role": "array collection"
+    },
+    "grains.py": {
+      "bytes": 3717,
+      "sha256": "a9c67e42b2e8928a13e82aec40ba9fba3731da6655e19ed2722ae5dcdf8ced2c",
+      "role": "producer, verification or renderer"
+    },
+    "sections.npy": {
+      "bytes": 144128,
+      "sha256": "b838d215566294956228308a1cc768927533aa3ffd7825fdf5e197f0594a62da",
+      "role": "numerical array"
+    },
+    "micro.csv": {
+      "bytes": 575630,
+      "sha256": "719ebf3a3aab3dd2c2ba1ce765644733a78cce5c52da48934d6453bad0e6b07a",
+      "role": "numerical table"
+    },
+    "partial.py": {
+      "bytes": 2860,
+      "sha256": "8bed18af33c85c418f0260d918df7c502a07ef06c088a02ab38a9fad9650b9db",
+      "role": "producer, verification or renderer"
+    },
+    "partial.csv": {
+      "bytes": 509097,
+      "sha256": "811695caba75a9c152ff23215499f12bde010f251f77cf2c5081f4964bbc9d1f",
+      "role": "numerical table"
+    },
+    "evaluate.py": {
+      "bytes": 3113,
+      "sha256": "8ffdd09b94399218c3a645f796d0ff97d244d666df62d3245257572d19d9b609",
+      "role": "producer, verification or renderer"
+    },
+    "deletions.csv": {
+      "bytes": 5409,
+      "sha256": "5392f3d8bc8e72cb9341cc758cb1a2f839a84d06848a5199ac474bee60b2a2c5",
+      "role": "numerical table"
+    },
+    "micro_oof.csv": {
+      "bytes": 3076502,
+      "sha256": "abb3bf9a6520be7170e5a364c56ec7ddd57814823b41d179abd6e7df8bcdde0e",
+      "role": "numerical table"
+    },
+    "micro_scores.csv": {
+      "bytes": 5568,
+      "sha256": "eece3db39b72ef354094e5707cfa42d9c708bc0a25fedcd0c0cc77d184593229",
+      "role": "numerical table"
+    },
+    "orders.csv": {
+      "bytes": 805,
+      "sha256": "3911bbec0b5a7d4b11d6bd2006f4165da6facffe35481a60abba48ee6f5be131",
+      "role": "numerical table"
+    },
+    "summary.py": {
+      "bytes": 1826,
+      "sha256": "229b577b99070e6c1f4f4e45335770b979865936a76306ce10cc990582bfbe9b",
+      "role": "producer, verification or renderer"
+    },
+    "state_summary.csv": {
+      "bytes": 1972,
+      "sha256": "e8d742f2fd8dec99f358252445c59c1decbfb8b2c8a50709246f042d815532f2",
+      "role": "numerical table"
+    },
+    "profile_summary.csv": {
+      "bytes": 1229,
+      "sha256": "b5281eaad65ca5edba71b87e433dc5ad4564a1ec7b168c6dbe64272ab3745491",
+      "role": "numerical table"
+    },
+    "field.npz": {
+      "bytes": 301524,
+      "sha256": "71a81908b28217c83d292f6d28209a48cfb35010afe5ce1742713453fea200cb",
+      "role": "array collection"
+    },
+    "render.py": {
+      "bytes": 4789,
+      "sha256": "496f4d97413d461e5255f3810ff117e9eec4405acbfb4c2e2deba8ba484e490d",
+      "role": "producer, verification or renderer"
+    },
+    "simulation.pdf": {
+      "bytes": 62147,
+      "sha256": "db9a2aa69e803d95cb4fa809367d6a8466179580e3dfd2fcb116a23b8eccfe91",
+      "role": "candidate plot"
+    },
+    "literature.md": {
+      "bytes": 2966,
+      "sha256": "b4f621d37183e565b26e328bdd6f291adbd80714a6d85783cbea2bc13f2a1423",
+      "role": "protocol or interpretation"
+    },
+    "README.md": {
+      "bytes": 7629,
+      "sha256": "e69ae330c4b9bae4654653e293de6a10ff6ccae0047bc60b2e9d8b1db0c2323e",
+      "role": "protocol or interpretation"
+    }
+  },
+  "source_documents": {
+    "data/西安交通大学硕士学位论文-最终版-陈勃昊-5.24.pdf": {
+      "bytes": 87078055,
+      "sha256": "4da32a80eafe0dcc479347059342be8586f342f80fe07e45ec106329f525cabc"
+    }
+  }
+}

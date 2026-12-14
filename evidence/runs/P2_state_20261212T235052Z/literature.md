@@ -1,0 +1,14 @@
+# Method selection · targeted journal search
+
+The following journal records were checked via the publisher's indexed abstracts, metadata and highlights. These are method leads, not a systematic review or evidence for the archived machine. Journal selection prioritizes established machining and mechanics venues. No current impact-factor ranking was used.
+
+- Krajnik, Wegener, Bergs and Shih, [Advances in modeling of fixed-abrasive processes](https://doi.org/10.1016/j.cirp.2024.05.001), CIRP Annals 73 (2024), 589–614. Organizes geometric, kinematic and thermomechanical modeling. Motivates separate observable checks.
+- [Simulation of precision grinding process, part 1: generation of the grinding wheel surface](https://doi.org/10.1016/j.ijmachtools.2005.01.005), International Journal of Machine Tools and Manufacture 45 (2005), 1321–1328. Wheel topography as a stochastic field. Our Poisson sites are an uncalibrated simplification.
+- [Analytical and experimental investigations on the mechanisms of surface generation in micro grinding](https://doi.org/10.1016/j.ijmachtools.2019.103489), International Journal of Machine Tools and Manufacture 149 (2020), 103489. Supports treating surface generation as a mechanism requiring direct comparison. Different process scale.
+- Kumar, Chakladar and Paul, [Modelling and experimental validation of the multi-grit grinding process](https://doi.org/10.1016/j.ijmecsci.2025.110900), International Journal of Mechanical Sciences (2025), 110900. Benchmark for friction and material flow. This pilot does not simulate plastic chip formation.
+- Kumar, Chakladar and Paul, [Multi-scale kinematic simulation of the grinding process with experimental validation](https://doi.org/10.1016/j.jmatprotec.2026.119488), Journal of Materials Processing Technology (2026), 119488. Benchmark for wheel topography and thermomechanical validation on aerospace alloys. No alloy parameters transferred to GCr15 steel.
+- Zhou, Gartner and Howes, [On the Relationship between Setup Parameters and Lobing Behavior in Centerless Grinding](https://doi.org/10.1016/S0007-8506(07)63076-5), CIRP Annals 45 (1996), 341–346. Setup sensitivity motivates checking the supports. This experiment's fixture differs from conventional centerless grinding.
+
+Additional geometry context: [Design and Manufacture of a Flexible Adaptive Fixture for Precision Grinding of Thin-Walled Bearing Rings](https://www.mdpi.com/2504-4494/9/5/139), section 2.2 and Appendix A. Similar support concept. Actual geometry assumptions in this pilot come from the local thesis drawing. The fixture identity and support preload are unverified.
+
+[NGSolve high-order methods](https://docu.ngsolve.org/latest/i-tutorials/) provide a numerical basis. Solver choice alone does not establish state-of-the-art predictive performance. The dry campaign supplies no coolant-flow validation target. A CFD solver would be appropriate to a separate, measured heat-transfer question.

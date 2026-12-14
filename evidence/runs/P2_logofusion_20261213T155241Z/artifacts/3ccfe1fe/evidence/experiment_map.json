@@ -1,0 +1,158 @@
+{
+  "source_repository": "mingwucn/VibeGrinding",
+  "source_commit": "270476cfb3823f74bae18a57ce8df583df099256",
+  "target_path": "reports/evidence/tables/final_evaluation_targets.csv",
+  "prediction_audit_report": "evidence/full_prediction_audit_report.json",
+  "experiments": [
+    {
+      "experiment_id": "rf-logo15-fixed-dbz-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/rf_logo15_fixed_dbz_protocol.json",
+      "prediction_path": "reports/evidence/predictions/rf_logo15_fixed_dbz_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-fixed-dbz-v1"
+      },
+      "summary_path": "reports/evidence/tables/rf_logo15_fixed_dbz_summary.csv",
+      "script_path": "scripts/rf_logo15_primary.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-nested-dbz-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/nested_logo15_dbz_protocol.json",
+      "prediction_path": "reports/evidence/predictions/nested_logo15_dbz_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-nested-dbz-v1"
+      },
+      "summary_path": "reports/evidence/tables/nested_logo15_dbz_summary.csv",
+      "script_path": "scripts/rf_logo15_nested.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-nested-logmel-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/nested_logo15_logmel_protocol.json",
+      "prediction_path": "reports/evidence/predictions/nested_logo15_logmel_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-nested-logmel-v1"
+      },
+      "summary_path": "reports/evidence/tables/nested_logo15_logmel_summary.csv",
+      "script_path": "scripts/rf_logo15_nested.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-nested-db-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/nested_logo15_db_protocol.json",
+      "prediction_path": "reports/evidence/predictions/nested_logo15_db_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-nested-db-v1"
+      },
+      "summary_path": "reports/evidence/tables/nested_logo15_db_summary.csv",
+      "script_path": "scripts/rf_logo15_nested.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-modality-ae-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/rf_logo15_modality_ae_v1_protocol.json",
+      "prediction_path": "reports/evidence/predictions/rf_logo15_modality_ablation_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-modality-ae-v1"
+      },
+      "summary_path": "reports/evidence/tables/rf_logo15_modality_ablation.csv",
+      "script_path": "scripts/rf_logo15_modality_ablation.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-modality-vib-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/rf_logo15_modality_vib_v1_protocol.json",
+      "prediction_path": "reports/evidence/predictions/rf_logo15_modality_ablation_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-modality-vib-v1"
+      },
+      "summary_path": "reports/evidence/tables/rf_logo15_modality_ablation.csv",
+      "script_path": "scripts/rf_logo15_modality_ablation.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-modality-fusion-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/rf_logo15_modality_fusion_v1_protocol.json",
+      "prediction_path": "reports/evidence/predictions/rf_logo15_modality_ablation_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-modality-fusion-v1"
+      },
+      "summary_path": "reports/evidence/tables/rf_logo15_modality_ablation.csv",
+      "script_path": "scripts/rf_logo15_modality_ablation.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-repr-db-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/rf_logo15_repr_db_v1_protocol.json",
+      "prediction_path": "reports/evidence/predictions/rf_logo15_modality_ablation_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-repr-db-v1"
+      },
+      "summary_path": "reports/evidence/tables/rf_logo15_modality_ablation.csv",
+      "script_path": "scripts/rf_logo15_modality_ablation.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-repr-logmel-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/rf_logo15_repr_logmel_v1_protocol.json",
+      "prediction_path": "reports/evidence/predictions/rf_logo15_modality_ablation_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-repr-logmel-v1"
+      },
+      "summary_path": "reports/evidence/tables/rf_logo15_modality_ablation.csv",
+      "script_path": "scripts/rf_logo15_modality_ablation.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-freq-full-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/rf_logo15_freq_full_v1_protocol.json",
+      "prediction_path": "reports/evidence/predictions/rf_logo15_freq_ablation_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-freq-full-v1"
+      },
+      "summary_path": "reports/evidence/tables/rf_logo15_freq_ablation.csv",
+      "script_path": "scripts/rf_logo15_freq_ablation.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-freq-rm-gt15khz-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/rf_logo15_freq_rm_gt15khz_v1_protocol.json",
+      "prediction_path": "reports/evidence/predictions/rf_logo15_freq_ablation_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-freq-rm-gt15khz-v1"
+      },
+      "summary_path": "reports/evidence/tables/rf_logo15_freq_ablation.csv",
+      "script_path": "scripts/rf_logo15_freq_ablation.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    },
+    {
+      "experiment_id": "rf-logo15-freq-rm-16-24khz-v1",
+      "evidence_class": "PRIMARY",
+      "protocol_path": "reports/evidence/protocols/rf_logo15_freq_rm_16_24khz_v1_protocol.json",
+      "prediction_path": "reports/evidence/predictions/rf_logo15_freq_ablation_predictions.csv",
+      "prediction_selector": {
+        "experiment_id": "rf-logo15-freq-rm-16-24khz-v1"
+      },
+      "summary_path": "reports/evidence/tables/rf_logo15_freq_ablation.csv",
+      "script_path": "scripts/rf_logo15_freq_ablation.py",
+      "status": "compact output admitted; independent arithmetic audit passed; local Python target-identity and arithmetic audit passed (319 samples, 16 conditions)"
+    }
+  ],
+  "excluded": [
+    {
+      "experiment_id": "rf-logo15-oob-uncertainty-v2",
+      "reason": "protocol differs from nominated script; calibration reuses evaluated outcomes"
+    }
+  ]
+}
